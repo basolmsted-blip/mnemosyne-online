@@ -1,0 +1,801 @@
+{
+  "title": "The Last Crossing",
+  "subtitle": "What Really Happened to the Channel Island’s Pygmy Mammoth?",
+  "author": "Sebastian Olmsted",
+  "date": "December 2026",
+  "collection": "December 2026 Collection",
+  "type": "Article",
+  "accent": "#824444",
+  "path": "articles/ess002nov2026/",
+  "description": "Long ago, pygmy mammoths roamed an island off the coast of California. Then, around 13,000 years ago, they disappeared. Did the arrival of humans seal their fate, or was their world already changing beyond their ability to survive? Following ancient bones, mysterious traces of fire, and a landscape swallowed by the sea, this investigation explores one of the enduring mysteries of Ice Age extinction.",
+  "tags": [
+    "North America",
+    "Channel Islands",
+    "Santa Rosae/Santarosae",
+    "Mammoth/s",
+    "California",
+    "Zooarchaeology",
+    "Glaciation",
+    "Peopling of the Americas",
+    "Americas",
+    "United States",
+    "Pygmy",
+    "Island/insular dwarfism",
+    "Extinction",
+    "Pleistocene",
+    "Megafauna",
+    "Ice Age",
+    "Pacific"
+  ],
+  "id": "ESS002NOV2026",
+  "hero": "hero.png",
+  "thumbnail": "thumbnail.jpg",
+  "hero_view": {
+    "ratio": 1.33,
+    "scale": "159%",
+    "left": "-27.5%",
+    "top": "-40%"
+  },
+  "acknowledgments": "Mnemosyne acknowledges the Chumash people as the Indigenous stewards of the northern Channel Islands, whose ancestral ties to these landscapes extend across thousands of years and continue today. We recognize their enduring cultural heritage, their rights concerning ancestral remains and burial places, and the importance of respecting Indigenous authority in the study, interpretation, and care of this history.",
+  "articles_link": true,
+  "manuscript": [
+    {
+      "html": "<p class=\"opening-drop\">Douglas-fir trees once grew tall on California’s Santa Cruz Island. Today, not a single one remains. Their traces lie in the sediments of Sauces Canyon, where the remnants of enormous logs recall a forest that stood some 16,600 years ago.<sup><a id=\"cite-1-1\" href=\"#note-1\" aria-label=\"Note 1\">1</a></sup> The wood kept more than its age. Locked in its tissues is a chemical record of a cooler, damper world, one in which fog drifting inland from the Pacific may have sustained trees that now grow only far to the northwest.<sup><a id=\"cite-2-1\" href=\"#note-2\" aria-label=\"Note 2\">2</a></sup></p>"
+    },
+    {
+      "html": "<p>Santa Cruz was then part of Santarosae, a single landmass off the coast of southern California that encompassed what are now the four northern Channel Islands of Anacapa, Santa Cruz, Santa Rosa, and San Miguel.</p>"
+    },
+    {
+      "html": "<p>Where ocean now divides them, the land once continued uninterrupted through valleys and coastal plains that have long since been swallowed up by the sea.<sup><a id=\"cite-3-1\" href=\"#note-3\" aria-label=\"Note 3\">3</a></sup> And it was across that vanished landscape that walked the pygmy mammoth, <i>Mammuthus exilis</i>.</p>"
+    },
+    {
+      "html": "<p>Its ancestors were giants. Columbian mammoths, which roamed much of the American mainland, could stand over four meters at the shoulder and weigh several tons. Getting to Santarosae meant crossing the channel. During the coldest stretches of the Ice Age, glaciers locked up so much ocean water that sea levels fell far enough to join the northern islands into one. But sea levels never dropped low enough to connect them to the mainland. Even at its narrowest, the channel was roughly seven kilometers of open water.<sup><a id=\"cite-4-1\" href=\"#note-4\" aria-label=\"Note 4\">4</a></sup></p>"
+    },
+    {
+      "figure": {
+        "number": "I",
+        "format": "standard",
+        "image": "fig-I-modern.png",
+        "full_image": "fig-I-modern.png",
+        "alt": "Map of the four northern Channel Islands with the modern coastline and six labeled locations, A through F, identified in the caption.",
+        "caption": "GIS topographic map showing a dated reconstruction of the former Santarosae landmass overlaid with the modern coastlines of Santa Rosa, Santa Cruz, San Miguel, and Anacapa Islands. Selected archaeological, paleontological, and paleoenvironmental sites discussed in the article are marked. A. Sauces Canyon; B. Arlington Canyon; C. Cañada Garañon; D. Soledad Pond; E. Radio Point; F. Position photographed in Figure II",
+        "source": "<p><b>Source:</b> Original Mnemosyne analytical figure with reconstructed coastline based off Channel Island Amol Points: A Stemmed Paleocoastal Type from Santarosae Island, Alta California - Scientific Figure on ResearchGate. Available from: <a href=\"https://www.researchgate.net/figure/Map-of-Santarosae-Island-and-the-Santa-Barbara-Channel-area-depicting-approximate_fig1_272255290\">Original publication</a> [accessed 1 Dec 2026]</p>",
+        "variants": [
+          {
+            "key": "modern",
+            "image": "fig-I-modern.png",
+            "alt": "Modern coastline. Northern Channel Islands and the six locations identified in the caption.",
+            "label": "Modern coastline"
+          },
+          {
+            "key": "10k",
+            "image": "fig-I-10k.png",
+            "alt": "10,000 cal BP. Northern Channel Islands and the six locations identified in the caption.",
+            "label": "10,000 cal BP"
+          },
+          {
+            "key": "12k",
+            "image": "fig-I-12k.png",
+            "alt": "12,000 cal BP. Northern Channel Islands and the six locations identified in the caption.",
+            "label": "12,000 cal BP"
+          }
+        ]
+      }
+    },
+    {
+      "html": "<p>So how does a mammoth get across? Well, the most widely accepted theory is that it swam. That sounds implausible for a terrestrial animal of this size until you take a closer look at its living relatives. Modern elephants are surprisingly powerful swimmers able to stay in deep water for hours, even raising their trunks to breathe like snorkels.<sup><a id=\"cite-5-1\" href=\"#note-5\" aria-label=\"Note 5\">5</a></sup> We can’t reconstruct any particular mammoth’s swim with the available evidence, but elephants show that it could indeed be done.</p>"
+    },
+    {
+      "html": "<p>Once on the island, the mammoths shrank. Over generations they dwindled to an average of just 1.7 meters at the shoulder, about the height of an adult human, though a lot heavier. Biologists call this process insular dwarfism, and it turns up again and again in large mammals stranded on islands, where food is limited and pressures, such as predation, differ from those on the mainland.<sup><a id=\"cite-6-1\" href=\"#note-6\" aria-label=\"Note 6\">6</a></sup> After all, a smaller body needs to eat less to survive. Shorter legs, meanwhile, may have helped pygmy mammoths more easily scale Santarosae’s steep terrain, allowing them to access food that lay beyond the reach of their larger ancestors.</p>"
+    },
+    {
+      "html": "<p>However, the picture may be quite a bit messier than giants arriving and gradually shrinking. A mammoth tusk recovered from a marine terrace on Santa Rosa places the animals on the island some 80,000 years ago, though both the tusk’s identification and its exact place in the terrace are open to question. And bones from much larger animals turn up in much later deposits, a hint that mammoths may have crossed the channel more than once.<sup><a id=\"cite-7-1\" href=\"#note-7\" aria-label=\"Note 7\">7</a></sup></p>"
+    },
+    {
+      "html": "<p>Even so, some of the most vivid fossils say nothing about their origins at all. Paleontologist Larry Agenbroad examined the lower jaws of elderly pygmy mammoths that had outlived their last set of molars.<sup><a id=\"cite-8-1\" href=\"#note-8\" aria-label=\"Note 8\">8</a></sup> The teeth were gone, but the bone showed they had kept on chewing. These were animals that grew old, wore their teeth away, and went on with the daily work of feeding.</p>"
+    },
+    {
+      "html": "<p>Then, toward the end of the Pleistocene, they disappeared.</p>"
+    },
+    {
+      "html": "<p>One of the youngest directly dated pygmy mammoth remains is a single thoracic vertebra from Santa Rosa, from an animal that lived about 13,000 years ago.<sup><a id=\"cite-9-1\" href=\"#note-9\" aria-label=\"Note 9\">9</a></sup> Across North America, the loss of Ice Age megafauna has fueled a long argument over whether people or climate were to blame. On a continent, the evidence is scattered across thousands of kilometers and thousands of years, and it is hard to pin down. Santarosae offers something rarer: an isolated population, cut off by open water, and a narrow window in which humans arrive.</p>"
+    },
+    {
+      "html": "<p>The mammoths had crossed the channel and held on for tens of thousands of years. Now someone else was landing on the island’s shores. Did the two ever meet?</p>"
+    },
+    {
+      "movement": true
+    },
+    {
+      "html": "<p>On the South Island of Aotearoa New Zealand, the bones of enormous birds lie scattered among the remains of ancient human settlements. Some carry the marks of butchery. Others were left beside cooking places or carved into tools. They belonged to the moa, a family of flightless birds whose largest members could weigh more than two hundred kilograms. For millions of years they browsed the islands’ forests, grasslands, and shrublands.<sup><a id=\"cite-10-1\" href=\"#note-10\" aria-label=\"Note 10\">10</a></sup></p>"
+    },
+    {
+      "html": "<p>For most of that time, no ground predator hunted them. The one threat came from the sky, where massive Haast’s eagles patrolled in search of their next meal. Then, toward the end of the thirteenth century, Polynesian voyagers, the ancestors of today’s Māori, reached New Zealand’s shores. The moa proved an abundant and relatively easy source of meat. Their bones piled up in settlements and hunting camps, with some sites containing remains of up to hundreds of individuals.<sup><a id=\"cite-11-1\" href=\"#note-11\" aria-label=\"Note 11\">11</a></sup></p>"
+    },
+    {
+      "html": "<p>It didn’t take long. Within a century or two of settlement, all nine species of moa were gone.<sup><a id=\"cite-12-1\" href=\"#note-12\" aria-label=\"Note 12\">12</a></sup> When researchers in 2014 sequenced ancient DNA from 281 moa specimens, they found no visible sign of decline in the millennia before human contact.<sup><a id=\"cite-13-1\" href=\"#note-13\" aria-label=\"Note 13\">13</a></sup> A lineage millions of years old, apparently healthy, was ended in a matter of generations by hunting and the other pressures associated with human settlement.</p>"
+    },
+    {
+      "html": "<p>That is what a human-driven extinction looks like when the evidence is good. Butchered bones, refuse heaps, a short clock between arrival and disappearance, and a species that was thriving until people showed up. Keep that picture in mind. It’s the yardstick Santarosae will be measured against.</p>"
+    },
+    {
+      "html": "<p>In order to measure it fairly, however, we first need to know what the mammoths’ world was like, and the best witnesses to that are their teeth.</p>"
+    },
+    {
+      "html": "<p>What did they eat? Bones preserve an animal’s proportions and anatomy, and ancient sediments preserve the plants that grew nearby, but neither says what a particular animal actually put in its mouth. Luckily a tooth does. As it forms, its enamel takes in chemical signatures from the food and water the animal consumes, and holds them long after the animal, the forest, and the fog are gone.</p>"
+    },
+    {
+      "html": "<p>Earlier this year, a team led by Chance Hannold published a study of teeth from pygmy and Columbian mammoths from the northern Channel Islands and mainland southern California.<sup><a id=\"cite-14-1\" href=\"#note-14\" aria-label=\"Note 14\">14</a></sup> Most of the island mammoths, they found, consumed C3 plants, the broad group that includes trees, shrubs, and many grasses. The oxygen in the enamel, which reflects the water an animal drank, pointed to relatively moist conditions. A few individuals showed different signals, consistent with other diets or with periods of greater water stress.<sup><a id=\"cite-15-1\" href=\"#note-15\" aria-label=\"Note 15\">15</a></sup> It’s a picture that fits the fog-fed Douglas-firs of Santa Cruz, and not the dry, windswept islands visitors hike around today.</p>"
+    },
+    {
+      "html": "<p>What the teeth cannot yet do is put those meals in order. The sampled specimens can’t be arranged into a secure timeline, so no one can say whether diet or moisture shifted during the species’ final generations.<sup><a id=\"cite-16-1\" href=\"#note-16\" aria-label=\"Note 16\">16</a></sup></p>"
+    },
+    {
+      "figure": {
+        "number": "II",
+        "format": "landscape",
+        "image": "fig-II.jpeg",
+        "full_image": "fig-II.jpeg",
+        "alt": "Grass-covered hills on Santa Rosa Island, showing the rolling terrain at the viewpoint marked F on the map.",
+        "caption": "Grassland hills on Santa Rosa Island, March 2026. A view of the island's present-day terrain. The modern grassland landscape should not be treated as a direct reconstruction of Santarosae's late Pleistocene vegetation.",
+        "source": "<p><b>Source:</b> Photograph by Sebastian Olmsted ©</p>"
+      }
+    },
+    {
+      "movement": true
+    },
+    {
+      "html": "<p>In 1959, Phil Orr of the Santa Barbara Museum of Natural History was working on Santa Rosa when he noticed human bone sticking out of an eroding bank in Arlington Canyon.</p>"
+    },
+    {
+      "html": "<p>The bones lay in the canyon wall, about eleven meters below the surrounding surface. There were two fragments, both from thighbones.<sup><a id=\"cite-17-1\" href=\"#note-17\" aria-label=\"Note 17\">17</a></sup> Buried that deep, they hinted at a person who had lived much earlier than anyone then believed people had settled North America. But exactly how much earlier, nobody could say. Water had shifted and redeposited the sediments around the bones, so estimating an exact age of deposition would prove incredibly difficult.</p>"
+    },
+    {
+      "html": "<p>The first radiocarbon measurements disagreed with each other. Burial had chemically altered the bone, and contaminants from the surrounding sediment had worked their way in, making it look younger than it was.<sup><a id=\"cite-18-1\" href=\"#note-18\" aria-label=\"Note 18\">18</a></sup> Different laboratory treatments gave different answers.</p>"
+    },
+    {
+      "html": "<p>In 2002, John Johnson and his colleagues revisited the issue. They compared the earlier measurements with new ones taken from collagen, the protein in bone, purified to strip away the contaminants. As the methods improved, the ages kept growing older. Their preferred result, once calibrated, put the person at about 13,000 years of age, among the oldest directly dated human remains anywhere in the Americas.<sup><a id=\"cite-19-1\" href=\"#note-19\" aria-label=\"Note 19\">19</a></sup></p>"
+    },
+    {
+      "html": "<p>The remains belong to the ancestral heritage of Indigenous communities whose ties to the Channel Islands continue to this day. In April 2022, after consultation, the Santa Barbara Museum of Natural History returned them to the Santa Ynez Band of Chumash Indians, ending their time in museum custody.<sup><a id=\"cite-20-1\" href=\"#note-20\" aria-label=\"Note 20\">20</a></sup></p>"
+    },
+    {
+      "html": "<p>At sites on Santa Rosa and San Miguel dated to roughly 12,200 to 11,200 years ago, archaeologists have found finely made stone projectile points, crescents, and the leftovers of meals from the sea, including fish, shellfish, seabirds, and marine mammals.<sup><a id=\"cite-21-1\" href=\"#note-21\" aria-label=\"Note 21\">21</a></sup> These were a people very much at home on the water. Their boats are gone, and the coastlines where they first landed now lie beneath the Pacific. But to get here they had traversed the same channel that the mammoths’ ancestors swam across, tens of thousands of years earlier.</p>"
+    },
+    {
+      "html": "<p>Now let’s set Arlington Springs beside another bone.</p>"
+    },
+    {
+      "html": "<p>As we mentioned earlier, one of the youngest directly dated mammoth remains comes from a single vertebra recovered from Santa Rosa. Its collagen gave an age of 11,030 radiocarbon years, give or take 50.<sup><a id=\"cite-22-1\" href=\"#note-22\" aria-label=\"Note 22\">22</a></sup> Arlington Springs gave 10,960, give or take 80.</p>"
+    },
+    {
+      "html": "<p>The gap is 70 years, smaller than the uncertainty in the measurements themselves. As far as radiocarbon can tell, the two bones are the same age.</p>"
+    },
+    {
+      "figure": {
+        "number": "III",
+        "format": "standard",
+        "image": "fig-III.png",
+        "full_image": "fig-III.png",
+        "alt": "A two-part scientific timeline tracing the history of mammoths on Santarosae and the possible chronological overlap between late pygmy mammoths and the earliest documented human inhabitants. The upper panel presents possible mammoth crossings and older fossil evidence. The lower panel displays calibrated age ranges for mammoth remains, Arlington Springs ancestral remains, modeled human arrival, vegetation changes, sea-surface temperatures, and shrinking island area. Different symbols distinguish direct dates, associated materials, models, and reconstructions.",
+        "caption": "Two Arrivals, One Island. Chronology of mammoth remains, human occupation, and environmental change on Santarosae, distinguishing directly dated specimens, associated samples, modeled boundaries, and environmental reconstructions. Intersecting age ranges indicate possible contemporaneity, not proven human–mammoth contact or an extinction cause.",
+        "source": "<p><b>Source:</b> Original Mnemosyne analytical figure</p>",
+        "references": [
+          {
+            "id": "01",
+            "heading": "Muhs et al. (2015)",
+            "citation": "Muhs, Daniel R., et al. “Late Quaternary Sea-Level History and the Antiquity of Mammoths (<i>Mammuthus exilis</i> and <i>Mammuthus columbi</i>), Channel Islands National Park, California, USA.” <i>Quaternary Research</i> 83, no. 3 (2015): 502–521.",
+            "use": "Possible mammoth dispersal periods and the approximately 80,000-year-old geological context of the Cañada Garañon tusk.",
+            "urls": [
+              "https://doi.org/10.1016/j.yqres.2015.03.001"
+            ]
+          },
+          {
+            "id": "02",
+            "heading": "Agenbroad (2003)",
+            "citation": "Agenbroad, Larry D. “New Absolute Dates and Comparisons for California's <i>Mammuthus exilis</i>.” <i>Deinsea</i> 9 (2003): 1–16.",
+            "use": "Radiocarbon dating of the Rockwell pygmy mammoth.",
+            "urls": []
+          },
+          {
+            "id": "03",
+            "heading": "Johnson et al. (2002)",
+            "citation": "Johnson, John R., Thomas W. Stafford Jr., Henry O. Ajie, and Don P. Morris. “Arlington Springs Revisited.” In <i>Proceedings of the Fifth California Islands Symposium</i>, edited by David R. Browne, K. L. Mitchell, and H. W. Chaney, 541–545. Santa Barbara, CA: Santa Barbara Museum of Natural History, 2002.",
+            "use": "Radiocarbon chronology of the Arlington Springs ancestral remains.",
+            "urls": []
+          },
+          {
+            "id": "05",
+            "heading": "Agenbroad et al. (2005)",
+            "citation": "Agenbroad, Larry D., John R. Johnson, Don Morris, and Thomas W. Stafford Jr. “Mammoths and Humans as Late Pleistocene Contemporaries on Santa Rosa Island.” In <i>Proceedings of the Sixth California Islands Symposium</i>, edited by David K. Garcelon and Catherine A. Schwemm. Arcata, CA: Institute for Wildlife Studies, 2005.",
+            "use": "Dating of the late pygmy mammoth vertebra and associated charcoal.",
+            "urls": []
+          },
+          {
+            "id": "07",
+            "heading": "Reeder-Myers et al. (2015)",
+            "citation": "Reeder-Myers, Leslie, Jon M. Erlandson, Daniel R. Muhs, and Torben C. Rick. “Sea Level, Paleogeography, and Archeology on California's Northern Channel Islands.” <i>Quaternary Research</i> 83, no. 2 (2015): 263–272.",
+            "use": "Reconstructed land area, shoreline changes, and the fragmentation of Santarosae.",
+            "urls": [
+              "https://doi.org/10.1016/j.yqres.2015.01.002"
+            ]
+          },
+          {
+            "id": "11",
+            "heading": "Pigati et al. (2017)",
+            "citation": "Pigati, Jeffrey S., Daniel R. Muhs, and John P. McGeehin. “On the Importance of Stratigraphic Control for Vertebrate Fossil Sites in Channel Islands National Park, California, USA: Examples from New <i>Mammuthus</i> Finds on San Miguel Island.” <i>Quaternary International</i> 443 (2017): 129–139.",
+            "use": "Running Springs mammoth remains and their stratigraphic context.",
+            "urls": []
+          },
+          {
+            "id": "14",
+            "heading": "Anderson et al. (2010)",
+            "citation": "Anderson, R. Scott, S. Starratt, J. A. R. M. Jass, and Nicholas Pinter. “Fire and Vegetation History on Santa Rosa Island, Channel Islands, and Long-Term Environmental Change in Southern California.” <i>Journal of Quaternary Science</i> 25, no. 5 (2010): 782–797.",
+            "use": "Soledad Pond pollen evidence and vegetation changes on Santa Rosa Island.",
+            "urls": [
+              "https://doi.org/10.1002/jqs.1358"
+            ]
+          },
+          {
+            "id": "15",
+            "heading": "Hardiman et al. (2016)",
+            "citation": "Hardiman, Mark, et al. “Fire History on the California Channel Islands Spanning Human Arrival in the Americas.” <i>Philosophical Transactions of the Royal Society B: Biological Sciences</i> 371, no. 1696 (2016): 20150167.",
+            "use": "Modeled earliest human arrival and chronological uncertainty.",
+            "urls": [
+              "https://doi.org/10.1098/rstb.2015.0167"
+            ]
+          },
+          {
+            "id": "20",
+            "heading": "Herbert et al. (1995)",
+            "citation": "Herbert, Timothy D., Memorie Yasuda, and Christopher Burnett. “Glacial-Interglacial Sea-Surface Temperature Record Inferred from Alkenone Unsaturation Indices, Site 893, Santa Barbara Basin.” In <i>Proceedings of the Ocean Drilling Program, Scientific Results</i>, vol. 146, part 2, 257–264. 1995.",
+            "use": "Alkenone-derived sea-surface temperature estimates from the Santa Barbara Basin.",
+            "urls": [
+              "https://doi.org/10.2973/odp.proc.sr.146-2.301.1995"
+            ]
+          },
+          {
+            "id": "21",
+            "heading": "Clark et al. (2009)",
+            "citation": "Clark, Peter U., et al. “The Last Glacial Maximum.” <i>Science</i> 325, no. 5941 (2009): 710–714.",
+            "use": "Chronology of the Last Glacial Maximum.",
+            "urls": [
+              "https://doi.org/10.1126/science.1172873"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "html": "<p>Radiocarbon years are not calendar years, and calibrating them shifts the numbers, but it shifts both bones together. Each points to a life lived around 13,000 years ago. A person and a pygmy mammoth, on one island, at what looks like the same moment.</p>"
+    },
+    {
+      "html": "<p>That’s as far as the dates can go. They place two lives in the same stretch of time. They don’t necessarily put them in the same place. A statistical model of when people first arrived widens the window, putting that arrival somewhere between about 13,590 and 12,720 years ago, a span that takes in the age of the vertebra.<sup><a id=\"cite-23-1\" href=\"#note-23\" aria-label=\"Note 23\">23</a></sup> But even a real overlap only shows us that people and mammoths may have shared the island, not that they ever actually met.</p>"
+    },
+    {
+      "html": "<p>But once the question is asked, it’s hard to put down. If people and mammoths were on Santarosae at the same time, what happened between them?</p>"
+    },
+    {
+      "movement": true
+    },
+    {
+      "html": "<p>Phil Orr thought he knew. The man who had found the oldest human remains on the island believed he had also found what its first people did there. Along Santa Rosa’s northern shore he had come across patches of reddened earth, scatterings of charcoal, and mammoth bones with darkened surfaces that looked as though they had been in a fire.<sup><a id=\"cite-24-1\" href=\"#note-24\" aria-label=\"Note 24\">24</a></sup> To Orr, these were not unrelated oddities. They were the remains of mammoths that people had hunted and cooked.</p>"
+    },
+    {
+      "html": "<p>The claim was bigger than a mammoth dinner. Orr believed people had been living on Santa Rosa far longer than the bones at Arlington Springs suggested. Some of his investigations raised the possibility of human occupation 40,000 years ago, or even earlier, a pretty big proposition for the archaeology of North America.</p>"
+    },
+    {
+      "html": "<p>His evidence lay in the cliffs of the island’s northern coast. Orr and the radiocarbon specialist Rainer Berger examined more than a hundred patches of reddened sediment where the sea had cut the cliffs back. Some were shallow basins. Others were pits running down into the surrounding earth. Many held charcoal and blackened wood, and in some places mammoth and bird bones came out of the red earth with surfaces darkened as if by fire.<sup><a id=\"cite-25-1\" href=\"#note-25\" aria-label=\"Note 25\">25</a></sup> If these were cooking places, they would turn a coincidental overlapping of dates into an encounter.</p>"
+    },
+    {
+      "html": "<p>Orr and Berger didn’t just trust what they saw. They compared the sediments with the scars of recent fires in coastal California. Ordinary grass and brush fires often left the soil beneath them unchanged, even when the vegetation burned to the ground. Reddening came where large amounts of wood burned in one place for a prolonged period of time.<sup><a id=\"cite-26-1\" href=\"#note-26\" aria-label=\"Note 26\">26</a></sup> That made the red patches look awfully like places where someone had kept a fire going. Dates on some of the associated charcoal came out far older than any secure evidence of people on the islands.<sup><a id=\"cite-27-1\" href=\"#note-27\" aria-label=\"Note 27\">27</a></sup></p>"
+    },
+    {
+      "html": "<p>The mammoth bones made the case feel tangible. Some were dark, a few almost black, and they came from localities beside the red earth. It was easy to picture the animals lying near the fires where their meat had been cooked. But, as we’re about to see, a fossil can look burned without ever having been near a flame.</p>"
+    },
+    {
+      "html": "<p>Two decades after Orr and Berger’s paper, John Cushing and his colleagues returned to the bones. Their study drew on the geology of the deposits, experiments with sediment and fossil wood, and comparisons with modern burned bone.<sup><a id=\"cite-28-1\" href=\"#note-28\" aria-label=\"Note 28\">28</a></sup></p>"
+    },
+    {
+      "html": "<p>It came down to a tusk.</p>"
+    },
+    {
+      "html": "<p>It came from Quarry 12, a section of mammoth ivory banded in metallic black and yellowish orange. It looked scorched. But where the coating had chipped away, the ivory underneath was white. The color sat on the surface instead of running into the tusk, which is not how intense heat typically damages ivory. Chemical analysis found iron and manganese compounds, which can produce these colors without any fire at all. Other bones from the quarry showed no convincing signs of heating either.<sup><a id=\"cite-29-1\" href=\"#note-29\" aria-label=\"Note 29\">29</a></sup></p>"
+    },
+    {
+      "html": "<p>A tusk that initially looked burned had instead been stained.</p>"
+    },
+    {
+      "html": "<p>That cut away one of the strongest supports of Orr’s case. A darkened bone could no longer count as unequivocal evidence of roasting. But Cushing’s team went further. Groundwater moving through the sediments, they argued, could deposit iron compounds and alter organic material without the need for an ancient fire, and might explain many of the red areas as well.<sup><a id=\"cite-30-1\" href=\"#note-30\" aria-label=\"Note 30\">30</a></sup> The cooking places might, after all, be geology, not archaeology.</p>"
+    },
+    {
+      "html": "<p>That could have been the end of the debate. But stained bones were one thing and red earth was another. Even if groundwater could stain a tusk, did it follow that the ground around it had never been heated?</p>"
+    },
+    {
+      "html": "<p>In 2012, Torben Rick, soil scientist John Wah, and archaeologist Jon Erlandson went back to the cliffs. Near Radio Point on Santa Rosa, they sampled six red features, along with the sediment around them and the charcoal inside. They dated the charcoal, studied it under a microscope, and used X-ray diffraction to see whether the minerals in the red earth had been changed.<sup><a id=\"cite-31-1\" href=\"#note-31\" aria-label=\"Note 31\">31</a></sup></p>"
+    },
+    {
+      "html": "<p>Some of the charcoal came from conifers and shrubs. Some had the glossy, glasslike look of wood that has been heated. Compared with nearby sediment, the red earth showed mineral changes consistent with heating, not the low-temperature groundwater processes offered as its only explanation.<sup><a id=\"cite-32-1\" href=\"#note-32\" aria-label=\"Note 32\">32</a></sup></p>"
+    },
+    {
+      "html": "<p>The fires, it turned out, had been real.</p>"
+    },
+    {
+      "html": "<p>Then came the dates. The six features ranged from about 27,500 to 11,400 years ago. The oldest burned some 14,000 years before the first secure sign of people on Santarosae.<sup><a id=\"cite-33-1\" href=\"#note-33\" aria-label=\"Note 33\">33</a></sup> Whatever was burning in those places, humans weren’t necessarily the cause. Fire had been a natural process on the island long before people reached its shores.</p>"
+    },
+    {
+      "html": "<p>So Orr was partly right. The red earth had been heated. But the mammoth bones Cushing’s team examined were stained, not burned, and finding both in the same place did not show that anyone had butchered or cooked a mammoth. One of Rick’s six features even sat inside an archaeological site and showed no recognizable sign of having been built or used by people.<sup><a id=\"cite-34-1\" href=\"#note-34\" aria-label=\"Note 34\">34</a></sup></p>"
+    },
+    {
+      "figure": {
+        "number": "IV",
+        "format": "standard",
+        "image": "fig-IV.png",
+        "full_image": "fig-IV.png",
+        "alt": "A structured archaeological evidence diagram divided into three sections. The first compares Orr and Berger's original observations of red sediment features and darkened mammoth bones with their proposed interpretations as hearths and roasting places. The second contrasts later evidence of heating in six sediment features with mineral staining found on examined mammoth remains. The third assesses archaeological association, human processing, and contribution to extinction, distinguishing supported observations from unresolved, contradicted, or inadequately tested interpretations.",
+        "caption": "From Evidence to Extinction. Comparison of Orr and Berger's proposed mammoth-roasting interpretation with later investigations of sediments, fossil discoloration, archaeological association, and extinction hypotheses. Interpretive statuses refer only to the specific evidence examined.",
+        "source": "<p><b>Source:</b> Original Mnemosyne analytical figure</p>",
+        "references": [
+          {
+            "id": "OB66",
+            "heading": "Orr and Berger (1966)",
+            "citation": "Orr, Phil C., and Rainer Berger. “The Fire Areas on Santa Rosa Island, California.” <i>Proceedings of the National Academy of Sciences</i> 56, no. 5 (1966): 1409–1416.",
+            "use": "Original observations of red sediment features, darkened mammoth remains, and the proposed prehistoric roasting places.",
+            "urls": [
+              "https://doi.org/10.1073/pnas.56.5.1409"
+            ]
+          },
+          {
+            "id": "C86",
+            "heading": "Cushing et al. (1986)",
+            "citation": "Cushing, John E., Adrian M. Wenner, Elmer Noble, and Marla Daily. “A Groundwater Hypothesis for the Origin of ‘Fire Areas’ on the Northern Channel Islands, California.” <i>Quaternary Research</i> 26, no. 2 (1986): 207–217.",
+            "use": "Reassessment of supposedly burned mammoth bones, evidence of mineral staining, and the groundwater hypothesis.",
+            "urls": [
+              "https://doi.org/10.1016/0033-5894(86)90105-5"
+            ]
+          },
+          {
+            "id": "R12",
+            "heading": "Rick, Wah, and Erlandson (2012)",
+            "citation": "Rick, Torben C., John S. Wah, and Jon M. Erlandson. “Re-evaluating the Origins of Late Pleistocene Fire Areas on Santa Rosa Island, California, USA.” <i>Quaternary Research</i> 78, no. 2 (2012): 353–362.",
+            "use": "Evidence of heating in six red sediment features, their chronology, and reassessment of possible human origins.",
+            "urls": [
+              "https://doi.org/10.1016/j.yqres.2012.06.006"
+            ]
+          },
+          {
+            "id": "H16",
+            "heading": "Hardiman et al. (2016)",
+            "citation": "Hardiman, Mark, et al. “Fire History on the California Channel Islands Spanning Human Arrival in the Americas.” <i>Philosophical Transactions of the Royal Society B: Biological Sciences</i> 371, no. 1696 (2016): 20150167.",
+            "use": "Fire chronology, modeled human arrival, and the limits of connecting prehistoric burning to human activity or mammoth extinction.",
+            "urls": [
+              "https://doi.org/10.1098/rstb.2015.0167"
+            ]
+          },
+          {
+            "id": "SP19",
+            "heading": "Schumann and Pigati (2019)",
+            "citation": "Schumann, R. Randall, and Jeffrey S. Pigati. “Fluvial Sedimentary History of Arlington Canyon, Channel Islands National Park, California.” <i>Journal of Quaternary Science</i> 34, no. 7 (2019): 499–508.",
+            "use": "Arlington Canyon's sedimentary history and the importance of stratigraphic context when assessing archaeological associations.",
+            "urls": [
+              "https://doi.org/10.1002/jqs.3123"
+            ]
+          },
+          {
+            "id": "W91",
+            "heading": "Wenner et al. (1991)",
+            "citation": "Wenner, Adrian M., John Cushing, Elmer Noble, and Marla Daily. “Mammoth Radiocarbon Dates from the Northern Channel Islands, California.” <i>Proceedings of the Society for California Archaeology</i> 4 (1991): 221–226.",
+            "use": "Historical mammoth radiocarbon determinations and their archaeological and geological contexts.",
+            "urls": []
+          }
+        ]
+      }
+    },
+    {
+      "html": "<p>Hold that up against New Zealand, where moa bones lie butchered and discarded among the refuse of the people who killed them. Santarosae has produced nothing that secure for its mammoths. The roasting places were a vivid explanation for the animals’ disappearance, but the physical evidence simply does not hold it up.</p>"
+    },
+    {
+      "html": "<p>None of that proves people never hunted the Channel Island mammoths. Hunting didn’t necessarily have to leave behind anything resembling Orr’s campfire barbecues, and a missing record doesn’t show that it never happened. But the fires were real, and they were older than the first known people on the islands. The hunters, if there were any, had yet to turn up.</p>"
+    },
+    {
+      "movement": true
+    },
+    {
+      "html": "<p>The sea needed no hunters and no fires.</p>"
+    },
+    {
+      "html": "<p>For thousands of years it had been creeping up Santarosae’s shores. As the great ice sheets melted and the oceans rose back up again, coastal plains that had lain bare through the coldest stretches of the Pleistocene slipped beneath the waves. Rivers lost their courses. Valleys drowned.</p>"
+    },
+    {
+      "html": "<p>Around 20,000 years ago, Santarosae covered about 2,147 square kilometers. By 13,000 years ago, it had shrunk to roughly 1,465. Nearly a third of the island was submerged.<sup><a id=\"cite-35-1\" href=\"#note-35\" aria-label=\"Note 35\">35</a></sup> An island can feed only so many large herbivores, and for an isolated herd, less and less land looks like trouble.</p>"
+    },
+    {
+      "html": "<p>But the timing doesn’t really fit. The fastest phase of the island’s modeled land loss came between about 11,500 and 8,800 years ago, as rising seas carved Santarosae into the four islands we know today.<sup><a id=\"cite-36-1\" href=\"#note-36\" aria-label=\"Note 36\">36</a></sup> The youngest directly dated mammoths predate the worst of it. If the breakup of Santarosae wiped out the mammoths, where are the mammoths that lived through it?</p>"
+    },
+    {
+      "html": "<p>There is a significant catch, and paleontologists have a name for it. Fossilization is rare, so the youngest bone we have will almost always be older than the last animal that lived. It’s called the Signor–Lipps effect, and it means a species can look as if it vanished far earlier than it actually did.<sup><a id=\"cite-37-1\" href=\"#note-37\" aria-label=\"Note 37\">37</a></sup> Some mammoths may have outlasted the youngest directly dated remains by centuries. The point is not that they did. It’s that no one can show they didn’t.</p>"
+    },
+    {
+      "html": "<p>Let’s take a look at the land before the last known mammoth died. The same canyon where Orr found the human bones holds another record, trapped within the carbonized material buried in its layers. In 2016, a team led by L. Hardiman dated that charcoal and found a conspicuous cluster of ages between about 14,000 and 12,500 years ago.<sup><a id=\"cite-38-1\" href=\"#note-38\" aria-label=\"Note 38\">38</a></sup> The vertebra falls inside that window. One of the youngest mammoths we can date was alive in the middle of it.</p>"
+    },
+    {
+      "html": "<p>It’s tempting to read that as a burst of wildfires. It may not be. Arlington Canyon was cut by running water, and rivers move charcoal around, piling it into some deposits and stripping it from others. What survives also depends on how much there was to burn.<sup><a id=\"cite-39-1\" href=\"#note-39\" aria-label=\"Note 39\">39</a></sup> More charcoal doesn’t necessarily mean more fire. Hardiman’s team couldn’t say whether they were seeing changes in fire, in sediment, or in the plants themselves.</p>"
+    },
+    {
+      "html": "<p>Even so, the plants were definitely changing. At Soledad Pond on Santa Rosa, pollen settled into the water and was buried in layers, and by about 11,800 years ago it shows pine, coastal sage scrub, and grassland in place of the earlier coastal conifers.<sup><a id=\"cite-40-1\" href=\"#note-40\" aria-label=\"Note 40\">40</a></sup> But the record starts pretty late. It can’t say when the older forest began to vanish, or what the mammoths were finding to eat in their last centuries of existence.</p>"
+    },
+    {
+      "html": "<p>Teeth could help close that gap. Hannold’s team called for more directly dated specimens and more isotopic sampling for this exact reason.<sup><a id=\"cite-41-1\" href=\"#note-41\" aria-label=\"Note 41\">41</a></sup> One tooth tells you what one animal ate. A dated series of them might tell you whether the island’s mammoths were finding enough to eat as the end approached.</p>"
+    },
+    {
+      "html": "<p>Set all of this beside New Zealand again and the discrepancy in evidence becomes pretty clear. For the moa, ancient DNA showed a stable population right up until the arrival of humans, followed by collapse within a century or two. That’s what made the case. For Santarosae, there’s really nothing like it. No one can say whether the mammoths were thriving or declining when the first people crossed the channel.</p>"
+    },
+    {
+      "html": "<p>That missing piece matters more than the choice between the two familiar stories. Hunters could have struck a healthy population and broken it, or finished off one already weakened by shrinking land and changing habitats. Nothing in the evidence tells us which. The two are not mutually exclusive, and neither has been shown to be the decisive cause.<sup><a id=\"cite-42-1\" href=\"#note-42\" aria-label=\"Note 42\">42</a></sup></p>"
+    },
+    {
+      "html": "<p>Hunting may also be the harder one to test, because the sea has been at work on the evidence too. Much of the coastline the first islanders knew now lies beneath the Pacific, and with it many of the camps in which a pygmy mammoth might have been butchered.<sup><a id=\"cite-43-1\" href=\"#note-43\" aria-label=\"Note 43\">43</a></sup> The sea took back the land and may have taken the evidence with it.</p>"
+    },
+    {
+      "movement": true
+    },
+    {
+      "html": "<p>So what would it take to close the gap?</p>"
+    },
+    {
+      "html": "<p>A mammoth bone directly dated to a time after the youngest directly dated vertebra would push the end of the story forward, perhaps into the centuries when the island was breaking apart. A bone with unmistakable cut marks, found in a securely dated archaeological layer, would give what the roasting places never did, direct evidence that people butchered these mammoths. And somewhere on the drowned shelf around the northern islands there may be camps and carcasses no one has yet found. Of course, none of these would explain the extinction on its own. But each would change the questions we could ask.<sup><a id=\"cite-44-1\" href=\"#note-44\" aria-label=\"Note 44\">44</a></sup></p>"
+    },
+    {
+      "html": "<p>Two crossings built this story. The mammoths swam the channel tens of thousands of years ago. People crossed it much later, in boats. A third crossing was slower and quieter. The sea spent thousands of years coming ashore, swallowing plains and rivers until one island became four, and it may still be holding the answer.<sup><a id=\"cite-45-1\" href=\"#note-45\" aria-label=\"Note 45\">45</a></sup></p>"
+    },
+    {
+      "html": "<p>The Douglas-firs are gone, though pieces of them lie in the sediments of Sauces Canyon. The mammoths are gone too. What is left is bone. A jaw that shows its owner outlived its teeth and kept munching away. A single vertebra, an ordinary part of an animal that could have known nothing of the questions it would one day raise. We can’t say how the story of its kind ended, or when, or whether anyone saw it end.</p>"
+    },
+    {
+      "html": "<p>But the vertebra can say something smaller, and more certain. Once, on this island, mammoths lived.</p>"
+    }
+  ],
+  "recommendations": [
+    {
+      "title": "Mammoths and Humans as Late Pleistocene Contemporaries on Santa Rosa Island",
+      "author": "Larry D. Agenbroad, John R. Johnson, Don Morris, and Thomas W. Stafford Jr.",
+      "year": "2005",
+      "type": "Scholarly research paper, Proceedings of the Sixth California Islands Symposium",
+      "description": "An excellent starting point for readers interested in the possibility that humans and pygmy mammoths inhabited Santarosae at the same time. The researchers present the radiocarbon evidence underlying one of the central chronological questions explored in this article.",
+      "url": "https://sbbotanicgarden.org/wp-content/uploads/2022/09/Agenbroad-2005-mammoths-and-humans-SRI.pdf"
+    },
+    {
+      "title": "Sea Level, Paleogeography, and Archeology on California's Northern Channel Islands",
+      "author": "Leslie Reeder-Myers, Jon M. Erlandson, Daniel R. Muhs, and Torben C. Rick",
+      "year": "2015",
+      "type": "Peer-reviewed research article, Quaternary Research",
+      "description": "A valuable introduction to Santarosae's changing geography. Through reconstructions of ancient shorelines and rising sea levels, the authors reveal how the once-unified island gradually became the four northern Channel Islands, providing essential context for understanding the environments inhabited by mammoths and early islanders.",
+      "url": "https://doi.org/10.1016/j.yqres.2015.01.002"
+    },
+    {
+      "title": "Re-evaluating the Origins of Late Pleistocene Fire Areas on Santa Rosa Island, California, USA",
+      "author": "Torben C. Rick, John S. Wah, and Jon M. Erlandson",
+      "year": "2012",
+      "type": "Peer-reviewed research article, Quaternary Research",
+      "description": "For readers intrigued by the mystery of the supposed mammoth-roasting sites, this study offers a fascinating example of archaeological interpretations being reconsidered through new scientific methods. It explores evidence of prehistoric burning while examining whether the fires can be connected to human activity.",
+      "url": "https://doi.org/10.1016/j.yqres.2012.06.006"
+    }
+  ],
+  "references": [
+    {
+      "number": 1,
+      "citation": "Rebecca L. Anderson, Roger Byrne, and Todd Dawson, “Stable Isotope Evidence for a Foggy Climate on Santa Cruz Island, California at ~16,600 Cal. Yr. B.P.,” <i>Palaeogeography, Palaeoclimatology,</i> <i>Palaeoecology</i> 262 (2008): 176–81, <a href=\"https://doi.org/10.1016/j.palaeo.2008.03.004\">https://doi.org/10.1016/j.palaeo.2008.03.004</a>.",
+      "returns": [
+        "cite-1-1"
+      ]
+    },
+    {
+      "number": 2,
+      "citation": "Anderson, Byrne, and Dawson, “Stable Isotope Evidence,” 179–81.",
+      "returns": [
+        "cite-2-1"
+      ]
+    },
+    {
+      "number": 3,
+      "citation": "Leslie Reeder-Myers, Jon M. Erlandson, Daniel R. Muhs, and Torben C. Rick, “Sea Level, Paleogeography, and Archeology on California’s Northern Channel Islands,” <i>Quaternary Research</i> 83, no. 2 (2015): 263–65, <a href=\"https://doi.org/10.1016/j.yqres.2015.01.002\">https://doi.org/10.1016/j.yqres.2015.01.002</a>.",
+      "returns": [
+        "cite-3-1"
+      ]
+    },
+    {
+      "number": 4,
+      "citation": "Chance D. Hannold, Yang Wang, Xiaoming Wang, Regan Dunn, and Jonathan Hoffman, “Diets and Environments of Late Pleistocene Pygmy and Columbian Mammoths: Isotopic Evidence from Southern California,” <i>PLOS ONE</i> 21, no. 1 (2026): e0338674, 2–3, <a href=\"https://doi.org/10.1371/journal.pone.0338674\">https://doi.org/10.1371/journal.pone.0338674</a>. The authors describe a minimum island–mainland distance of approximately seven kilometers during glacial sea-level lowstands.",
+      "returns": [
+        "cite-4-1"
+      ]
+    },
+    {
+      "number": 5,
+      "citation": "John B. West, “Why Doesn't the Elephant Have a Pleural Space?,” <i>News in Physiological Sciences</i> 17, no. 2 (2002): 47–50, <a href=\"https://doi.org/10.1152/nips.01374.2001\">https://doi.org/10.1152/nips.01374.2001</a>. See especially p. 47 for elephant swimming behavior and trunk-assisted breathing.",
+      "returns": [
+        "cite-5-1"
+      ]
+    },
+    {
+      "number": 6,
+      "citation": "Larry D. Agenbroad, “New Absolute Dates and Comparisons for California’s <i>Mammuthus exilis</i>,” <i>Deinsea</i> 9 (2003): 1–16, 6–7; Larry D. Agenbroad, John R. Johnson, Don Morris, and Thomas W. Stafford Jr., “Mammoths and Humans as Late Pleistocene Contemporaries on Santa Rosa Island,” in <i>Proceedings of the Sixth California Islands Symposium</i>, ed. David K. Garcelon and Catherine A. Schwemm (Arcata, CA: Institute for Wildlife Studies, 2005), 5.",
+      "returns": [
+        "cite-6-1"
+      ]
+    },
+    {
+      "number": 7,
+      "citation": "Daniel R. Muhs et al., “Late Quaternary Sea-Level History and the Antiquity of Mammoths (<i>Mammuthus exilis</i> and <i>Mammuthus columbi</i>), Channel Islands National Park, California, USA,” <i>Quaternary Research</i> 83, no. 3 (2015): 515–17, <a href=\"https://doi.org/10.1016/j.yqres.2015.03.001;\">https://doi.org/10.1016/j.yqres.2015.03.001;</a> Jeffrey S. Pigati, Daniel R. Muhs, and John P. McGeehin, “On the Importance of Stratigraphic Control for Vertebrate Fossil Sites in Channel Islands National Park, California, USA: Examples from New Mammuthus Finds on San Miguel Island,” <i>Quaternary International</i> 443 (2017): 137.",
+      "returns": [
+        "cite-7-1"
+      ]
+    },
+    {
+      "number": 8,
+      "citation": "Agenbroad, “New Absolute Dates and Comparisons,” 4, 7, fig. 5. Agenbroad discusses elderly individuals whose mandibular teeth had disappeared, although their jaws retained evidence of continued mastication.",
+      "returns": [
+        "cite-8-1"
+      ]
+    },
+    {
+      "number": 9,
+      "citation": "Agenbroad et al., “Mammoths and Humans,” 5; John R. Johnson, Thomas W. Stafford Jr., Henry O. Ajie, and Don P. Morris, “Arlington Springs Revisited,” in <i>Proceedings of the Fifth California Islands</i> <i>Symposium</i>, ed. David R. Browne, K. L. Mitchell, and H. W. Chaney (Santa Barbara, CA: Santa Barbara Museum of Natural History, 2002), 543–44.",
+      "returns": [
+        "cite-9-1"
+      ]
+    },
+    {
+      "number": 10,
+      "citation": "George L. W. Perry, Andrew B. Wheeler, Jamie R. Wood, and Janet M. Wilmshurst, “A High-Precision Chronology for the Rapid Extinction of New Zealand Moa (Aves, Dinornithiformes),” <i>Quaternary</i> <i>Science Reviews</i> 105 (2014): 126–27, <a href=\"https://doi.org/10.1016/j.quascirev.2014.09.025;\">https://doi.org/10.1016/j.quascirev.2014.09.025;</a> “Moa,” <i>Te Ara:</i> <i>The Encyclopedia of New Zealand</i>, <a href=\"https://teara.govt.nz/en/moa/print\">https://teara.govt.nz/en/moa/print</a>. The archaeological record includes extensive moa butchery sites, and estimates of body mass reach approximately 250 kilograms for the largest females.",
+      "returns": [
+        "cite-10-1"
+      ]
+    },
+    {
+      "number": 11,
+      "citation": "“Moa,” <i>Te Ara: The Encyclopedia of New Zealand</i>, section “Moa and People.” The archaeological evidence includes moa hunting locations, extensive middens, and the use of moa bones in tools and ornaments.",
+      "returns": [
+        "cite-11-1"
+      ]
+    },
+    {
+      "number": 12,
+      "citation": "Perry et al., “High-Precision Chronology,” 126. The authors reconstruct a geographically widespread extinction event occurring within approximately one to two centuries.",
+      "returns": [
+        "cite-12-1"
+      ]
+    },
+    {
+      "number": 13,
+      "citation": "Morten E. Allentoft et al., “Extinct New Zealand Megafauna Were Not in Decline before Human Colonization,” <i>Proceedings of the National Academy of Sciences</i> 111, no. 13 (2014): 4922–27, especially 4922–23, <a href=\"https://doi.org/10.1073/pnas.1314972111\">https://doi.org/10.1073/pnas.1314972111</a>. The authors analyzed ancient DNA from 281 individuals representing four moa species and found no evidence of sustained genetic decline before Polynesian settlement.",
+      "returns": [
+        "cite-13-1"
+      ]
+    },
+    {
+      "number": 14,
+      "citation": "Hannold et al., “Diets and Environments,” 1–3. Published January 7, 2026.",
+      "returns": [
+        "cite-14-1"
+      ]
+    },
+    {
+      "number": 15,
+      "citation": "Hannold et al., “Diets and Environments,” 20–23. Carbon and oxygen isotope analyses suggest diets dominated by C3 plants and relatively moist conditions for many sampled island mammoths, with some individual variation. The authors emphasize that additional radiometric dating is necessary to establish how their observations relate to the chronology of mammoth extinction.",
+      "returns": [
+        "cite-15-1"
+      ]
+    },
+    {
+      "number": 16,
+      "citation": "Hannold et al., “Diets and Environments,” 23. The authors specifically recommend additional radiometric dating and expanded isotopic sampling to clarify the relationship between climatic change and mammoth extinction.",
+      "returns": [
+        "cite-16-1"
+      ]
+    },
+    {
+      "number": 17,
+      "citation": "Johnson et al., “Arlington Springs Revisited,” 541, 544; Santa Barbara Museum of Natural History, “SB Museum of Natural History Returns Chumash Remains and Objects,” May 5, 2022, <a href=\"https://www.sbnature.org/publications/definitive/92/sb-museum-of-natural-history-returns-chumash-\">https://www.sbnature.org/publications/definitive/92/sb-museum-of-natural-history-returns-chumash-</a> remains-and-objects.",
+      "returns": [
+        "cite-17-1"
+      ]
+    },
+    {
+      "number": 18,
+      "citation": "Johnson et al., “Arlington Springs Revisited,” 541–43, especially table 2. The authors discuss discrepancies among earlier radiocarbon determinations and the effects of contamination and chemical deterioration upon dating the remains.",
+      "returns": [
+        "cite-18-1"
+      ]
+    },
+    {
+      "number": 19,
+      "citation": "Johnson et al., “Arlington Springs Revisited,” 543–44. The preferred purified collagen measurement, CAMS-16810, was 10,960 ± 80 conventional radiocarbon years BP. See also Mark Hardiman, Andrew C. Scott, Nicholas Pinter, R. Scott Anderson, Ana Ejarque, Alice Carter-Champion, and Richard A. Staff, “Fire History on the California Channel Islands Spanning Human Arrival in the Americas,” <i>Philosophical Transactions of the Royal Society B: Biological Sciences</i> 371, no. 1696 (2016): 20150167, 2–3, <a href=\"https://doi.org/10.1098/rstb.2015.0167\">https://doi.org/10.1098/rstb.2015.0167</a> for the calibrated chronology.",
+      "returns": [
+        "cite-19-1"
+      ]
+    },
+    {
+      "number": 20,
+      "citation": "Santa Barbara Museum of Natural History, “SB Museum of Natural History Returns Chumash Remains and Objects,” May 5, 2022. The museum confirms that the Arlington Springs remains were included in the material returned to the Santa Ynez Band of Chumash Indians in April 2022 under the Native American Graves Protection and Repatriation Act.",
+      "returns": [
+        "cite-20-1"
+      ]
+    },
+    {
+      "number": 21,
+      "citation": "Jon M. Erlandson et al., “Paleoindian Seafaring, Maritime Technologies, and Coastal Foraging on California’s Channel Islands,” <i>Science</i> 331, no. 6021 (2011): 1181–83, especially 1182, fig. 1 and table 1, <a href=\"https://doi.org/10.1126/science.1201477\">https://doi.org/10.1126/science.1201477</a>. The Paleocoastal sites discussed include CA-SRI-512 on Santa Rosa Island and the Cardwell Bluffs localities on San Miguel Island.",
+      "returns": [
+        "cite-21-1"
+      ]
+    },
+    {
+      "number": 22,
+      "citation": "Agenbroad et al., “Mammoths and Humans,” 5; Johnson et al., “Arlington Springs Revisited,” 543, table 2.",
+      "returns": [
+        "cite-22-1"
+      ]
+    },
+    {
+      "number": 23,
+      "citation": "Hardiman et al., “Fire History,” 8, fig. 3, and 9. Their modeled interval for the earliest human appearance on Santarosae is approximately 13,590–12,720 calibrated years BP at 95.4% confidence. The modeled chronology supports possible contemporaneity but does not demonstrate direct human–mammoth interaction.",
+      "returns": [
+        "cite-23-1"
+      ]
+    },
+    {
+      "number": 24,
+      "citation": "Agenbroad et al., “Mammoths and Humans,” 3–4, 6; Phil C. Orr and Rainer Berger, “The Fire Areas on Santa Rosa Island, California,” <i>Proceedings of the National Academy of Sciences</i> 56, no. 5 (1966): 1409–16, <a href=\"https://doi.org/10.1073/pnas.56.5.1409\">https://doi.org/10.1073/pnas.56.5.1409</a>.",
+      "returns": [
+        "cite-24-1"
+      ]
+    },
+    {
+      "number": 25,
+      "citation": "Orr and Berger, “Fire Areas,” 1409–11; Torben C. Rick, John S. Wah, and Jon M. Erlandson, “Re-evaluating the Origins of Late Pleistocene Fire Areas on Santa Rosa Island, California, USA,” <i>Quaternary Research</i> 78, no. 2 (2012): 355, <a href=\"https://doi.org/10.1016/j.yqres.2012.06.006\">https://doi.org/10.1016/j.yqres.2012.06.006</a>.",
+      "returns": [
+        "cite-25-1"
+      ]
+    },
+    {
+      "number": 26,
+      "citation": "Orr and Berger, “Fire Areas,” 1411–12. They compare effects of recent fires and discuss sediment reddening produced by prolonged heating.",
+      "returns": [
+        "cite-26-1"
+      ]
+    },
+    {
+      "number": 27,
+      "citation": "Orr and Berger, “Fire Areas,” 1412–15; Rick, Wah, and Erlandson, “Re-evaluating the Origins,” 353. The later review describes historically proposed cultural fire areas with reported ages exceeding 37,000 years BP; such dates alone do not establish human activity.",
+      "returns": [
+        "cite-27-1"
+      ]
+    },
+    {
+      "number": 28,
+      "citation": "John E. Cushing, Adrian M. Wenner, Elmer Noble, and Marla Daily, “A Groundwater Hypothesis for the Origin of ‘Fire Areas’ on the Northern Channel Islands, California,” <i>Quaternary Research</i> 26, no. 2 (1986): 207–10.",
+      "returns": [
+        "cite-28-1"
+      ]
+    },
+    {
+      "number": 29,
+      "citation": "Cushing et al., “Groundwater Hypothesis,” 212–14, especially 213 for Quarry 12 and 214, fig. 5, showing the superficially discolored tusk. The authors discuss iron and manganese staining and the absence of convincing thermal alteration in examined material.",
+      "returns": [
+        "cite-29-1"
+      ]
+    },
+    {
+      "number": 30,
+      "citation": "Cushing et al., “Groundwater Hypothesis,” 215–16. The authors propose low-temperature groundwater and geochemical processes as an explanation for the discolored features and remains.",
+      "returns": [
+        "cite-30-1"
+      ]
+    },
+    {
+      "number": 31,
+      "citation": "Rick, Wah, and Erlandson, “Re-evaluating the Origins,” 356, 358–59. The authors sampled six red features near Radio Point and investigated charcoal, dating, and sediment mineralogy.",
+      "returns": [
+        "cite-31-1"
+      ]
+    },
+    {
+      "number": 32,
+      "citation": "Rick, Wah, and Erlandson, “Re-evaluating the Origins,” 358–60, especially 358, table 1, for the charcoal observations and the mineralogical findings.",
+      "returns": [
+        "cite-32-1"
+      ]
+    },
+    {
+      "number": 33,
+      "citation": "Rick, Wah, and Erlandson, “Re-evaluating the Origins,” 358, table 2, and 359–60. The investigated features yielded calibrated ages of approximately 27,500–11,400 years BP, with some significantly predating securely documented human settlement.",
+      "returns": [
+        "cite-33-1"
+      ]
+    },
+    {
+      "number": 34,
+      "citation": "Rick, Wah, and Erlandson, “Re-evaluating the Origins,” 356, 359–60. One investigated feature occurred within the boundaries of archaeological site CA-SRI-512 but lacked clear indications of deliberate construction or human modification.",
+      "returns": [
+        "cite-34-1"
+      ]
+    },
+    {
+      "number": 35,
+      "citation": "Reeder-Myers et al., “Sea Level, Paleogeography, and Archeology,” 265, table 1. The reconstructed island areas are approximately 2,147 km² at 20,000 years ago and 1,465 km² at approximately 13,090 years ago.",
+      "returns": [
+        "cite-35-1"
+      ]
+    },
+    {
+      "number": 36,
+      "citation": "Reeder-Myers et al., “Sea Level, Paleogeography, and Archeology,” 265–67; Agenbroad et al., “Mammoths and Humans,” 5. Reeder-Myers and colleagues identify the period between approximately 11.5 and 8.8 ka as one of particularly rapid land loss. The directly dated mammoth vertebra predates this interval.",
+      "returns": [
+        "cite-36-1"
+      ]
+    },
+    {
+      "number": 37,
+      "citation": "Philip W. Signor III and Jere H. Lipps, “Sampling Bias, Gradual Extinction Patterns and Catastrophes in the Fossil Record,” in <i>Geological Implications of Impacts of Large Asteroids and Comets on the Earth</i>, ed. Leon T. Silver and Peter H. Schultz, Geological Society of America Special Paper 190 (Boulder, CO: Geological Society of America, 1982), 291–96, <a href=\"https://doi.org/10.1130/SPE190-p291\">https://doi.org/10.1130/SPE190-p291</a>. Incomplete sampling makes the last observed fossil occurrence potentially older than a species’ actual extinction.",
+      "returns": [
+        "cite-37-1"
+      ]
+    },
+    {
+      "number": 38,
+      "citation": "Hardiman et al., “Fire History,” 7. The study presents 49 radiocarbon determinations from Arlington Canyon and identifies a concentration of dates between approximately 14,000 and 12,500 calibrated years BP. See also Hardiman et al., “Fire History,” 7–8, fig. 3, for calibrated mammoth and charcoal chronologies.",
+      "returns": [
+        "cite-38-1"
+      ]
+    },
+    {
+      "number": 39,
+      "citation": "Hardiman et al., “Fire History,” 7. The authors explicitly distinguish increased deposition or preservation of charcoal from increased wildfire frequency. The fluvial record may reflect sedimentary processes, vegetation change, altered fire regimes, or combinations of these influences.",
+      "returns": [
+        "cite-39-1"
+      ]
+    },
+    {
+      "number": 40,
+      "citation": "R. Scott Anderson, Scott Starratt, Renata M. Brunner Jass, and Nicholas Pinter, “Fire and Vegetation History on Santa Rosa Island, Channel Islands, and Long-Term Environmental Change in Southern California,” <i>Journal of Quaternary Science</i> 25, no. 5 (2010): 782–97, especially 782, <a href=\"https://doi.org/10.1002/jqs.1358\">https://doi.org/10.1002/jqs.1358</a>. The Soledad Pond record documents vegetation changes by approximately 11,800 years ago; its chronology should not be used to establish what mammoths ate immediately before their last known occurrence.",
+      "returns": [
+        "cite-40-1"
+      ]
+    },
+    {
+      "number": 41,
+      "citation": "Hannold et al., “Diets and Environments,” 21–23. On p. 23, the authors recommend radiometric dating of additional fossils and expanded isotopic sampling to clarify the relationship between climatic change and mammoth extinction.",
+      "returns": [
+        "cite-41-1"
+      ]
+    },
+    {
+      "number": 42,
+      "citation": "Rick, Wah, and Erlandson, “Re-evaluating the Origins,” 359–60; Hardiman et al., “Fire History,” 9; Hannold et al., “Diets and Environments,” 23. The proposed avenues of further research are a synthesis of the limitations identified in these studies, not a claim that any one future discovery would independently establish the cause of extinction.",
+      "returns": [
+        "cite-42-1"
+      ]
+    },
+    {
+      "number": 43,
+      "citation": "Reeder-Myers et al., “Sea Level, Paleogeography, and Archeology,” 263–67. Rising sea levels submerged substantial parts of Santarosae’s ancient coastal landscape; submerged camps and carcasses are potential, not demonstrated, archaeological finds.",
+      "returns": [
+        "cite-43-1"
+      ]
+    },
+    {
+      "number": 44,
+      "citation": "Agenbroad et al., “Mammoths and Humans,” 5–6; Rick, Wah, and Erlandson, “Re-evaluating the Origins,” 359–60; Hannold et al., “Diets and Environments,” 23. The proposed discoveries are hypothetical ways of testing the chronology and human-interaction hypotheses, not currently documented finds.",
+      "returns": [
+        "cite-44-1"
+      ]
+    },
+    {
+      "number": 45,
+      "citation": "Reeder-Myers et al., “Sea Level, Paleogeography, and Archeology,” 263–67. The authors reconstruct how rising seas reduced and ultimately partitioned Santarosae.",
+      "returns": [
+        "cite-45-1"
+      ]
+    }
+  ]
+}

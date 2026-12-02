@@ -1,17 +1,25 @@
 const one = (selector, root = document) => root.querySelector(selector);
 const many = (selector, root = document) => [...root.querySelectorAll(selector)];
-const menu = one('#mobile-navigation'), toggle = one('.menu-toggle');
+const menu = one('#mobile-navigation');
+const toggles = many('.mast .menu-toggle');
+const mobileNavigation = matchMedia('(max-width: 1000px)');
+
 function showMenu(open) {
   menu.classList.toggle('is-open', open);
   menu.inert = !open;
-  toggle.setAttribute('aria-expanded', String(open));
+  for (const toggle of toggles) toggle.setAttribute('aria-expanded', String(open));
 }
-toggle.onclick = () => showMenu(menu.inert);
-document.addEventListener('click', e => {
-  if (!e.target.closest('.mast')) showMenu(false);
+
+for (const toggle of toggles) toggle.onclick = () => showMenu(menu.inert);
+mobileNavigation.addEventListener('change', () => showMenu(false));
+document.addEventListener('click', event => {
+  if (!mobileNavigation.matches && !event.target.closest('.mast')) showMenu(false);
 });
-document.addEventListener('keydown', e => {
-  if (e.key === 'Escape' && !menu.inert) { showMenu(false); toggle.focus(); }
+document.addEventListener('keydown', event => {
+  if (event.key === 'Escape' && !menu.inert) {
+    showMenu(false);
+    toggles.find(toggle => toggle.getClientRects().length)?.focus();
+  }
 });
 one('.back')?.addEventListener('click', event => {
   if (document.referrer && new URL(document.referrer).origin === location.origin && history.length > 1) {
@@ -37,10 +45,51 @@ for (const button of many('[data-size]')) button.onclick = () => {
 for (const choice of many('[data-map]')) choice.onclick = () => {
   const fig = choice.closest('figure'), link = one('.enlarge', fig);
   const url = choice.dataset.image;
-  one('img',link).src = link.href = url;
+  one('img',link).src = url;
+  link.href = choice.dataset.fullImage || url;
   one('img',link).alt = choice.dataset.alt;
   for (const item of many('[data-map]',fig)) item.setAttribute('aria-pressed', String(item === choice));
 };
+// Keep an exact return location for every note visited in this document.
+const origins = new Map();
+let highlighted, highlightTimer;
+function highlight(target) {
+  highlighted?.classList.remove('citation-arrival');
+  clearTimeout(highlightTimer);
+  if (!target?.matches('[id^="note-"], [id^="cite-"]')) return;
+  highlighted = target;
+  target.classList.add('citation-arrival');
+  highlightTimer = setTimeout(() => target.classList.remove('citation-arrival'), 1800);
+}
+
+function followCitation(id) {
+  const target = document.getElementById(id);
+  if (!target) return;
+  if (location.hash !== '#' + id) history.pushState(null, '', '#' + id);
+  target.focus({preventScroll: true});
+  target.scrollIntoView({block: 'start'});
+  highlight(target);
+}
+
+one('.article-page main')?.addEventListener('click', event => {
+  if (event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+  const link = event.target.closest('.manuscript a[id][href^="#note-"], .return-to-text');
+  if (!link) return;
+  event.preventDefault();
+  if (link.matches('.return-to-text')) {
+    followCitation(origins.get('note-' + link.dataset.return) || link.hash.slice(1));
+  } else {
+    const id = link.hash.slice(1);
+    origins.set(id, link.id);
+    const note = document.getElementById(id);
+    const returnLink = note && one('.return-to-text', note);
+    if (returnLink) returnLink.href = '#' + link.id;
+    followCitation(id);
+  }
+});
+window.addEventListener('hashchange', () => highlight(document.getElementById(location.hash.slice(1))));
+highlight(document.getElementById(location.hash.slice(1)));
+
 const viewer = one('#viewer');
 if (viewer) {
   const canvas = one('.canvas', viewer);
@@ -102,6 +151,8 @@ if (viewer) {
     const figure = link.closest('figure');
     one('#viewer-title', viewer).textContent = one('summary b', figure).textContent;
     info.innerHTML = one('.info', figure).innerHTML;
+    canvas.style.height = '';
+    image.style.width = '';
     info.hidden = true;
     infoButton.setAttribute('aria-expanded', 'false');
     image.alt = one('img', link).alt;
@@ -179,12 +230,29 @@ if (viewer) {
   canvas.addEventListener('touchend', endPinch);
   canvas.addEventListener('touchcancel', endPinch);
 }
-document.addEventListener('click',e=>{
-  const opener=e.target.closest('[data-register]');
-  if(opener){const panel=document.getElementById(opener.dataset.register);panel.showModal();panel.scrollTop=0;}
-  if(e.target.closest('.close')) e.target.closest('dialog').close();
-  if(e.target.matches('dialog.register')) {
-    const rect=e.target.getBoundingClientRect();
-    if(e.clientX<rect.left||e.clientX>rect.right||e.clientY<rect.top||e.clientY>rect.bottom)e.target.close();
-  }
+const registerOpeners = new WeakMap();
+for (const panel of many('dialog.register')) {
+  one('.close', panel).onclick = () => panel.close();
+  panel.addEventListener('close', () => registerOpeners.get(panel)?.focus({preventScroll: true}));
+  let backdropPress = false;
+  const outside = event => {
+    if (event.target !== panel) return false;
+    const rect = panel.getBoundingClientRect();
+    return event.clientX < rect.left || event.clientX > rect.right ||
+      event.clientY < rect.top || event.clientY > rect.bottom;
+  };
+  panel.addEventListener('pointerdown', event => { backdropPress = outside(event); });
+  panel.addEventListener('click', event => {
+    if (backdropPress && outside(event)) panel.close();
+    backdropPress = false;
+  });
+}
+document.addEventListener('click', event => {
+  const opener = event.target.closest('[data-register]');
+  if (!opener) return;
+  const panel = document.getElementById(opener.dataset.register);
+  if (!panel || panel.open) return;
+  registerOpeners.set(panel, opener);
+  panel.showModal();
+  panel.scrollTop = 0;
 });

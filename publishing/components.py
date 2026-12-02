@@ -1,65 +1,231 @@
-"""Static publishing components. Generate from approved content before deployment."""
+"""Shared renderers for Mnemosyne's manifest-driven static publications."""
+
 from html import escape
 import re
 
-def source_records(raw):
-    # A source starts only with a bracketed source ID following a list number.
-    pattern = r'(?m)^\s*\d+\.[\s\u200b]*\[([A-Z0-9]+)\]\s*'
-    pieces = re.split(pattern, raw)
-    records = []
-    for ident, content in zip(pieces[1::2], pieces[2::2]):
-        heading, rest = content.strip().split(' — ', 1)
-        # Manifest extraction preserves the author's line-ending zero-width separator.
-        use, citation = re.split(r'\u200b\s*\n', rest, maxsplit=1)
-        citation = ' '.join(citation.split()).replace('\u200b','')
-        urls = re.findall(r'https?://\S+',citation)
-        records.append((ident,heading,' '.join(use.split()),citation,urls))
-    assert len(records) == len(set(r[0] for r in records)) and records
-    return records
 
-def register(number,records):
-    items=[]
-    for ident,author,use,citation,urls in records:
-        for url in urls: citation=citation.replace(url,'').strip()
-        links=' '.join(f'<a href="{escape(u.rstrip("."))}">Original publication</a>' for u in urls)
-        items.append(f'<li><b>[{ident}]</b> <strong>{escape(author)}</strong><p>{escape(citation)}</p><small>{escape(use)}</small>{links}</li>')
-    return f'<dialog class="register" id="sources-{number}" aria-labelledby="ref-{number}"><button class="close" aria-label="Close references">×</button><header>Figure {number}<h2 id="ref-{number}">References</h2></header><ul>{"".join(items)}</ul></dialog>'
+def menu_button():
+    return ('<button class="menu-toggle" type="button" aria-expanded="false" '
+            'aria-controls="mobile-navigation">MENU <span class="hamburger" '
+            'aria-hidden="true"><i></i><i></i><i></i></span></button>')
 
-def banner(meta,kind,prefix):
-    url=prefix+meta['path']
-    search=escape(' '.join([meta[k] for k in ('title','subtitle','description','author','type')]+meta['tags']),quote=True)
-    return f'''<article class="banner type-{kind}" style="--accent:{meta['accent']}" data-search="{search}"><img src="{url}thumbnail.jpg" alt=""><div><span class="classification">{meta['type']}</span><h2><a href="{url}index.html">{escape(meta['title'])}</a></h2><i>{escape(meta['subtitle'])}</i><p>{escape(meta['description'])}</p><small><strong>{meta['author']}</strong> · {meta['date']}</small></div></article>'''
 
-def shell(title, body, prefix, accent, *, article=False):
-    destinations = [('Home', ''), ('Monthly Collections', 'monthly-collections/'),
-                    ('Kids', 'kids/'), ('Articles', 'articles/'),
-                    ('Chats', 'chats/'), ('About', 'about/')]
-    if article:
-        destinations.append(('Explore', 'explore/'))
-    nav = ''.join(f'<a href="{prefix}{path}index.html">{name}</a>' for name, path in destinations)
+def institutional_navigation(homepage, prefix):
+    """Reuse the homepage's emblem, menu button and configured destinations."""
+    header = re.search(r'<header class="gallery-header">(.*?)</header>', homepage, re.S)[1]
+    logo = re.search(r'<a class="gallery-logo".*?</a>', header, re.S)[0]
+    logo = logo.replace('href="/"', f'href="{prefix}index.html"')
+    logo = logo.replace('src="assets/', f'src="{prefix}assets/')
+    button = re.search(r'<button class="menu-toggle".*?</button>', header, re.S)[0]
+    return f'<div class="gallery-header institutional-mobile">{logo}{button}</div>'
+
+
+def navigation_links(destinations, prefix):
+    links = []
+    for destination in destinations:
+        label = escape(destination['label'])
+        if destination['ready'] and destination['href']:
+            links.append(f'<a href="{prefix}{escape(destination["href"].lstrip("/"))}index.html">{label}</a>')
+        else:
+            links.append(f'<button type="button" aria-disabled="true" title="Coming soon">{label}</button>')
+    return ''.join(links)
+
+
+def shell(title, body, prefix, homepage, destinations, *, article=None):
+    nav = navigation_links(destinations, prefix)
     assets = prefix + 'assets/publishing/'
-    homepage = prefix + 'assets/images/homepage/'
-    menu_button = """<button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-navigation">MENU <span class="hamburger" aria-hidden="true"><i></i><i></i><i></i></span></button>"""
+    images = prefix + 'assets/images/homepage/'
+    mobile = institutional_navigation(homepage, prefix)
     if article:
-        bar = f"""<div class="article-bar">
+        nav += f'<a class="desktop-menu-only" href="{prefix}explore/index.html">Explore</a>'
+        bar = f'''<div class="article-bar">
           <a class="back" href="{prefix}articles/index.html"><span aria-hidden="true">←</span> Back</a>
           <a class="brand" href="{prefix}index.html"><img alt="Mnemosyne" src="{assets}logo.png"></a>
-          {menu_button}
-        </div>"""
+          {menu_button()}
+        </div>{mobile}'''
+        kind = 'article-page'
+        accent = article['accent']
+        description = f'<meta name="description" content="{escape(article["description"])}">'
     else:
-        bar = f"""<div class="gallery-header">
-          <a class="gallery-logo" href="{prefix}index.html" aria-label="Mnemosyne home"><img src="{homepage}mnemosyne-logo-dark.webp" width="1491" height="1241" alt=""></a>
+        bar = f'''<div class="listing-desktop gallery-header">
+          <a class="gallery-logo" href="{prefix}index.html" aria-label="Mnemosyne home"><img src="{images}mnemosyne-logo-dark.webp" width="1491" height="1241" alt=""></a>
           <nav class="desktop-nav" aria-label="Main navigation" data-navigation>{nav}</nav>
-          <button class="sound-toggle" type="button" aria-pressed="false" data-track="{prefix}assets/audio/homepage-ambience.wav"><img class="sound-zigzag" src="{homepage}page-element-sound.webp" alt=""><span>Sound Off</span></button>
-          {menu_button}
-        </div>"""
-    kind = 'article-page' if article else 'listing-page'
-    return f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{escape(title)} | Mnemosyne</title>
-    <link rel="stylesheet" href="{prefix}assets/css/homepage.css"><link rel="stylesheet" href="{assets}publishing.css">
-    <script defer src="{prefix}assets/js/ambience.js"></script><script defer src="{assets}publishing.js"></script></head>
-    <body class="{kind}" style="--accent:{accent}"><header class="mast">{bar}
-      <div class="mobile-menu" id="mobile-navigation" inert><nav aria-label="Mobile navigation" data-navigation>{nav}</nav></div>
-    </header><main>{body}</main></body></html>"""
+          <button class="sound-toggle" type="button" aria-pressed="false" data-track="{prefix}assets/audio/homepage-ambience.wav"><img class="sound-zigzag" src="{images}page-element-sound.webp" alt=""><span>Sound Off</span></button>
+        </div>{mobile}'''
+        kind = 'listing-page'
+        accent = '#444039'
+        description = ''
+    panel = f'<div class="mobile-menu" id="mobile-navigation" inert><nav aria-label="Site navigation" data-navigation>{nav}</nav></div>'
+    return f'''<!doctype html>
+<html lang="en-US"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>{escape(title)} | Mnemosyne</title>{description}
+<link rel="stylesheet" href="{prefix}assets/css/homepage.css">
+<link rel="stylesheet" href="{assets}publishing.css?v=2">
+<script defer src="{prefix}assets/js/ambience.js"></script>
+<script defer src="{assets}publishing.js?v=2"></script></head>
+<body class="{kind}" style="--accent:{escape(accent)}"><header class="mast">{bar}
+{panel}</header>
+<main>{body}</main></body></html>
+'''
+
+
+def publication_classification(meta):
+    label = meta.get('discipline') if meta['type'].lower() == 'chat' else None
+    return f'<span class="classification">{escape(label or meta["type"])}</span>'
+
+
+def banner(meta, kind, prefix, *, heading='h2'):
+    url = prefix + meta['path']
+    search = escape(' '.join([meta.get(k, '') for k in (
+        'title', 'subtitle', 'description', 'author', 'type', 'discipline')] + meta.get('tags', [])))
+    institution = f'<span class="banner-institution">{escape(meta["institution"])}</span>' if meta.get('institution') else ''
+    if meta.get('institution_logo') and institution:
+        institution = (f'<span class="banner-institution"><img src="{escape(url + meta["institution_logo"])}" '
+                       f'alt="">{escape(meta["institution"])}</span>')
+    subtitle = f'<i>{escape(meta["subtitle"])}</i>' if meta.get('subtitle') else ''
+    description = f'<p>{escape(meta["description"])}</p>' if meta.get('description') else ''
+    return f'''<article class="banner type-{kind}" style="--accent:{escape(meta["accent"])}" data-search="{search}">
+<img src="{escape(url + meta["thumbnail"])}" alt=""><div>{publication_classification(meta)}
+<{heading} class="banner-title"><a href="{escape(url)}index.html">{escape(meta["title"])}</a></{heading}>
+{subtitle}{description}<small><strong>{escape(meta["author"])}</strong> · {escape(meta["date"])}</small>{institution}</div></article>'''
+
+
+def entrance(meta):
+    icon = '<svg viewBox="0 0 18 18" aria-hidden="true" focusable="false"><path d="{path}"/></svg>'
+    minus = icon.format(path='M4.5 9h9')
+    plus = icon.format(path='M4.5 9h9 M9 4.5v9')
+    controls = f'''<div class="reader" role="group" aria-label="Reading size">
+<button type="button" data-size="standard" aria-label="Standard text size, 12 points" disabled>{minus}</button>
+<span>Aa</span>
+<button type="button" data-size="large" aria-label="Enlarged text size, 14 points">{plus}</button></div>'''
+    hero = ''
+    if meta.get('hero'):
+        view = ''.join(f'--hero-{k}:{escape(str(v))};' for k, v in meta.get('hero_view', {}).items())
+        hero = f'<div class="hero" style="{view}"><img src="{escape(meta["hero"])}" alt="{escape(meta.get("hero_alt", ""))}"></div>'
+    subtitle = f'<i>{escape(meta["subtitle"])}</i>' if meta.get('subtitle') else ''
+    advisories = ''.join(f'<li>{escape(advisory)}</li>' for advisory in meta.get('advisories', []))
+    if advisories:
+        advisories = f'<ul class="advisories" aria-label="Content advisories">{advisories}</ul>'
+    return f'''{controls}<header class="entrance">{hero}{publication_classification(meta)}
+<h1>{escape(meta["title"])}</h1>{subtitle}<strong>{escape(meta["author"])}</strong>
+<time>{escape(meta["date"])}</time>{advisories}</header>'''
+
+
+def figure(data):
+    number = escape(data['number'])
+    variants = data.get('variants', [])
+    choices = ''.join(
+        f'<button type="button" data-map="{escape(v["key"])}" aria-pressed="{str(v["image"] == data["image"]).lower()}" '
+        f'data-image="{escape(v["image"])}" data-full-image="{escape(v.get("full_image", v["image"]))}" '
+        f'data-alt="{escape(v["alt"])}">{escape(v["label"])}</button>' for v in variants)
+    if choices:
+        choices = f'<div class="choices" role="group" aria-label="Coastline date">{choices}</div>'
+    credit = f'<p class="credit">{data["visible_credit"]}</p>' if data.get('visible_credit') else ''
+    source = f'<div class="source">{data["source"]}</div>' if data.get('source') else ''
+    register_button = (f'<button type="button" data-register="sources-{number}">Figure references</button>'
+                       if data.get('references') else '')
+    return f'''<figure id="figure-{number}" class="{escape(data["format"])}">{choices}
+<a class="enlarge" href="{escape(data.get("full_image", data["image"]))}" aria-label="Enlarge Figure {number}"><img loading="lazy" src="{escape(data["image"])}" alt="{escape(data["alt"])}"></a>
+<figcaption>{credit}<details><summary><b>Figure {number}</b><span>Caption &amp; sources <i class="caption-chevron" aria-hidden="true"></i></span></summary>
+<div class="info"><p>{data["caption"]}</p>{source}{register_button}</div></details></figcaption></figure>'''
+
+
+def register(number, records):
+    items = []
+    for record in records:
+        links = ' '.join(f'<a href="{escape(url)}">Original publication</a>' for url in record.get('urls', []))
+        items.append(f'<li><b>[{escape(record["id"])}]</b> <strong>{escape(record["heading"])}</strong>'
+                     f'<p>{record["citation"]}</p><small>{record["use"]}</small>{links}</li>')
+    number = escape(number)
+    return (f'<dialog class="register" id="sources-{number}" aria-labelledby="ref-{number}">'
+            f'<button type="button" class="close" aria-label="Close references" autofocus>×</button>'
+            f'<header>Figure {number}<h2 id="ref-{number}">References</h2></header><ul>{"".join(items)}</ul></dialog>')
+
+
+EXTERNAL_ICON = ('<svg viewBox="0 0 16 16" aria-hidden="true" focusable="false">'
+                 '<path d="M9 2.5h4.5V7m0-4.5-6 6m-1-4.5h-4v9.5h9.5v-4"/></svg>')
+
+
+def original_publication(url):
+    return f'<a class="scholarly-link" href="{escape(url)}">Original publication {EXTERNAL_ICON}</a>'
+
+
+def closing_section(heading, content, css_class):
+    return f'<section id="{css_class}" class="closing-section {css_class}"><h2>{heading}</h2>{content}</section>'
+
+
+def further_reading(readings):
+    entries = []
+    for reading in readings:
+        author = ' · '.join(escape(reading[key]) for key in ('author', 'year') if reading.get(key))
+        link = original_publication(reading['url']) if reading.get('url') else ''
+        entries.append(f'''<li><h3>{escape(reading["title"])}</h3>
+<p class="reading-author">{author}</p><p class="reading-type">{escape(reading.get("type", ""))}</p>
+<p class="reading-recommendation">{reading["description"]}</p>{link}</li>''')
+    return closing_section('Further Reading', f'<ul>{"".join(entries)}</ul>', 'further-reading')
+
+
+def references(notes):
+    entries = []
+    for note in notes:
+        number = note['number']
+        citation, urls = [], []
+        remaining = note['citation']
+        # The input carries approved hyperlinks as markup. All text and punctuation
+        # are preserved in the copyable citation and its original URLs stay intact.
+        for match in re.finditer(r'<a\b[^>]*href="(https?://[^"]+)"[^>]*>.*?</a>', remaining, re.S):
+            urls.append(match[1])
+            citation.append(match.span())
+        visible = remaining
+        for start, end in reversed(citation):
+            # Suppress the comma separating a displayed raw URL and collapse its
+            # final period into the preceding bibliographic sentence.
+            begin = start - 2 if visible[start-2:start] == ', ' else start
+            visible = visible[:begin] + visible[end:]
+        links = ' '.join(original_publication(url.replace('&amp;', '&')) for url in urls)
+        ret = (f'<a class="return-to-text" href="#{escape(note["returns"][0])}" data-return="{number}">Return to text</a>'
+               if note.get('returns') else '')
+        extra = f'<p class="reference-note">{note["note"]}</p>' if note.get('note') else ''
+        # An explicit disclosure exposes the original, including raw URLs, for
+        # selection and copying without depending on Clipboard API permissions.
+        copy = (f'<details class="full-citation"><summary>Full citation</summary><p>{remaining}</p></details>'
+                if urls else '')
+        actions = f'<div class="reference-actions">{links}{copy}{ret}</div>' if links or ret else ''
+        entries.append(f'''<li id="note-{number}" tabindex="-1"><span class="reference-number" aria-hidden="true">{number}</span>
+<div class="reference-content"><div class="reference-citation">{visible.strip()}</div>{extra}{actions}</div></li>''')
+    return closing_section('References', f'<ol role="list">{"".join(entries)}</ol>', 'article-references')
+
+
+def publication(meta, by_id, prefix):
+    blocks, registers = [], []
+    has_figures = False
+    for block in meta['manuscript']:
+        if block.get('movement'):
+            blocks.append('<hr>')
+        elif 'figure' in block:
+            data = block['figure']
+            has_figures = True
+            blocks.append(figure(data))
+            if data.get('references'):
+                registers.append(register(data['number'], data['references']))
+        else:
+            blocks.append(block['html'])
+    closing = []
+    if meta.get('acknowledgments'):
+        closing.append(closing_section('Acknowledgments', f'<p>{meta["acknowledgments"]}</p>', 'acknowledgments'))
+    if meta.get('recommendations'):
+        closing.append(further_reading(meta['recommendations']))
+    if meta.get('references'):
+        closing.append(references(meta['references']))
+    if meta.get('related'):
+        cards = ''.join(banner(by_id[key], 'A', prefix, heading='h3') for key in meta['related'])
+        closing.append(closing_section('Continue Exploring', cards, 'continue-exploring'))
+    if meta.get('articles_link'):
+        closing.append(f'<a class="article-index-link" href="{prefix}articles/index.html">Continue exploring articles</a>')
+    footer = f'<footer class="article-closing">{"".join(closing)}</footer>' if closing else ''
+    viewer = figure_viewer() if has_figures else ''
+    return f'{entrance(meta)}<article class="manuscript">{"".join(blocks)}</article>{footer}{viewer}{"".join(registers)}'
 
 
 def figure_viewer():
