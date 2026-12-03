@@ -178,7 +178,7 @@ def entrance(meta):
         title = re.sub(r'\S*í\S*', lambda word: (
             '<span style="white-space:nowrap">' + word[0].replace('í', accent) + '</span>'
         ), title)
-        title_style = ' style="overflow-wrap:normal; text-wrap:balance"'
+        title_style = ' style="overflow-wrap:normal"'
     return f'''{controls}<header class="entrance">{hero}{publication_classification(meta)}
 <h1 aria-label="{escape(meta['title'])}"{title_style}>{title}</h1>{subtitle}<strong>{escape(meta["author"])}</strong>
 <time>{escape(meta["date"])}</time>{advisories}</header>'''
