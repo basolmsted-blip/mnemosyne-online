@@ -1,6 +1,6 @@
 /* Volume IX, visual masters 03 and 04. */
 :root {
-  --catalogue-width: 67.5rem;
+  --catalogue-width: 62rem;
   --catalogue-wide: 74rem;
   --catalogue-gutter: clamp(1.25rem, 6vw, 5.5rem);
   --banner-rule: #706a63;
@@ -19,8 +19,8 @@
   width: min(calc(100% - var(--catalogue-gutter) * 2), var(--catalogue-width));
   margin-block: clamp(2rem, 5vw, 4.5rem);
 }
-@media (min-width: 1440px) {
-  .catalogue { --catalogue-width: var(--catalogue-wide); }
+@media (min-width: 768px) {
+  .catalogue { --catalogue-gutter: clamp(2.25rem, 8vw, 7.5rem); }
 }
 .catalogue h1 {
   font: 400 3rem/1.05 var(--signature);
@@ -118,6 +118,7 @@
   --banner-byline: var(--vertical-byline);
   max-width: 18.25rem;
   margin-inline: auto;
+  border-bottom: 1px solid var(--banner-rule);
 }
 .publication-banner--C .publication-link { grid-template-columns: minmax(0, 1fr); padding-block: 0 .45rem; }
 .publication-banner--C .publication-art { padding: 0; }
