@@ -57,7 +57,7 @@ def shell(title, body, prefix, homepage, destinations, *, article=None, discover
         description = ''
     panel = f'<div class="mobile-menu" id="mobile-navigation" inert><nav aria-label="Site navigation" data-navigation>{nav}</nav></div>'
     banner_styles = (
-        f'<link rel="stylesheet" href="{assets}catalogue.css?v=3">'
+        f'<link rel="stylesheet" href="{assets}catalogue.css?v=4">'
         if discovery or (article and article.get('related')) else ''
     )
     discovery_script = f'<script defer src="{assets}catalogue.js?v=2"></script>' if discovery else ''

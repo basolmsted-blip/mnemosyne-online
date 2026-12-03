@@ -120,7 +120,7 @@
   margin-inline: auto;
   border-bottom: 1px solid var(--banner-rule);
 }
-.publication-banner--C .publication-link { grid-template-columns: minmax(0, 1fr); padding-block: 0 .45rem; }
+.publication-banner--C .publication-link { grid-template-columns: minmax(0, 1fr); padding-block: 0 .85rem; }
 .publication-banner--C .publication-art { padding: 0; }
 .publication-banner--C .publication-art img { max-height: 15.5rem; }
 .publication-banner--C .publication-copy { padding: .1rem 0 0; }
