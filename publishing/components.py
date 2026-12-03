@@ -171,8 +171,11 @@ def entrance(meta):
     advisories = ''.join(f'<li>{escape(advisory)}</li>' for advisory in meta.get('advisories', []))
     if advisories:
         advisories = f'<ul class="advisories" aria-label="Content advisories">{advisories}</ul>'
+    title = escape(meta["title"])
+    if meta.get("title_acute_i"):
+        title = title.replace("í", '<span class="sunday-acute-i" aria-hidden="true"></span>')
     return f'''{controls}<header class="entrance">{hero}{publication_classification(meta)}
-<h1>{escape(meta["title"])}</h1>{subtitle}<strong>{escape(meta["author"])}</strong>
+<h1 aria-label="{escape(meta['title'])}">{title}</h1>{subtitle}<strong>{escape(meta["author"])}</strong>
 <time>{escape(meta["date"])}</time>{advisories}</header>'''
 
 
@@ -253,8 +256,9 @@ def references(notes):
         extra = f'<p class="reference-note">{note["note"]}</p>' if note.get('note') else ''
         # An explicit disclosure exposes the original, including raw URLs, for
         # selection and copying without depending on Clipboard API permissions.
-        copy = (f'<details class="full-citation"><summary>Full citation</summary><p>{remaining}</p></details>'
-                if urls else '')
+        full = note.get('full_citation', remaining)
+        copy = (f'<details class="full-citation"><summary>Full citation</summary><p>{full}</p></details>'
+                if urls or note.get('full_citation') else '')
         actions = f'<div class="reference-actions">{links}{copy}{ret}</div>' if links or ret else ''
         entries.append(f'''<li id="note-{number}" tabindex="-1"><span class="reference-number" aria-hidden="true">{number}</span>
 <div class="reference-content"><div class="reference-citation">{visible.strip()}</div>{extra}{actions}</div></li>''')

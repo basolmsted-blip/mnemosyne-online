@@ -1,5 +1,33 @@
 [
   {
+    "title": "The Songs of Chavín",
+    "subtitle": "Can We Reconstruct the Sounds of an Ancient Peruvian Ceremony?",
+    "author": "Sebastian Olmsted",
+    "date": "December 2026",
+    "collection": "December 2026 Collection",
+    "type": "Article",
+    "accent": "#824444",
+    "path": "articles/art004nov2026/",
+    "description": "",
+    "tags": [
+      "Chavin de Huantar",
+      "Ancient Peru",
+      "Archaeoacoustics",
+      "Americas",
+      "South America",
+      "Andes",
+      "Peru",
+      "Music",
+      "Songs",
+      "Ceremonies"
+    ],
+    "id": "ART004NOV2026",
+    "thumbnail": "ART004NOV2026-thumbnail.png",
+    "thumbnail_width": 1095,
+    "thumbnail_height": 1000,
+    "editorial_order": 0
+  },
+  {
     "title": "The Last Crossing",
     "subtitle": "What Really Happened to the Channel Island’s Pygmy Mammoth?",
     "author": "Sebastian Olmsted",
