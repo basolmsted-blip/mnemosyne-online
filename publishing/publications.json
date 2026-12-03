@@ -29,6 +29,9 @@
       "Pacific"
     ],
     "id": "ESS002NOV2026",
-    "thumbnail": "thumbnail.jpg"
+    "thumbnail": "thumbnail.png",
+    "thumbnail_width": 761,
+    "thumbnail_height": 644,
+    "editorial_order": 1
   }
 ]

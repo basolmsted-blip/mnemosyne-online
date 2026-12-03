@@ -31,7 +31,7 @@ def navigation_links(destinations, prefix):
     return ''.join(links)
 
 
-def shell(title, body, prefix, homepage, destinations, *, article=None):
+def shell(title, body, prefix, homepage, destinations, *, article=None, discovery=False):
     nav = navigation_links(destinations, prefix)
     assets = prefix + 'assets/publishing/'
     images = prefix + 'assets/images/homepage/'
@@ -56,14 +56,19 @@ def shell(title, body, prefix, homepage, destinations, *, article=None):
         accent = '#444039'
         description = ''
     panel = f'<div class="mobile-menu" id="mobile-navigation" inert><nav aria-label="Site navigation" data-navigation>{nav}</nav></div>'
+    banner_styles = (
+        f'<link rel="stylesheet" href="{assets}catalogue.css?v=2">'
+        if discovery or (article and article.get('related')) else ''
+    )
+    discovery_script = f'<script defer src="{assets}catalogue.js?v=2"></script>' if discovery else ''
     return f'''<!doctype html>
 <html lang="en-US"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>{escape(title)} | Mnemosyne</title>{description}
 <link rel="stylesheet" href="{prefix}assets/css/homepage.css">
-<link rel="stylesheet" href="{assets}publishing.css?v=2">
+<link rel="stylesheet" href="{assets}publishing.css?v=2">{banner_styles}
 <script defer src="{prefix}assets/js/ambience.js"></script>
-<script defer src="{assets}publishing.js?v=2"></script></head>
+<script defer src="{assets}publishing.js?v=2"></script>{discovery_script}</head>
 <body class="{kind}" style="--accent:{escape(accent)}"><header class="mast">{bar}
 {panel}</header>
 <main>{body}</main></body></html>
@@ -75,20 +80,79 @@ def publication_classification(meta):
     return f'<span class="classification">{escape(label or meta["type"])}</span>'
 
 
-def banner(meta, kind, prefix, *, heading='h2'):
-    url = prefix + meta['path']
-    search = escape(' '.join([meta.get(k, '') for k in (
-        'title', 'subtitle', 'description', 'author', 'type', 'discipline')] + meta.get('tags', [])))
-    institution = f'<span class="banner-institution">{escape(meta["institution"])}</span>' if meta.get('institution') else ''
-    if meta.get('institution_logo') and institution:
-        institution = (f'<span class="banner-institution"><img src="{escape(url + meta["institution_logo"])}" '
-                       f'alt="">{escape(meta["institution"])}</span>')
-    subtitle = f'<i>{escape(meta["subtitle"])}</i>' if meta.get('subtitle') else ''
-    description = f'<p>{escape(meta["description"])}</p>' if meta.get('description') else ''
-    return f'''<article class="banner type-{kind}" style="--accent:{escape(meta["accent"])}" data-search="{search}">
-<img src="{escape(url + meta["thumbnail"])}" alt=""><div>{publication_classification(meta)}
-<{heading} class="banner-title"><a href="{escape(url)}index.html">{escape(meta["title"])}</a></{heading}>
-{subtitle}{description}<small><strong>{escape(meta["author"])}</strong> · {escape(meta["date"])}</small>{institution}</div></article>'''
+def banner(meta, kind, prefix, *, heading='h2', indexed=False):
+    base = prefix + meta['path']
+    url = escape(base + 'index.html')
+    thumbnail = escape(base + meta['thumbnail'])
+    dimensions = ''
+    if meta.get('thumbnail_width') and meta.get('thumbnail_height'):
+        dimensions = f' width="{int(meta["thumbnail_width"])}" height="{int(meta["thumbnail_height"])}"'
+    title = escape(meta['title'])
+    subtitle = f'<p class="publication-subtitle">{escape(meta["subtitle"])}</p>' if meta.get('subtitle') else ''
+    institution = ''
+    if meta.get('institution'):
+        logo = f'<img src="{escape(base + meta["institution_logo"])}" alt="">' if meta.get('institution_logo') else ''
+        institution = f'<span class="publication-institution">{logo}{escape(meta["institution"])}</span>'
+    search = ''
+    if indexed:
+        words = ' '.join([meta.get(k, '') for k in (
+            'title', 'subtitle', 'description', 'author', 'type', 'discipline')] + meta.get('tags', []))
+        search = f' data-catalogue-keywords="{escape(words)}"'
+    chevron = ''
+    if kind != 'C':
+        chevron = '<svg class="publication-chevron" viewBox="0 0 16 24" aria-hidden="true"><path d="m4 3 8 9-8 9"/></svg>'
+    return f'''<article class="publication-banner publication-banner--{kind}" style="--accent:{escape(meta["accent"])}"{search}>
+<a class="publication-link" href="{url}">
+  <span class="publication-art"><img src="{thumbnail}" alt=""{dimensions}></span>
+  <div class="publication-copy">
+    {publication_classification(meta)}
+    <{heading} class="publication-title">{title}</{heading}>
+    {subtitle}<p class="publication-byline"><strong>{escape(meta["author"])}</strong>
+      <span aria-hidden="true">·</span><span>{escape(meta["date"])}</span></p>
+    {institution}
+  </div>{chevron}
+</a></article>'''
+
+
+def catalogue(manifests):
+    cards = ''.join(banner(meta, 'A', '../', heading='h3', indexed=True) for meta in manifests)
+    slides = ''.join(
+        f'<li>{banner(meta, "C", "../", heading="h3")}</li>' for meta in manifests[:4])
+    dots = ''.join(
+        f'<li><button type="button" aria-label="{index + 1} of {min(4, len(manifests))}: {escape(meta["title"])}"'
+        f'{" aria-current=true" if index == 0 else ""}></button></li>'
+        for index, meta in enumerate(manifests[:4])) if len(manifests) > 1 else ''
+    pagination = ''
+    if dots:
+        def step(direction, label, path, disabled=''):
+            return (f'<button type="button" class="latest-step" data-step="{direction}" '
+                    f'aria-label="{label}"{disabled}><svg viewBox="0 0 16 16" '
+                    f'aria-hidden="true"><path d="{path}"/></svg></button>')
+        previous = step('-1', 'Previous article', 'm10 3-5 5 5 5', ' disabled')
+        following = step('1', 'Next article', 'm6 3 5 5-5 5')
+        pagination = (f'<div class="latest-controls" role="group" aria-label="Browse latest articles" hidden>'
+                      f'{previous}<ol class="latest-pagination" aria-label="Choose a publication">'
+                      f'{dots}</ol>{following}</div>')
+    empty = '<p>No published articles yet.</p>' if not manifests else ''
+    return f'''<div class="catalog catalogue" data-catalogue>
+  <h1>Articles</h1>
+  <form class="catalogue-search" role="search">
+    <label for="catalogue-query">Search articles</label>
+    <input id="catalogue-query" data-catalogue-search type="search" placeholder="Title, subject, or author">
+  </form>
+  <section id="all-articles" class="catalogue-list" aria-labelledby="catalogue-heading">
+    <h2 id="catalogue-heading" class="catalogue-section-heading"><span class="heading-latest">Latest</span><span class="heading-all">All articles</span><span class="heading-search">Search results</span></h2>
+    <a class="catalogue-return" href="#latest">Back to Latest</a>
+    <div class="catalogue-rows">{cards}</div>{empty}
+    <p class="catalogue-empty" role="status" aria-live="polite"></p>
+  </section>
+  <section id="latest" class="catalogue-mobile-latest" aria-labelledby="mobile-latest-heading">
+    <h2 id="mobile-latest-heading" class="catalogue-section-heading">Latest</h2>
+    {empty}<ol class="latest-track" aria-label="Latest publications"{' tabindex="0"' if len(manifests) > 1 else ''}>{slides}</ol>
+    {pagination}
+    <a class="catalogue-all" href="#all-articles">See all articles</a>
+  </section>
+</div>'''
 
 
 def entrance(meta):

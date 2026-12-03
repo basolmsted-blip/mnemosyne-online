@@ -29,7 +29,7 @@
   ],
   "id": "ESS002NOV2026",
   "hero": "hero.png",
-  "thumbnail": "thumbnail.jpg",
+  "thumbnail": "thumbnail.png",
   "hero_view": {
     "ratio": 1.33,
     "scale": "159%",
@@ -797,5 +797,8 @@
         "cite-45-1"
       ]
     }
-  ]
+  ],
+  "thumbnail_width": 761,
+  "thumbnail_height": 644,
+  "editorial_order": 1
 }
