@@ -108,6 +108,15 @@
   fill: none;
   justify-self: end;
 }
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .publication-chevron:hover path { animation: publication-chevron-nudge .38s ease-in-out; }
+}
+@keyframes publication-chevron-nudge {
+  0%, 100% { transform: translateX(0); }
+  30% { transform: translateX(2px); }
+  65% { transform: translateX(-2px); }
+}
+
 .publication-institution { display: flex; align-items: center; gap: .45em; margin-top: .45em; }
 .publication-institution img { width: 1.4em; height: auto; }
 

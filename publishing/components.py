@@ -57,7 +57,7 @@ def shell(title, body, prefix, homepage, destinations, *, article=None, discover
         description = ''
     panel = f'<div class="mobile-menu" id="mobile-navigation" inert><nav aria-label="Site navigation" data-navigation>{nav}</nav></div>'
     banner_styles = (
-        f'<link rel="stylesheet" href="{assets}catalogue.css?v=4">'
+        f'<link rel="stylesheet" href="{assets}catalogue.css?v=5">'
         if discovery or (article and article.get('related')) else ''
     )
     discovery_script = f'<script defer src="{assets}catalogue.js?v=2"></script>' if discovery else ''
@@ -66,7 +66,7 @@ def shell(title, body, prefix, homepage, destinations, *, article=None, discover
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>{escape(title)} | Mnemosyne</title>{description}
 <link rel="stylesheet" href="{prefix}assets/css/homepage.css">
-<link rel="stylesheet" href="{assets}publishing.css?v=2">{banner_styles}
+<link rel="stylesheet" href="{assets}publishing.css?v=3">{banner_styles}
 <script defer src="{prefix}assets/js/ambience.js"></script>
 <script defer src="{assets}publishing.js?v=2"></script>{discovery_script}</head>
 <body class="{kind}" style="--accent:{escape(accent)}"><header class="mast">{bar}
@@ -287,7 +287,8 @@ def publication(meta, by_id, prefix):
         closing.append(closing_section('Continue Exploring', cards, 'continue-exploring'))
     if meta.get('articles_link'):
         closing.append(f'<a class="article-index-link" href="{prefix}articles/index.html">Continue exploring articles</a>')
-    footer = f'<footer class="article-closing">{"".join(closing)}</footer>' if closing else ''
+    closing_style = ' article-closing--section-rules' if meta.get('closing_section_rules') else ''
+    footer = f'<footer class="article-closing{closing_style}">{"".join(closing)}</footer>' if closing else ''
     viewer = figure_viewer() if has_figures else ''
     return f'{entrance(meta)}<article class="manuscript">{"".join(blocks)}</article>{footer}{viewer}{"".join(registers)}'
 
