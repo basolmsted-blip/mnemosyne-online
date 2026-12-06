@@ -15,12 +15,6 @@ const rockefeller = 'The Michael C. Rockefeller Memorial Collection, Bequest of 
 const release = {"navigation": [{"label": "Home", "href": "/", "ready": true}, {"label": "Monthly Collections", "href": "/monthly-collections/", "ready": true}, {"label": "Kids", "href": "/kids/", "ready": true}, {"label": "Articles", "href": "/articles/", "ready": true}, {"label": "Chats", "href": "/chats/", "ready": true}, {"label": "About", "href": "/about/", "ready": true}], "explore": {"ready": true, "href": "/explore/"}};
 const navigation = release.navigation.map(item => ({label:item.label, href:item.ready ? item.href : null}));
 const exploreDestination = release.explore.ready ? release.explore.href : null;
-const soundtrack = {
-  src: new URL('../audio/homepage-ambience.wav', new URL('assets/js/homepage.js', document.baseURI).href).href,
-  title: 'Awestruck', author: 'isaiah658', license: 'CC0',
-  source: 'https://opengameart.org/content/awestruck',
-  volume: 0.22,
-};
 const imageAudit = {"1": {"width": 2631, "height": 2494, "bytes": 5821047, "transparent": true, "bounds": [0.172178, 0.157177, 0.648803, 0.689254]}, "2": {"width": 1906, "height": 2497, "bytes": 3117068, "transparent": true, "bounds": [0.256034, 0.196235, 0.497901, 0.669203]}, "3": {"width": 1778, "height": 2253, "bytes": 3036844, "transparent": true, "bounds": [0.151856, 0.1336, 0.685602, 0.731469]}, "4": {"width": 2075, "height": 2559, "bytes": 2492225, "transparent": true, "bounds": [0.344578, 0.164908, 0.316627, 0.650254]}, "5": {"width": 1459, "height": 2381, "bytes": 3440441, "transparent": true, "bounds": [0.220014, 0.128517, 0.548321, 0.747165]}, "6": {"width": 2847, "height": 2863, "bytes": 4604625, "transparent": true, "bounds": [0.303477, 0.235417, 0.384967, 0.60007]}, "7": {"width": 1606, "height": 2009, "bytes": 2595081, "transparent": true, "bounds": [0.282067, 0.069189, 0.465131, 0.868591]}, "8": {"width": 3634, "height": 2303, "bytes": 9780076, "transparent": true, "bounds": [0.098514, 0.212766, 0.787837, 0.584021]}, "9": {"width": 1400, "height": 2375, "bytes": 1999015, "transparent": true, "bounds": [0.302143, 0.109053, 0.38, 0.784842]}, "10": {"width": 2159, "height": 2325, "bytes": 8795596, "transparent": true, "bounds": [0.088467, 0.084731, 0.834646, 0.750968]}};
 Object.assign(imageAudit, {"11": {"width": 2000, "height": 2000, "bounds": [0.289, 0.1535, 0.41, 0.6815]}, "12": {"width": 1656, "height": 2000, "bounds": [0.094807, 0.158, 0.809783, 0.6235]}, "13": {"width": 1500, "height": 2000, "bounds": [0.216667, 0.1435, 0.51, 0.7335]}, "14": {"width": 1784, "height": 2000, "bounds": [0.202915, 0.211, 0.57343, 0.5715]}, "15": {"width": 2000, "height": 1601, "bounds": [0.1835, 0.09619, 0.6335, 0.793879]}});
 const records = [
@@ -96,13 +90,14 @@ document.head.append(firstImage);
 <link rel="stylesheet" href="assets/css/homepage.css?v=dfaaef977d">
 <link rel="stylesheet" href="assets/css/catalogue-card.css?v=0e6102aafc">
 <link rel="preload" href="assets/images/homepage/mnemosyne-typography.webp" as="image">
-<link rel="icon" href="/favicon.ico?v=213d8a1837" sizes="16x16 32x32 48x48 64x64"><link rel="icon" href="/favicon.svg?v=8410f485ed" type="image/svg+xml" sizes="any"></head>
+<link rel="icon" href="favicon.svg?v=2" type="image/svg+xml" sizes="any">
+<link rel="icon" href="favicon-dark.svg" type="image/svg+xml" sizes="any" media="(prefers-color-scheme: dark)"></head>
 <body class="gallery-home">
 <a class="skip-link" href="#main-content">Skip to the object</a>
 <header class="gallery-header">
   <a class="gallery-logo" href="/" aria-label="Mnemosyne home"><img src="assets/images/homepage/mnemosyne-logo-dark.webp" width="1491" height="1241" alt=""></a>
   <nav class="desktop-nav" aria-label="Main navigation" data-navigation></nav>
-  <button class="sound-toggle" type="button" aria-pressed="false"><img class="sound-zigzag" src="assets/images/homepage/page-element-sound.webp" width="1086" height="614" alt=""><span>Sound Off</span></button>
+  
   <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-navigation">MENU <span class="hamburger" aria-hidden="true"><i></i><i></i><i></i></span></button>
 </header>
 <div class="mobile-menu" id="mobile-navigation" inert><nav aria-label="Mobile navigation" data-navigation></nav></div>
@@ -120,7 +115,7 @@ document.head.append(firstImage);
     <button class="new-item-button" type="button">View new item</button>
     <button class="explore-button" type="button" >BEGIN EXPLORING <span class="chevron" aria-hidden="true"></span></button>
   </section>
-  <footer class="gallery-credits"><p data-object-credit></p><p data-sound-credit><a href="https://opengameart.org/content/awestruck" target="_blank" rel="noopener">Awestruck — isaiah658</a> · CC0</p></footer>
+  <footer class="gallery-credits"><p data-object-credit></p></footer>
   <p class="sr-only" role="status" id="gallery-status"></p>
   <noscript><p class="no-script">Enable JavaScript to discover the collection’s objects.</p></noscript>
 </main>
@@ -136,7 +131,7 @@ document.head.append(firstImage);
 </dialog>
 
 
-<script src="/assets/js/ambience.js?v=38d5c8b217"></script>
+
 <script>
 (()=>{
 // Same filtered, pressure-modulated noise synthesis as exhibition-player.js.
@@ -246,7 +241,6 @@ const mobile = matchMedia('(max-width:1000px)'), reduced = matchMedia('(prefers-
 const stage = $('.artifact-stage'), target = $('.artifact-target'), image = $('.artifact-image'), note = $('.curator-note'), dialog = $('.object-dialog'), status = $('#gallery-status');
 const isMobileDevice = Boolean(navigator.userAgentData?.mobile || /Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1));
 document.body.classList.toggle('is-mobile-device', isMobileDevice);
-const audio = createHomepageAudio($('.sound-toggle'), soundtrack, isMobileDevice, status);
 let selected, memoryHistory = [], opener, noteVisible = false, loadVersion = 0;
 let storage; try { storage = localStorage; } catch {}
 function placeholder(label) { status.textContent = `${label} is coming soon.`; }
@@ -260,12 +254,7 @@ for (const nav of document.querySelectorAll('[data-navigation]')) {
 }
 $('.gallery-logo').addEventListener('click', e => e.preventDefault());
 const menuButton = $('.menu-toggle'), menu = $('.mobile-menu');
-const soundButton = $('.sound-toggle');
-function placeSoundControl() {
-  if (mobile.matches) $('#main-content').prepend(soundButton);
-  else $('.gallery-header').insertBefore(soundButton, menuButton);
-}
-placeSoundControl();
+
 function setMenu(open) { menuButton.setAttribute('aria-expanded', String(open)); menu.classList.toggle('is-open', open); menu.inert = !open; }
 menuButton.addEventListener('click', () => setMenu(menuButton.getAttribute('aria-expanded') !== 'true'));
 document.addEventListener('keydown', e => { if (e.key === 'Escape') { hideNote(); if (menuButton.getAttribute('aria-expanded') === 'true') { setMenu(false); menuButton.focus(); } } });
@@ -395,9 +384,8 @@ function showNote() {
   if (mobile.matches || noteVisible || !image.naturalWidth) return;
   noteVisible = true; note.replaceChildren(); const count = writeNote(note, [selected.title, selected.culture, [selected.date, selected.noteMaterial || selected.material].filter(Boolean).join(' · '), [selected.museum, selected.accession].filter(Boolean).join(' · ')]); note.hidden = false;
   target.setAttribute('aria-describedby', 'curator-note'); positionNote();
-  if (noteVisible && !reduced.matches) audio.playWriting(count * .014 + .13);
 }
-function hideNote() { noteVisible = false; note.hidden = true; target.removeAttribute('aria-describedby'); audio.stopWriting(); }
+function hideNote() { noteVisible = false; note.hidden = true; target.removeAttribute('aria-describedby'); }
 function openDetails(event) { hideNote(); opener = event.currentTarget; if (!dialog.open) dialog.showModal(); }
 $('.new-item-button').addEventListener('click', () => { select(); status.textContent = `Now showing ${selected.title}. ${selected.culture || ''}`; });
 $('.discover-button').addEventListener('click', openDetails); target.addEventListener('click', openDetails);
@@ -409,7 +397,7 @@ target.addEventListener('focus', showNote); target.addEventListener('blur', hide
 new ResizeObserver(layout).observe(stage);
 window.addEventListener('resize', () => { if (noteVisible) positionNote(); });
 window.addEventListener('scroll', () => { if (noteVisible) positionNote(); }, { passive: true });
-mobile.addEventListener('change', () => { hideNote(); setMenu(false); placeSoundControl(); layout(); });
+mobile.addEventListener('change', () => { hideNote(); setMenu(false);  layout(); });
 document.fonts.ready.then(layout);
 window.addEventListener('pagehide', hideNote);
 window.addEventListener('pageshow', event => { if (event.persisted) { if (dialog.open) dialog.close(); select(); } });

@@ -26,10 +26,6 @@ one('.back')?.addEventListener('click', event => {
     event.preventDefault(); history.back();
   }
 });
-const sound = one('.mast .sound-toggle');
-if (sound) createHomepageAudio(
-  sound, {src: sound.dataset.track}, false, document.createElement('span'), {inheritTrack: true}
-);
 const search = one('input[type=search]:not([data-catalogue-search])');
 if (search) search.oninput = () => {
   const words = search.value.trim().toLocaleLowerCase().split(/\s+/);

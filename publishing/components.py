@@ -50,7 +50,7 @@ def shell(title, body, prefix, homepage, destinations, *, article=None, discover
         bar = f'''<div class="listing-desktop gallery-header">
           <a class="gallery-logo" href="{prefix}index.html" aria-label="Mnemosyne home"><img src="{images}mnemosyne-logo-dark.webp" width="1491" height="1241" alt=""></a>
           <nav class="desktop-nav" aria-label="Main navigation" data-navigation>{nav}</nav>
-          <button class="sound-toggle" type="button" aria-pressed="false" data-track="{prefix}assets/audio/homepage-ambience.wav"><img class="sound-zigzag" src="{images}page-element-sound.webp" alt=""><span>Sound Off</span></button>
+          
         </div>{mobile}'''
         kind = 'listing-page'
         accent = '#444039'
@@ -60,15 +60,17 @@ def shell(title, body, prefix, homepage, destinations, *, article=None, discover
         f'<link rel="stylesheet" href="{assets}catalogue.css?v=5">'
         if discovery or (article and article.get('related')) else ''
     )
-    discovery_script = f'<script defer src="{assets}catalogue.js?v=2"></script>' if discovery else ''
+    discovery_style = f'<link rel="stylesheet" href="{assets}articles.css">' if discovery and title == 'Articles' else ''
+    discovery_script = f'<script defer src="{assets}catalogue.js?v=4"></script>' if discovery else ''
     return f'''<!doctype html>
 <html lang="en-US"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>{escape(title)} | Mnemosyne</title>{description}
 <link rel="stylesheet" href="{prefix}assets/css/homepage.css">
-<link rel="stylesheet" href="{assets}publishing.css?v=3">{banner_styles}
-<script defer src="{prefix}assets/js/ambience.js"></script>
-<script defer src="{assets}publishing.js?v=2"></script>{discovery_script}</head>
+<link rel="stylesheet" href="{assets}publishing.css?v=3">{banner_styles}{discovery_style}
+
+<script defer src="{assets}publishing.js?v=3"></script>{discovery_script}<link rel="icon" href="{prefix}favicon.svg?v=2" type="image/svg+xml" sizes="any">
+<link rel="icon" href="{prefix}favicon-dark.svg" type="image/svg+xml" sizes="any" media="(prefers-color-scheme: dark)"></head>
 <body class="{kind}" style="--accent:{escape(accent)}"><header class="mast">{bar}
 {panel}</header>
 <main>{body}</main></body></html>
@@ -97,7 +99,10 @@ def banner(meta, kind, prefix, *, heading='h2', indexed=False):
     if indexed:
         words = ' '.join([meta.get(k, '') for k in (
             'title', 'subtitle', 'description', 'author', 'type', 'discipline')] + meta.get('tags', []))
-        search = f' data-catalogue-keywords="{escape(words)}"'
+        search = f' data-publication-type="{escape(meta["type"].casefold())}" data-catalogue-keywords="{escape(words)}"'
+    details = ''
+    if indexed and meta.get('description') and meta['id'] != 'ESS002NOV2026':
+        details = f'<p class="publication-description">{escape(meta["description"])}</p>'
     chevron = ''
     if kind != 'C':
         chevron = '<svg class="publication-chevron" viewBox="0 0 16 24" aria-hidden="true"><path d="m4 3 8 9-8 9"/></svg>'
@@ -109,12 +114,27 @@ def banner(meta, kind, prefix, *, heading='h2', indexed=False):
     <{heading} class="publication-title">{title}</{heading}>
     {subtitle}<p class="publication-byline"><strong>{escape(meta["author"])}</strong>
       <span aria-hidden="true">·</span><span>{escape(meta["date"])}</span></p>
-    {institution}
+    {institution}{details}
   </div>{chevron}
 </a></article>'''
 
 
 def catalogue(manifests):
+    from datetime import datetime, timezone
+    from pathlib import PurePosixPath
+
+    now = datetime.now(timezone.utc)
+    manifests = [
+        meta for meta in manifests
+        if meta.get('path') and not PurePosixPath(meta['path']).is_absolute()
+        and '..' not in PurePosixPath(meta['path']).parts
+        and meta.get('status', 'published') in ('public', 'published')
+        and not meta.get('draft') and meta.get('published', True)
+        and (not meta.get('published_at') or
+             datetime.fromisoformat(meta['published_at'].replace('Z', '+00:00')) <= now)
+    ]
+    accents = {'Article': '#592727', 'Investigation': '#4d6393', 'Quick Read': '#719d73'}
+    manifests = [dict(meta, accent=accents.get(meta['type'], meta['accent'])) for meta in manifests]
     cards = ''.join(banner(meta, 'A', '../', heading='h3', indexed=True) for meta in manifests)
     slides = ''.join(
         f'<li>{banner(meta, "C", "../", heading="h3")}</li>' for meta in manifests[:4])
@@ -134,25 +154,27 @@ def catalogue(manifests):
                       f'{previous}<ol class="latest-pagination" aria-label="Choose a publication">'
                       f'{dots}</ol>{following}</div>')
     empty = '<p>No published articles yet.</p>' if not manifests else ''
-    return f'''<div class="catalog catalogue" data-catalogue>
-  <h1>Articles</h1>
-  <form class="catalogue-search" role="search">
-    <label for="catalogue-query">Search articles</label>
-    <input id="catalogue-query" data-catalogue-search type="search" placeholder="Title, subject, or author">
-  </form>
-  <section id="all-articles" class="catalogue-list" aria-labelledby="catalogue-heading">
-    <h2 id="catalogue-heading" class="catalogue-section-heading"><span class="heading-latest">Latest</span><span class="heading-all">All articles</span><span class="heading-search">Search results</span></h2>
-    <a class="catalogue-return" href="#latest">Back to Latest</a>
-    <div class="catalogue-rows">{cards}</div>{empty}
-    <p class="catalogue-empty" role="status" aria-live="polite"></p>
-  </section>
-  <section id="latest" class="catalogue-mobile-latest" aria-labelledby="mobile-latest-heading">
-    <h2 id="mobile-latest-heading" class="catalogue-section-heading">Latest</h2>
-    {empty}<ol class="latest-track" aria-label="Latest publications"{' tabindex="0"' if len(manifests) > 1 else ''}>{slides}</ol>
-    {pagination}
-    <a class="catalogue-all" href="#all-articles">See all articles</a>
-  </section>
-</div>'''
+    latest = f'''<section id="latest" aria-labelledby="latest-heading">
+    <h2 id="latest-heading" class="catalogue-section-heading">Latest</h2>
+    <ol class="latest-track" data-count="{min(4, len(manifests))}">{slides}</ol>
+    {pagination}</section>''' if slides else ''
+    return f'''<div class="catalog catalogue journal" data-catalogue>
+    <header class="journal-heading"><h1>Articles</h1></header>
+    {latest}
+    <section id="all-articles" aria-labelledby="catalogue-heading">
+      <h2 id="catalogue-heading" class="catalogue-section-heading">All Publications</h2>
+      <form class="journal-tools" role="search">
+        <label>Search publications<input data-catalogue-search type="search" placeholder="Title, subject, or author"></label>
+        <label>Filter by<select data-filter>
+          <option value="">All publications</option><option value="investigation">Investigations</option>
+          <option value="article">Articles</option><option value="quick read">Quick Reads</option><option value="chat">Chats</option>
+        </select></label>
+        <label>Sort by<select data-sort><option value="latest">Latest</option><option value="oldest">Oldest</option></select></label>
+      </form>
+      <div class="catalogue-rows">{cards}</div>{empty}
+      <p class="catalogue-empty" role="status"></p>
+      <button type="button" data-clear hidden>Clear search</button>
+    </section></div>'''
 
 
 def entrance(meta):

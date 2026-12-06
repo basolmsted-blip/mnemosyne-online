@@ -3,15 +3,16 @@
   if (!catalogue) return;
 
   const query = catalogue.querySelector('[data-catalogue-search]');
+  const filter = catalogue.querySelector('[data-filter]');
   const list = catalogue.querySelector('#all-articles');
   const rows = [...list.querySelectorAll('[data-catalogue-keywords]')];
   const status = list.querySelector('[role=status]');
   const track = catalogue.querySelector('.latest-track');
-  const slides = [...track.children];
+  const slides = track ? [...track.children] : [];
   const controls = catalogue.querySelector('.latest-controls');
   const dots = [...catalogue.querySelectorAll('.latest-pagination button')];
   const steps = [...catalogue.querySelectorAll('[data-step]')];
-  const mobile = matchMedia('(max-width: 767px)');
+  const mobile = matchMedia('(width < 700px)');
   const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
   const key = 'mnemosyne.latest.article';
   let selected = 0;
@@ -23,15 +24,13 @@
 
   function syncView() {
     const terms = searchText(query.value).trim().split(/\s+/).filter(Boolean);
-    const all = mobile.matches && location.hash === '#all-articles';
-    catalogue.dataset.view = terms.length ? 'search' : all ? 'all' : 'latest';
     let matches = 0;
     for (const row of rows) {
       const keywords = searchText(row.dataset.catalogueKeywords);
-      row.hidden = !terms.every(term => keywords.includes(term));
+      row.hidden = (filter.value && row.dataset.publicationType !== filter.value) || !terms.every(term => keywords.includes(term));
       if (!row.hidden) matches++;
     }
-    status.textContent = terms.length && matches === 0 ? 'No matching articles.' : '';
+    status.textContent = matches ? '' : terms.length ? 'No publications match your search.' : filter.value ? 'No publications of this type yet.' : '';
   }
 
   function select(index, remember) {
@@ -44,6 +43,7 @@
       if (position === index) dot.setAttribute('aria-current', 'true');
       else dot.removeAttribute('aria-current');
     });
+    slides.forEach((slide, position) => { slide.inert = mobile.matches && position !== index; });
     if (remember && slides[index]) {
       try { sessionStorage.setItem(key, slides[index].querySelector('a').getAttribute('href')); } catch {}
     }
@@ -66,23 +66,38 @@
   }
 
   function restoreView() {
-    syncView();
-    if (catalogue.dataset.view === 'latest') requestAnimationFrame(() => showSlide(selected));
+    if (controls) controls.hidden = !mobile.matches;
+    if (mobile.matches) requestAnimationFrame(() => showSlide(selected));
+    else select(selected, false);
   }
 
+  const clear = catalogue.querySelector('[data-clear]');
+  function filterRows() {
+    syncView();
+    clear.hidden = !query.value && !filter.value;
+    clear.textContent = filter.value ? 'Clear filters' : 'Clear search';
+  }
   catalogue.querySelector('form').addEventListener('submit', event => event.preventDefault());
-  query.addEventListener('input', () => {
-    if (!query.value.trim() && catalogue.dataset.view === 'search' && location.hash === '#all-articles') {
-      history.replaceState(history.state, '', location.pathname + location.search + '#latest');
-    }
-    restoreView();
+  query.addEventListener('input', filterRows);
+  filter.addEventListener('change', filterRows);
+  clear.addEventListener('click', () => {
+    filter.value = '';
+    query.value = '';
+    filterRows();
+    query.focus();
   });
-  track.addEventListener('scroll', () => {
+  catalogue.querySelector('[data-sort]').addEventListener('change', event => {
+    const ordered = event.target.value === 'oldest' ? [...rows].reverse() : rows;
+    list.querySelector('.catalogue-rows').append(...ordered);
+  });
+  filterRows();
+  track?.addEventListener('scroll', () => {
+    if (!mobile.matches) return;
     cancelAnimationFrame(frame);
     frame = requestAnimationFrame(syncPagination);
   }, {passive: true});
   if (controls) {
-    controls.hidden = false;
+
     for (const button of steps) button.addEventListener('click', () => {
       const destination = selected + Number(button.dataset.step);
       if (destination >= 0 && destination < slides.length) showSlide(destination);
@@ -94,7 +109,7 @@
       if (previous >= 0) selected = previous;
     } catch {}
   }
-  window.addEventListener('hashchange', restoreView);
+
   window.addEventListener('pageshow', restoreView);
   mobile.addEventListener('change', restoreView);
   restoreView();
