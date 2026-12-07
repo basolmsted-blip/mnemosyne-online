@@ -1,0 +1,440 @@
+{
+  "id": "ESS001NOV2026",
+  "title": "A Letter to the Gods",
+  "subtitle": "The forgotten voices preserved in Roman curse tablets",
+  "author": "Sebastian Olmsted",
+  "date": "December 2026",
+  "collection": "December 2026 Collection",
+  "type": "Article",
+  "accent": "#592727",
+  "path": "articles/ess001nov2026/",
+  "description": "",
+  "tags": [],
+  "thumbnail": "ESS001NOV2026-thumbnail-revised.png",
+  "thumbnail_width": 1300,
+  "thumbnail_height": 1044,
+  "editorial_order": -2,
+  "articles_link": true,
+  "closing_section_rules": true,
+  "hero": "ESS001NOV2026-thumbnail-revised.png",
+  "manuscript": [
+    {
+      "html": "<p><span class=\"opening-enlarged\">December 1979. Bath, England.</span></p>"
+    },
+    {
+      "html": "<p>Archaeologist Barry Cunliffe leads a small team in excavating the ancient reservoir beneath King’s Bath. It’s grueling work. Groundwater keeps rising through the spring causing the saturated ground to behave a lot like quicksand. The team is here because of events that began a year and a half earlier, in a hospital ward.</p>"
+    },
+    {
+      "html": "<p>July 1978.</p>"
+    },
+    {
+      "html": "<p>A young girl is admitted to the Royal United Hospital for what appears to be bacterial meningitis.<sup><a id=\"cite-1-1\" href=\"#note-1\" aria-label=\"Note 1\">1</a></sup> The standard antibiotics seemingly do nothing. Then a laboratory worker examining a sample of the girl’s spinal fluid sees something moving. Tiny amoebae are drifting across the sample. This is no ordinary infection. It’s a rare and often fatal disease caused by <em>Naegleria fowleri</em>, the so-called brain-eating amoeba. Just nine days after being admitted, the girl passes away.<sup><a id=\"cite-1-2\" href=\"#note-1\" aria-label=\"Note 1\">1</a></sup></p>"
+    },
+    {
+      "html": "<p>Only days earlier, she had been swimming at the popular Beau Street Baths, prompting officials to demand an immediate investigation into the city’s geothermal water system.<sup><a id=\"cite-1-3\" href=\"#note-1\" aria-label=\"Note 1\">1</a></sup> Bath had been renowned for its hot springs since antiquity, and its pools and therapeutic baths, including those on Beau Street, still drew on the same water the Romans had used nearly two thousand years earlier. Public bathing in the historic facilities was permanently banned following the incident, and researchers began systematically testing the water system for the amoeba. Their search eventually brought them to the King’s Bath, the great basin at the heart of the Roman Baths complex.<sup><a id=\"cite-2-1\" href=\"#note-2\" aria-label=\"Note 2\">2</a></sup></p>"
+    },
+    {
+      "html": "<p>In order to clean and inspect it, the King’s Bath was completely drained. But inspectors soon noticed a second problem: the nineteenth-century foundations supporting the floor had started to sink. A subsequent survey of the damage showed that they had been built over an uneven layer of Roman deposits.<sup><a id=\"cite-3-1\" href=\"#note-3\" aria-label=\"Note 3\">3</a></sup></p>"
+    },
+    {
+      "html": "<p>That layer was what Cunliffe and his team had now reached. Beneath collapsed Roman masonry, the excavators found thousands of coins, inscribed vessels and other offerings to Sulis Minerva, the syncretic Romano-British goddess whose temple once stood on the site.<sup><a id=\"cite-4-1\" href=\"#note-4\" aria-label=\"Note 4\">4</a></sup> The sediment was carefully removed and washed through fine sieves, exposing centuries of gifts and offerings to the goddess.</p>"
+    },
+    {
+      "html": "<p>Among the finds were some forty small metal tablets covered in inscriptions. Many were folded or worn, and some were so faintly inscribed that they’d be near impossible to read at a glance.<sup><a id=\"cite-3-2\" href=\"#note-3\" aria-label=\"Note 3\">3</a></sup> Early examination showed that the texts were appeals to Sulis Minerva, but deciphering them would take years of careful examination.</p>"
+    },
+    {
+      "html": "<p>And, as it turned out, one of them concerned two missing garments.</p>"
+    },
+    {
+      "movement": true
+    },
+    {
+      "html": "<p>The man who lost them was named Solinus. He seems to have been bathing at Aquae Sulis, “the waters of Sulis,” the Roman town that is now Bath, when two of his garments, a bathing tunic and a cloak, went missing. Whether he first went to the local authorities, the recovered tablet doesn’t tell us. What it records is a petition addressed directly to Sulis Minerva, asking the goddess to punish whoever had wronged him.<sup><a id=\"cite-4-2\" href=\"#note-4\" aria-label=\"Note 4\">4</a></sup></p>"
+    },
+    {
+      "html": "<p>In translation, the petition reads, in part:</p>"
+    },
+    {
+      "html": "<blockquote><p>“To the goddess Sulis Minerva.</p><p>I, Solinus, dedicate to your divine power and majesty my bathing tunic and cloak. Do not grant sleep or health to the person who has wronged me, whether man or woman, enslaved or free, unless that person reveals themselves and brings these possessions to your temple.</p><p>[…] his children, or his […] and whoever [...]</p><p>[...] to that person also [...] sleep or health [...]</p><p>[...] the cloak and other belongings, unless they return these to your temple.”<sup><a id=\"cite-5-1\" href=\"#note-5\" aria-label=\"Note 5\">5</a></sup></p></blockquote>"
+    },
+    {
+      "html": "<p>To us modern viewers the penalty might reasonably seem out of all proportion to the loss. But as we will soon see, it was far from an unusual request. Solinus didn’t ask only for his property back. He wanted the thief to suffer, to be denied sleep and health until the garments were surrendered to the goddess, and he worded the demand so that no one could fall outside it.</p>"
+    },
+    {
+      "html": "<p>The tablet itself is small, about nine centimeters high and eight wide, small enough to rest in the palm of your hand. It’s a thin sheet of metal, mostly tin with a little lead, now broken into three joining fragments. Before it was deposited in the spring, it had been folded four times. Its fifteen lines were scratched into the surface in Old Roman Cursive, the everyday handwriting of the Roman world, a script hard enough to read under the best of circumstances and harder still on a surface worn by centuries of water exposure.<sup><a id=\"cite-6-1\" href=\"#note-6\" aria-label=\"Note 6\">6</a></sup></p>"
+    },
+    {
+      "html": "<p>When the epigrapher Roger Tomlin published the Bath tablets in 1988, he described a fluent, practiced hand alongside several irregular spellings.<sup><a id=\"cite-7-1\" href=\"#note-7\" aria-label=\"Note 7\">7</a></sup> That combination leaves open the question of who actually held the stylus. Was it Solinus himself, or someone writing on his behalf? Parts of the text are unfortunately too damaged to read with confidence. One passage may extend the curse to the thief’s children, but the surviving words don’t allow for a confident reading.<sup><a id=\"cite-8-1\" href=\"#note-8\" aria-label=\"Note 8\">8</a></sup></p>"
+    },
+    {
+      "html": "<p>Still, the central request is pretty unmistakable. Solinus had put his grievance into the hands of a goddess, set down on metal, folded, and given to her sacred spring. But what, exactly, was he doing? Was he praying or cursing? The people who wrote these kinds of petitions may not have drawn the line where you and I would.</p>"
+    },
+    {
+      "movement": true
+    },
+    {
+      "html": "<p>Solinus was not the only Roman Briton to enlist a god against a thief. At Lydney Park, in what is now Gloucestershire, a man named Silvianus appealed to the British god Nodens. His petition, scratched on a small sheet of lead, offered the god half the ring’s value and even named a suspect, Senicianus. Anyone of that name, it asked, should be denied health until the ring was brought to Nodens’s temple.<sup><a id=\"cite-9-1\" href=\"#note-9\" aria-label=\"Note 9\">9</a></sup></p>"
+    },
+    {
+      "html": "<p>Let’s take a closer look at how both men frame the loss. Neither asks for his property to be returned to him. Solinus dedicates his garments to the goddess, and Silvianus gives the god a share of his ring. In effect, a theft from a man became a theft from a deity, and the thief was answerable to the god who now held a claim. Recovery runs through the sanctuary and the goods are to be delivered to the temple.</p>"
+    },
+    {
+      "html": "<p>Both texts belong to the wider tradition of curse tablets known as <em>defixiones</em>, which began in the Greek world and spread across the Mediterranean centuries before Rome reached Britain.<sup><a id=\"cite-10-1\" href=\"#note-10\" aria-label=\"Note 10\">10</a></sup> The label fits somewhat imperfectly. <em>Defixio</em> suggests binding, yet neither Solinus nor Silvianus binds anyone, they give. Others used the same practice to restrain competitors, defeat adversaries, or interfere in romantic or sexual relationships.<sup><a id=\"cite-12-1\" href=\"#note-12\" aria-label=\"Note 12\">12</a></sup> Scholars place the Bath and Lydney texts in a subgroup called <em>prayers for justice</em>. In these petitions, a victim of wrongdoing appeals to a god for restitution or revenge, often in language that echoes appeals to human authorities, identifying the offense and naming the remedy.<sup><a id=\"cite-11-1\" href=\"#note-11\" aria-label=\"Note 11\">11</a></sup> But justice here was far from simple. Both men asked that another person’s health be taken over missing possessions, and neither inscription asks a human authority to establish guilt before the punishment begins.</p>"
+    },
+    {
+      "html": "<p>That’s why the old question of whether these texts should be classified as prayers or curses, religion or magic, is so hard to settle. Solinus and Silvianus addressed established deities at established sanctuaries, in the language of devotion, and asked for a penalty we would call a curse in any other setting. Whether they saw a contradiction at all is far from clear.</p>"
+    },
+    {
+      "html": "<p>Yet the words were only part of the act. Someone also had to choose a metal, decide how to lay out the lettering, and decide what to do with the finished sheet.</p>"
+    },
+    {
+      "movement": true
+    },
+    {
+      "html": "<p>Start with the metal. A curse tablet required almost no elaborate equipment. A thin sheet, most commonly lead or one of its alloys, and a pointed tool to scratch words into it. What writers chose to do next is where they differed. The sheet might be folded, rolled, pierced or burned, and the words might be laid out in ways no ordinary document ever was.<sup><a id=\"cite-13-1\" href=\"#note-13\" aria-label=\"Note 13\">13</a></sup></p>"
+    },
+    {
+      "html": "<p>Another tablet from Bath shows just how far this could really go. It was found in 1880, nearly a century before Cunliffe’s excavation of King’s Bath. Its writer claimed that someone had stolen <em>Vilbia</em>, a name scholars can’t agree belongs to a person or a possession, and asked that the thief become liquid, like water.<sup><a id=\"cite-14-1\" href=\"#note-14\" aria-label=\"Note 14\">14</a></sup> Ten suspects were named, men and women alike. Then there is the writing itself. The words run left to right in the usual order, but each one is spelled backward. Roger Tomlin knew of no other British tablet written this way.<sup><a id=\"cite-14-2\" href=\"#note-14\" aria-label=\"Note 14\">14</a></sup> The pattern is consistent, so it wasn’t a slip of the stylus. Why exactly the writer did it remains disputed.</p>"
+    },
+    {
+      "html": "<p>Some 750 kilometers to the east, at Mogontiacum, modern Mainz in Germany, a legionary base and provincial capital on the Rhine, archaeologists recovered more than thirty tablets from a sanctuary dedicated to Isis and Mater Magna, “the Great Mother.” Many date to the late first and early second centuries CE.<sup><a id=\"cite-15-1\" href=\"#note-15\" aria-label=\"Note 15\">15</a></sup> One targets a woman named Aemilia Prima, whom the writer identifies through her connection to a man called Narcissus. The text does not fill the sheet line by line. It begins at the edge and runs around the perimeter, enclosing the rest of the curse inside a rectangular frame. It asks that her undertakings fail, her affairs be overturned and her mind become disordered. It ends by stating that just as the inscribed could never bloom, neither should Aemilia flourish in anything she attempted.<sup><a id=\"cite-16-1\" href=\"#note-16\" aria-label=\"Note 16\">16</a></sup> We do not know what provoked this. But the writer had made the metal itself part of the sentence. Other tablets were treated more violently. Some were pierced with nails, and some were put into fire. At Mainz, several show signs of intense heating, and a few survive only as misshapen lumps of lead. Other inscriptions from the sanctuary compare the melting of the metal with the destruction of a person’s limbs, strength or possessions.<sup><a id=\"cite-17-1\" href=\"#note-17\" aria-label=\"Note 17\">17</a></sup></p>"
+    },
+    {
+      "html": "<p>Even so, the same act did not always mean the same thing, and the writers rarely say what they intended. How much of this handling was meaning, and how much was simply habit? Solinus’s tablet was folded four times. He gives no hint of why.</p>"
+    },
+    {
+      "movement": true
+    },
+    {
+      "html": "<p>At Mainz, one writer tied the fate of a human body to a piece of lead. The text asks the gods to return goods that had been entrusted to two men, Publius Catius and Piperio. Then the sheet turns over. On the reverse, the writer goes after two women, Placida and her daughter Sacra, and things get a lot darker:</p>"
+    },
+    {
+      "html": "<blockquote><p>“May their limbs melt, just as this lead shall melt, so that they may die.”<sup><a id=\"cite-18-1\" href=\"#note-18\" aria-label=\"Note 18\">18</a></sup></p></blockquote>"
+    },
+    {
+      "html": "<p>It’s a simple equation. The metal will melt, and so will they. The tablet came from a sanctuary where ritual fires had been kept burning, and other pieces of lead found there had been partly or wholly melted.<sup><a id=\"cite-19-1\" href=\"#note-19\" aria-label=\"Note 19\">19</a></sup> The image was not far from the practice.</p>"
+    },
+    {
+      "html": "<p>Nineteenth-century anthropology had a name for this. In <em>The Golden Bough</em> (1890), the Scottish anthropologist James George Frazer sorted what he called <em>sympathetic magic</em> into two kinds, one working by resemblance and the other by contact.<sup><a id=\"cite-20-1\" href=\"#note-20\" aria-label=\"Note 20\">20</a></sup> The Mainz curse fits the first kind neatly, which helps explain why Frazer’s label has lasted. It’s also a reason for caution. Frazer’s wider theory treated magic as a primitive forerunner of religion, the same tidy boundary that Solinus and Silvianus have already made difficult to draw. The term can describe how a curse like this one reasons, but it can’t really explain what the people who wrote them thought they were doing.</p>"
+    },
+    {
+      "html": "<p>Not every curse reasoned this way. Solinus gave his garments to Sulis Minerva, and Silvianus gave Nodens half the value of a ring. Neither explicitly ties the thief’s suffering to what happens to the metal. Their logic is one of exchange in which a gift is offered and a favor expected.<sup><a id=\"cite-21-1\" href=\"#note-21\" aria-label=\"Note 21\">21</a></sup></p>"
+    },
+    {
+      "html": "<p>Fear is a third possible mechanism. Anyone who learned that a curse had been aimed at them might have felt anxious or changed their behavior as a result. But as Roger Tomlin observes, many British tablets were folded or rolled and left where their victims were unlikely ever to read them.<sup><a id=\"cite-22-1\" href=\"#note-22\" aria-label=\"Note 22\">22</a></sup> On the writers’ own terms, a curse didn’t depend on its target finding out. Its audience was the god, and if the audience was divine, then where a tablet was left mattered as much as what it said. MOVEMENT VI</p>"
+    },
+    {
+      "html": "<p>Not every curse was about a stolen cloak. At Carthage, in Roman North Africa, someone cursed a chariot race before it even began. The tablet names horses belonging to the Red and Blue racing factions, including Silvanus, Zephyrus, Imminens and Chrysaspus. Its author called on a dead person’s spirit, apparently one who had died before their time, and asked that the horses lose their speed, stumble and never leave the starting gates.<sup><a id=\"cite-23-1\" href=\"#note-23\" aria-label=\"Note 23\">23</a></sup> The drivers, also named, fare worse. They were to be thrown from their chariots and dragged across the track.<sup><a id=\"cite-23-2\" href=\"#note-23\" aria-label=\"Note 23\">23</a></sup></p>"
+    },
+    {
+      "html": "<p>Other curses were much more intimate. A tablet left in a tomb on the Via Latina, outside Rome, was aimed at a woman named Rhodine and her relationship with a man called Marcus Licinius Faustus.<sup><a id=\"cite-24-1\" href=\"#note-24\" aria-label=\"Note 24\">24</a></sup> The writer drew heavily on the funerary setting. As the dead man buried there could no longer speak or be heard, Rhodine was to lose her ability to influence Faustus. Dis Pater, god of the underworld, was asked to make her hateful to him.<sup><a id=\"cite-24-2\" href=\"#note-24\" aria-label=\"Note 24\">24</a></sup> Four other people are named, but what exactly they had to do with the quarrel is unknown.</p>"
+    },
+    {
+      "html": "<p>A common view holds that curse tablets were the weapons of the powerless, used by people without the wealth, influence or legal standing to seek redress from Roman authorities.<sup><a id=\"cite-25-1\" href=\"#note-25\" aria-label=\"Note 25\">25</a></sup> For a theft victim who could not name the thief, the idea is attractive. But a curse against a racing team is hard to read as a last resort, and even Solinus’s case is less clear than it looks. We don’t know whether he went to the authorities first or went straight to Sulis Minerva. The language of many theft curses borrows from petitions to officials, which suggests that people drew on the same conventions for human and divine appeals.<sup><a id=\"cite-26-1\" href=\"#note-26\" aria-label=\"Note 26\">26</a></sup> Turning to one did not mean that the other was closed.</p>"
+    },
+    {
+      "html": "<p>Even the question of who wrote these texts is harder than it first appears. The person who wanted a curse and the person who inscribed it were not necessarily one and the same. Some tablets contain elaborate formulae or repeated strings of unusual signs, which suggests that specialists helped prepare them. At Hadrumetum, another city in Roman North Africa, the same sequences recur across several curses against racing teams, pointing to writers working from shared models.<sup><a id=\"cite-27-1\" href=\"#note-27\" aria-label=\"Note 27\">27</a></sup> Solinus’s tablet, with its fluent hand and uneven Latin, may be exactly this kind of case. The consequence is that we cannot read a petitioner’s education or standing straight off the metal.</p>"
+    },
+    {
+      "movement": true
+    },
+    {
+      "html": "<p>October 1999, Rome.</p>"
+    },
+    {
+      "html": "<p>Construction crews digging an underground parking garage in the Parioli district break into the remains of an ancient fountain, some six to ten meters below the modern street level. Its masonry carries inscriptions dedicated to Anna Perenna, a goddess of the turning year, and to her nymphs. Behind it lies a cistern, and in the mud that filled it, a hoard no one had gone looking for.<sup><a id=\"cite-27-2\" href=\"#note-27\" aria-label=\"Note 27\">27</a></sup> There were hundreds of coins and dozens of oil lamps. There were thin metal sheets bearing curses, some of them hidden inside the lamps themselves. And there were small lead containers, each holding a miniature human figure.<sup><a id=\"cite-27-3\" href=\"#note-27\" aria-label=\"Note 27\">27</a></sup> The sanctuary had been in use for a long time, but most of the cursing belong to later centuries of occupation.<sup><a id=\"cite-28-1\" href=\"#note-28\" aria-label=\"Note 28\">28</a></sup></p>"
+    },
+    {
+      "html": "<p>Some of the containers were built from three lead cylinders fitted one inside another and sealed with resin. Inside were figurines modeled from wax and other organic materials, a few marked with letters or symbols. X-rays revealed something even stranger: small bones, forming a kind of internal skeleton. One assemblage was even more elaborate, with a figurine sealed in three containers alongside a coiled serpent figure and inscribed signs, and nails driven through parts of the arrangement.<sup><a id=\"cite-29-1\" href=\"#note-29\" aria-label=\"Note 29\">29</a></sup></p>"
+    },
+    {
+      "html": "<p>Set the three sites side by side and we begin to notice a pattern. The Sacred Spring at Bath, the fountain of Anna Perenna and the sanctuary of Isis and Mater Magna at Mainz were different cults with completely different rites, but each was a place where something could be handed over to a god.<sup><a id=\"cite-30-1\" href=\"#note-30\" aria-label=\"Note 30\">30</a></sup> Wet ground may also explain why we can read some of these deposits in the first place. The mud at Bath and Rome preserved lead and wax that a dry site might have otherwise lost, so some preservation bias might be at play as well.</p>"
+    },
+    {
+      "html": "<p>In many instances, concealment seems to have been part of the act. Many British tablets were folded or rolled before deposition, hiding their words from anyone who found them.<sup><a id=\"cite-31-1\" href=\"#note-31\" aria-label=\"Note 31\">31</a></sup> At Anna Perenna, a figure was sealed in lead and a curse was shut inside a lamp. These objects weren’t made to be read by people. Their audience was the place and the power that held it. Solinus’s folded tablet, settling into the dark of the spring, belongs to the same instinct.</p>"
+    },
+    {
+      "movement": true
+    },
+    {
+      "html": "<p>The Sacred Spring gave up thousands of objects, and most are what a shrine would lead us to expect: coins, vessels, offerings. The tablets are different. They are the finds that speak at length, and what they say is not praise but complaint, in the voices of people whose names and troubles would otherwise have vanished.<sup><a id=\"cite-32-1\" href=\"#note-32\" aria-label=\"Note 32\">32</a></sup></p>"
+    },
+    {
+      "html": "<p>Across the Roman world, the same appeal was brought to everything from stolen clothes to chariot races to failed love affairs. Cursing sat inside ordinary life, not at its margins.</p>"
+    },
+    {
+      "html": "<p>Yet what these objects preserve is only half of an exchange. Every tablet is a request, and none records an answer. We know Solinus requested that whoever had wronged him be denied sleep and health until his garments were brought to the sanctuary. Whether anyone lay awake, or the cloak ever returned, we can’t say.</p>"
+    },
+    {
+      "html": "<p>There’s an irony in the place too. In 1978, the spring’s waters had to be closed to bathers for good because of a threat to public health. Many centuries earlier, a man standing in them had asked a goddess to take health away from a stranger. Solinus wanted a thief to reveal himself. The thief never has. It is Solinus who has come to light, as a name, a grievance and a folded sheet of metal that the silt finally let go.</p>"
+    }
+  ],
+  "references": [
+    {
+      "number": 1,
+      "citation": "S. Kilvington, P. G. Mann, and D. C. Warhurst, “Pathogenic <em>Naegleria</em> Amoebae in the Waters of Bath: A Fatality and Its Consequences,” in <em>Hot Springs of Bath</em>, ed. G. A. Kellaway (Bath: Bath City Council, 1991), 89.",
+      "full_citation": "S. Kilvington, P. G. Mann, and D. C. Warhurst, “Pathogenic <em>Naegleria</em> Amoebae in the Waters of Bath: A Fatality and Its Consequences,” in <em>Hot Springs of Bath</em>, ed. G. A. Kellaway (Bath: Bath City Council, 1991), 89.",
+      "returns": [
+        "cite-1-1",
+        "cite-1-2",
+        "cite-1-3"
+      ]
+    },
+    {
+      "number": 2,
+      "citation": "Kilvington, Mann, and Warhurst, “Pathogenic <em>Naegleria</em> Amoebae,” 91–92; “The History of the Spa,” Thermae Bath Spa.",
+      "full_citation": "Kilvington, Mann, and Warhurst, “Pathogenic <em>Naegleria</em> Amoebae,” 91–92; “The History of the Spa,” Thermae Bath Spa.",
+      "returns": [
+        "cite-2-1"
+      ]
+    },
+    {
+      "number": 3,
+      "citation": "Kilvington, Mann, and Warhurst, “Pathogenic <em>Naegleria</em> Amoebae,” 92.",
+      "full_citation": "Kilvington, Mann, and Warhurst, “Pathogenic <em>Naegleria</em> Amoebae,” 92.",
+      "returns": [
+        "cite-3-1",
+        "cite-3-2"
+      ]
+    },
+    {
+      "number": 4,
+      "citation": "Roger S. O. Tomlin, “The Curse Tablets,” in <em>The Temple of Sulis Minerva at Bath</em>, vol. 2, <em>The Finds from the Sacred Spring</em>, ed. Barry Cunliffe (Oxford: Oxford University Committee for Archaeology, 1988), 150–151, no. 32, lines 1–8 and commentary on line 3.",
+      "full_citation": "Roger S. O. Tomlin, “The Curse Tablets,” in <em>The Temple of Sulis Minerva at Bath</em>, vol. 2, <em>The Finds from the Sacred Spring</em>, ed. Barry Cunliffe (Oxford: Oxford University Committee for Archaeology, 1988), 150–151, no. 32, lines 1–8 and commentary on line 3.",
+      "returns": [
+        "cite-4-1",
+        "cite-4-2"
+      ]
+    },
+    {
+      "number": 5,
+      "citation": "Tomlin, “The Curse Tablets,” 150–151, no. 32, lines 1–15. Translation prepared from the published Latin transcription; ellipses mark damaged or uncertain passages rather than continuous surviving text.",
+      "full_citation": "Tomlin, “The Curse Tablets,” 150–151, no. 32, lines 1–15. Translation prepared from the published Latin transcription; ellipses mark damaged or uncertain passages rather than continuous surviving text.",
+      "returns": [
+        "cite-5-1"
+      ]
+    },
+    {
+      "number": 6,
+      "citation": "Tomlin, “The Curse Tablets,” 150, no. 32, physical description and text field.",
+      "full_citation": "Tomlin, “The Curse Tablets,” 150, no. 32, physical description and text field.",
+      "returns": [
+        "cite-6-1"
+      ]
+    },
+    {
+      "number": 7,
+      "citation": "Tomlin, “The Curse Tablets,” 150–151, no. 32, commentary.",
+      "full_citation": "Tomlin, “The Curse Tablets,” 150–151, no. 32, commentary.",
+      "returns": [
+        "cite-7-1"
+      ]
+    },
+    {
+      "number": 8,
+      "citation": "Tomlin, “The Curse Tablets,” 151, no. 32, commentary on lines 9–11.",
+      "full_citation": "Tomlin, “The Curse Tablets,” 151, no. 32, commentary on lines 9–11.",
+      "returns": [
+        "cite-8-1"
+      ]
+    },
+    {
+      "number": 9,
+      "citation": "<em>Roman Inscriptions of Britain</em>, RIB 306, “Curse upon Senicianus,” lines 1–11, <a href=\"https://romaninscriptionsofbritain.org/inscriptions/306\">https://romaninscriptionsofbritain.org/inscriptions/306</a>.",
+      "full_citation": "<em>Roman Inscriptions of Britain</em>, RIB 306, “Curse upon Senicianus,” lines 1–11, <a href=\"https://romaninscriptionsofbritain.org/inscriptions/306\">https://romaninscriptionsofbritain.org/inscriptions/306</a>.",
+      "returns": [
+        "cite-9-1"
+      ]
+    },
+    {
+      "number": 10,
+      "citation": "Roger S. O. Tomlin, “A Prayer to the Goddess,” introduction to <em>The Curse Tablets from the Sacred Spring at Bath</em>, <a href=\"https://romaninscriptionsofbritain.org/tabsulis/prayer-to-the-goddess\">https://romaninscriptionsofbritain.org/tabsulis/prayer-to-the-goddess</a>; Daniela Urbanová, “Latin Curse Texts: Mediterranean Tradition and Local Diversity,” <em>Acta Antiqua</em> 57, no. 1 (2017): 57–82. Precise supporting pages in Urbanová remain to be verified.",
+      "full_citation": "Roger S. O. Tomlin, “A Prayer to the Goddess,” introduction to <em>The Curse Tablets from the Sacred Spring at Bath</em>, <a href=\"https://romaninscriptionsofbritain.org/tabsulis/prayer-to-the-goddess\">https://romaninscriptionsofbritain.org/tabsulis/prayer-to-the-goddess</a>; Daniela Urbanová, “Latin Curse Texts: Mediterranean Tradition and Local Diversity,” <em>Acta Antiqua</em> 57, no. 1 (2017): 57–82. Precise supporting pages in Urbanová remain to be verified.",
+      "returns": [
+        "cite-10-1"
+      ]
+    },
+    {
+      "number": 11,
+      "citation": "Roger S. O. Tomlin, “Cursing a Thief in Iberia and Britain,” in <em>Magical Practice in the Latin West</em>, ed. Richard L. Gordon and Francisco Marco Simón (Leiden: Brill, 2010), 245–246.",
+      "full_citation": "Roger S. O. Tomlin, “Cursing a Thief in Iberia and Britain,” in <em>Magical Practice in the Latin West</em>, ed. Richard L. Gordon and Francisco Marco Simón (Leiden: Brill, 2010), 245–246.",
+      "returns": [
+        "cite-11-1"
+      ]
+    },
+    {
+      "number": 12,
+      "citation": "Urbanová, “Latin Curse Texts,” 57–82. Precise supporting pages remain to be verified; the broader categories are also discussed in Greg Woolf, “Curse Tablets: The History of a Technology,” <em>Greece &amp; Rome</em> 69, no. 1 (2022): 120–134.",
+      "full_citation": "Urbanová, “Latin Curse Texts,” 57–82. Precise supporting pages remain to be verified; the broader categories are also discussed in Greg Woolf, “Curse Tablets: The History of a Technology,” <em>Greece &amp; Rome</em> 69, no. 1 (2022): 120–134.",
+      "returns": [
+        "cite-12-1"
+      ]
+    },
+    {
+      "number": 13,
+      "citation": "Greg Woolf, “Curse Tablets: The History of a Technology,” <em>Greece &amp; Rome</em> 69, no. 1 (2022): 120–134. Exact supporting page remains to be verified.",
+      "full_citation": "Greg Woolf, “Curse Tablets: The History of a Technology,” <em>Greece &amp; Rome</em> 69, no. 1 (2022): 120–134. Exact supporting page remains to be verified.",
+      "returns": [
+        "cite-13-1"
+      ]
+    },
+    {
+      "number": 14,
+      "citation": "Roger S. O. Tomlin, “The Curse Tablets,” in <em>The Temple of Sulis Minerva at Bath</em>, vol. 2, <em>The Finds from the Sacred Spring</em>, ed. Barry Cunliffe (Oxford: Oxford University Committee for Archaeology, 1988), <em>Tab. Sulis</em> 4, text and commentary; <a href=\"https://romaninscriptionsofbritain.org/inscriptions/TabSulis4\">https://romaninscriptionsofbritain.org/inscriptions/TabSulis4</a>.",
+      "full_citation": "Roger S. O. Tomlin, “The Curse Tablets,” in <em>The Temple of Sulis Minerva at Bath</em>, vol. 2, <em>The Finds from the Sacred Spring</em>, ed. Barry Cunliffe (Oxford: Oxford University Committee for Archaeology, 1988), <em>Tab. Sulis</em> 4, text and commentary; <a href=\"https://romaninscriptionsofbritain.org/inscriptions/TabSulis4\">https://romaninscriptionsofbritain.org/inscriptions/TabSulis4</a>.",
+      "returns": [
+        "cite-14-1",
+        "cite-14-2"
+      ]
+    },
+    {
+      "number": 15,
+      "citation": "Jürgen Blänsdorf, “The <em>Defixiones</em> from the Sanctuary of Isis and Mater Magna in Mainz,” in <em>Magical Practice in the Latin West</em>, ed. Richard L. Gordon and Francisco Marco Simón (Leiden: Brill, 2010), 141–146.",
+      "full_citation": "Jürgen Blänsdorf, “The <em>Defixiones</em> from the Sanctuary of Isis and Mater Magna in Mainz,” in <em>Magical Practice in the Latin West</em>, ed. Richard L. Gordon and Francisco Marco Simón (Leiden: Brill, 2010), 141–146.",
+      "returns": [
+        "cite-15-1"
+      ]
+    },
+    {
+      "number": 16,
+      "citation": "Blänsdorf, “The <em>Defixiones</em>,” 170–171, DTM 15, including the transcription, translation, and commentary.",
+      "full_citation": "Blänsdorf, “The <em>Defixiones</em>,” 170–171, DTM 15, including the transcription, translation, and commentary.",
+      "returns": [
+        "cite-16-1"
+      ]
+    },
+    {
+      "number": 17,
+      "citation": "Blänsdorf, “The <em>Defixiones</em>,” 157, 179–180; Irene Salvo, “Experiencing Curses: Neurobehavioral Traits of Ritual and Spatiality in the Roman Empire,” in <em>Lived Religion in the Ancient Mediterranean World</em> (2020), discussion of the Mainz deposits.",
+      "full_citation": "Blänsdorf, “The <em>Defixiones</em>,” 157, 179–180; Irene Salvo, “Experiencing Curses: Neurobehavioral Traits of Ritual and Spatiality in the Roman Empire,” in <em>Lived Religion in the Ancient Mediterranean World</em> (2020), discussion of the Mainz deposits.",
+      "returns": [
+        "cite-17-1"
+      ]
+    },
+    {
+      "number": 18,
+      "citation": "Jürgen Blänsdorf, “The <em>Defixiones</em> from the Sanctuary of Isis and Mater Magna in Mainz,” in <em>Magical Practice in the Latin West</em>, ed. Richard L. Gordon and Francisco Marco Simón (Leiden: Brill, 2010), 179, no. 12 (DTM 11). Translation prepared from the published Latin.",
+      "full_citation": "Jürgen Blänsdorf, “The <em>Defixiones</em> from the Sanctuary of Isis and Mater Magna in Mainz,” in <em>Magical Practice in the Latin West</em>, ed. Richard L. Gordon and Francisco Marco Simón (Leiden: Brill, 2010), 179, no. 12 (DTM 11). Translation prepared from the published Latin.",
+      "returns": [
+        "cite-18-1"
+      ]
+    },
+    {
+      "number": 19,
+      "citation": "Blänsdorf, “The <em>Defixiones</em>,” 157, 179–180.",
+      "full_citation": "Blänsdorf, “The <em>Defixiones</em>,” 157, 179–180.",
+      "returns": [
+        "cite-19-1"
+      ]
+    },
+    {
+      "number": 20,
+      "citation": "James George Frazer, <em>The Golden Bough: A Study in Magic and Religion</em> (London: Macmillan, 1890), vol. 1, chap. 1, “Sympathetic Magic.” See especially the distinction between similarity and contact. The chapter numbering differs in later editions.",
+      "full_citation": "James George Frazer, <em>The Golden Bough: A Study in Magic and Religion</em> (London: Macmillan, 1890), vol. 1, chap. 1, “Sympathetic Magic.” See especially the distinction between similarity and contact. The chapter numbering differs in later editions.",
+      "returns": [
+        "cite-20-1"
+      ]
+    },
+    {
+      "number": 21,
+      "citation": "Roger S. O. Tomlin, “The Curse Tablets,” in <em>The Temple of Sulis Minerva at Bath</em>, vol. 2, <em>The Finds from the Sacred Spring</em>, ed. Barry Cunliffe (Oxford: Oxford University Committee for Archaeology, 1988), 150, no. 32; <em>Roman Inscriptions of Britain</em>, RIB 306.",
+      "full_citation": "Roger S. O. Tomlin, “The Curse Tablets,” in <em>The Temple of Sulis Minerva at Bath</em>, vol. 2, <em>The Finds from the Sacred Spring</em>, ed. Barry Cunliffe (Oxford: Oxford University Committee for Archaeology, 1988), 150, no. 32; <em>Roman Inscriptions of Britain</em>, RIB 306.",
+      "returns": [
+        "cite-21-1"
+      ]
+    },
+    {
+      "number": 22,
+      "citation": "Roger S. O. Tomlin, “Cursing a Thief in Iberia and Britain,” in <em>Magical Practice in the Latin West</em>, 250.",
+      "full_citation": "Roger S. O. Tomlin, “Cursing a Thief in Iberia and Britain,” in <em>Magical Practice in the Latin West</em>, 250.",
+      "returns": [
+        "cite-22-1"
+      ]
+    },
+    {
+      "number": 23,
+      "citation": "Auguste Audollent, <em>Defixionum Tabellae</em> (Paris: Albert Fontemoing, 1904), no. 237; John G. Gager, ed., <em>Curse Tablets and Binding Spells from the Ancient World</em> (New York: Oxford University Press, 1992), no. 9. The inscription names horses, racing factions, and charioteers, and invokes the spirit of a person who died prematurely. See also Alison Futrell, <em>The Roman Games: A Sourcebook</em> (Malden, MA: Blackwell, 2006), 204.",
+      "full_citation": "Auguste Audollent, <em>Defixionum Tabellae</em> (Paris: Albert Fontemoing, 1904), no. 237; John G. Gager, ed., <em>Curse Tablets and Binding Spells from the Ancient World</em> (New York: Oxford University Press, 1992), no. 9. The inscription names horses, racing factions, and charioteers, and invokes the spirit of a person who died prematurely. See also Alison Futrell, <em>The Roman Games: A Sourcebook</em> (Malden, MA: Blackwell, 2006), 204.",
+      "returns": [
+        "cite-23-1",
+        "cite-23-2"
+      ]
+    },
+    {
+      "number": 24,
+      "citation": "<em>Corpus Inscriptionum Latinarum</em> I² 1012 (= CIL VI 140), inscription against Rhodine; Mary Beard, John North, and Simon Price, <em>Religions of Rome</em>, vol. 2, <em>A Sourcebook</em> (Cambridge: Cambridge University Press, 1998), 268.",
+      "full_citation": "<em>Corpus Inscriptionum Latinarum</em> I² 1012 (= CIL VI 140), inscription against Rhodine; Mary Beard, John North, and Simon Price, <em>Religions of Rome</em>, vol. 2, <em>A Sourcebook</em> (Cambridge: Cambridge University Press, 1998), 268.",
+      "returns": [
+        "cite-24-1",
+        "cite-24-2"
+      ]
+    },
+    {
+      "number": 25,
+      "citation": "Celia Sánchez Natalías, “Curse Tablets Against Thieves in Roman Britain: The Social and Legal Influences on a Magical-Religious Technology,” <em>Greece &amp; Rome</em> 69, no. 1 (2022): 89, 93; Roger S. O. Tomlin, “Cursing a Thief in Iberia and Britain,” in <em>Magical Practice in the Latin West</em>, ed. Richard L. Gordon and Francisco Marco Simón (Leiden: Brill, 2010), 245–246.",
+      "full_citation": "Celia Sánchez Natalías, “Curse Tablets Against Thieves in Roman Britain: The Social and Legal Influences on a Magical-Religious Technology,” <em>Greece &amp; Rome</em> 69, no. 1 (2022): 89, 93; Roger S. O. Tomlin, “Cursing a Thief in Iberia and Britain,” in <em>Magical Practice in the Latin West</em>, ed. Richard L. Gordon and Francisco Marco Simón (Leiden: Brill, 2010), 245–246.",
+      "returns": [
+        "cite-25-1"
+      ]
+    },
+    {
+      "number": 26,
+      "citation": "György Németh, “Sequences of <em>Charakteres</em> in Some Circus <em>Defixiones</em> in Latin from Hadrumetum,” <em>Acta Classica Universitatis Scientiarum Debreceniensis</em> 47 (2011): 95–111, especially 95–96.",
+      "full_citation": "György Németh, “Sequences of <em>Charakteres</em> in Some Circus <em>Defixiones</em> in Latin from Hadrumetum,” <em>Acta Classica Universitatis Scientiarum Debreceniensis</em> 47 (2011): 95–111, especially 95–96.",
+      "returns": [
+        "cite-26-1"
+      ]
+    },
+    {
+      "number": 27,
+      "citation": "Marina Piranomonte and Francisco Marco Simón, “The Daemon and the Nymph: Abraxas and Anna Perenna,” <em>Bollettino di Archeologia Online</em> 1, special volume D/D8 (2010): 1, 3.",
+      "full_citation": "Marina Piranomonte and Francisco Marco Simón, “The Daemon and the Nymph: Abraxas and Anna Perenna,” <em>Bollettino di Archeologia Online</em> 1, special volume D/D8 (2010): 1, 3.",
+      "returns": [
+        "cite-27-1",
+        "cite-27-2",
+        "cite-27-3"
+      ]
+    },
+    {
+      "number": 28,
+      "citation": "Piranomonte and Marco Simón, “The Daemon and the Nymph,” 3, 7; Marina Piranomonte, “Religion and Magic at Rome: The Fountain of Anna Perenna,” in <em>Magical Practice in the Latin West</em>, ed. Richard L. Gordon and Francisco Marco Simón (Leiden: Brill, 2010), 191–192.",
+      "full_citation": "Piranomonte and Marco Simón, “The Daemon and the Nymph,” 3, 7; Marina Piranomonte, “Religion and Magic at Rome: The Fountain of Anna Perenna,” in <em>Magical Practice in the Latin West</em>, ed. Richard L. Gordon and Francisco Marco Simón (Leiden: Brill, 2010), 191–192.",
+      "returns": [
+        "cite-28-1"
+      ]
+    },
+    {
+      "number": 29,
+      "citation": "Piranomonte and Marco Simón, “The Daemon and the Nymph,” 7–9, figs. 10–13.",
+      "full_citation": "Piranomonte and Marco Simón, “The Daemon and the Nymph,” 7–9, figs. 10–13.",
+      "returns": [
+        "cite-29-1"
+      ]
+    },
+    {
+      "number": 30,
+      "citation": "Barry Cunliffe, “The Excavation of the Roman Spring at Bath 1979: A Preliminary Description,” <em>The Antiquaries Journal</em> 60, no. 2 (1980): 200–201; Jürgen Blänsdorf, “The <em>Defixiones</em> from the Sanctuary of Isis and Mater Magna in Mainz,” in <em>Magical Practice in the Latin West</em>, 143–146; Piranomonte and Marco Simón, “The Daemon and the Nymph,” 3.",
+      "full_citation": "Barry Cunliffe, “The Excavation of the Roman Spring at Bath 1979: A Preliminary Description,” <em>The Antiquaries Journal</em> 60, no. 2 (1980): 200–201; Jürgen Blänsdorf, “The <em>Defixiones</em> from the Sanctuary of Isis and Mater Magna in Mainz,” in <em>Magical Practice in the Latin West</em>, 143–146; Piranomonte and Marco Simón, “The Daemon and the Nymph,” 3.",
+      "returns": [
+        "cite-30-1"
+      ]
+    },
+    {
+      "number": 31,
+      "citation": "Roger S. O. Tomlin, “Cursing a Thief in Iberia and Britain,” in <em>Magical Practice in the Latin West</em>, 250.",
+      "full_citation": "Roger S. O. Tomlin, “Cursing a Thief in Iberia and Britain,” in <em>Magical Practice in the Latin West</em>, 250.",
+      "returns": [
+        "cite-31-1"
+      ]
+    },
+    {
+      "number": 32,
+      "citation": "Barry Cunliffe, “The Excavation of the Roman Spring at Bath 1979: A Preliminary Description,” <em>The Antiquaries Journal</em> 60, no. 2 (1980): 200–201; Roger S. O. Tomlin, “The Curse Tablets,” in <em>The Temple of Sulis Minerva at Bath</em>, vol. 2, <em>The Finds from the Sacred Spring</em>, ed. Barry Cunliffe (Oxford: Oxford University Committee for Archaeology, 1988), 150–151, no. 32.",
+      "full_citation": "Barry Cunliffe, “The Excavation of the Roman Spring at Bath 1979: A Preliminary Description,” <em>The Antiquaries Journal</em> 60, no. 2 (1980): 200–201; Roger S. O. Tomlin, “The Curse Tablets,” in <em>The Temple of Sulis Minerva at Bath</em>, vol. 2, <em>The Finds from the Sacred Spring</em>, ed. Barry Cunliffe (Oxford: Oxford University Committee for Archaeology, 1988), 150–151, no. 32.",
+      "returns": [
+        "cite-32-1"
+      ]
+    }
+  ],
+  "published_at": "2026-12-07T16:45:22+00:00"
+}

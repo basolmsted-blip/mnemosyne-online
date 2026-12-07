@@ -60,14 +60,14 @@ def shell(title, body, prefix, homepage, destinations, *, article=None, discover
         f'<link rel="stylesheet" href="{assets}catalogue.css?v=5">'
         if discovery or (article and article.get('related')) else ''
     )
-    discovery_style = f'<link rel="stylesheet" href="{assets}articles.css?v=pottery1">' if discovery and title == 'Articles' else ''
+    discovery_style = f'<link rel="stylesheet" href="{assets}articles.css?v=latest4">' if discovery and title == 'Articles' else ''
     discovery_script = f'<script defer src="{assets}catalogue.js?v=4"></script>' if discovery else ''
     return f'''<!doctype html>
 <html lang="en-US"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>{escape(title)} | Mnemosyne</title>{description}
 <link rel="stylesheet" href="{prefix}assets/css/homepage.css">
-<link rel="stylesheet" href="{assets}publishing.css?v=3">{banner_styles}{discovery_style}
+<link rel="stylesheet" href="{assets}publishing.css?v=4">{banner_styles}{discovery_style}
 
 <script defer src="{assets}publishing.js?v=3"></script>{discovery_script}<link rel="icon" href="{prefix}favicon.svg?v=2" type="image/svg+xml" sizes="any">
 <link rel="icon" href="{prefix}favicon-dark.svg" type="image/svg+xml" sizes="any" media="(prefers-color-scheme: dark)"></head>
@@ -82,7 +82,7 @@ def publication_classification(meta):
     return f'<span class="classification">{escape(label or meta["type"])}</span>'
 
 
-def banner(meta, kind, prefix, *, heading='h2', indexed=False):
+def banner(meta, kind, prefix, *, heading='h2', indexed=False, show_chevron=False):
     base = prefix + meta['path']
     url = escape(base + 'index.html')
     thumbnail = escape(base + meta['thumbnail'])
@@ -104,7 +104,7 @@ def banner(meta, kind, prefix, *, heading='h2', indexed=False):
     if indexed and meta.get('description') and meta['id'] != 'ESS002NOV2026':
         details = f'<p class="publication-description">{escape(meta["description"])}</p>'
     chevron = ''
-    if kind != 'C':
+    if kind != 'C' or show_chevron:
         chevron = '<svg class="publication-chevron" viewBox="0 0 16 24" aria-hidden="true"><path d="m4 3 8 9-8 9"/></svg>'
     return f'''<article class="publication-banner publication-banner--{kind}" style="--accent:{escape(meta["accent"])}"{search}>
 <a class="publication-link" href="{url}">
@@ -137,7 +137,7 @@ def catalogue(manifests):
     manifests = [dict(meta, accent=accents.get(meta['type'], meta['accent'])) for meta in manifests]
     cards = ''.join(banner(meta, 'A', '../', heading='h3', indexed=True) for meta in manifests)
     slides = ''.join(
-        f'<li>{banner(meta, "C", "../", heading="h3")}</li>' for meta in manifests[:4])
+        f'<li>{banner(meta, "C", "../", heading="h3", show_chevron=True)}</li>' for meta in manifests[:4])
     dots = ''.join(
         f'<li><button type="button" aria-label="{index + 1} of {min(4, len(manifests))}: {escape(meta["title"])}"'
         f'{" aria-current=true" if index == 0 else ""}></button></li>'
@@ -342,3 +342,4 @@ def figure_viewer():
         <aside class="viewer-info" id="viewer-information" aria-label="Caption and sources" hidden></aside>
       </div>
     </dialog>"""
+

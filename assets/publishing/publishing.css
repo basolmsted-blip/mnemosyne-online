@@ -229,7 +229,11 @@ a { text-underline-offset: .18em; }
     initial-letter: 2;
   }
 }
-.opening-enlarged { font-size: 1.3em; }
+.manuscript .opening-enlarged {
+  color: var(--accent);
+  font-size: 1.3em;
+  font-weight: 700;
+}
 .manuscript sup { line-height: 0; font-size: .72em; }
 .manuscript sup a { color: var(--accent); text-decoration: none; }
 .manuscript sup a:hover, .manuscript sup a:focus-visible { text-decoration: underline; }
@@ -267,6 +271,7 @@ button[data-register] { padding-inline: 0; }
 
 .article-closing { font-size: var(--read); padding: 2rem 0 4rem; }
 .closing-section { padding-block: 1.2rem; }
+.article-closing > .article-references,
 .article-closing--section-rules > :is(.acknowledgments, .further-reading) {
   border-block-start: 1px solid var(--rule);
 }
@@ -490,3 +495,4 @@ html.examining-figure { overflow: hidden; }
   -webkit-mask: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgLTk2NSAyODAgMTIxNSI+PGcgdHJhbnNmb3JtPSJzY2FsZSgxLC0xKSI+PHBhdGggZD0iTTIxMSA2NzVDMjUxIDY3NSAyNzIgNzE2IDI1MSA3MzdDMjExIDc1NyAxMjkgNzM3IDg3IDczN0M0NyA3MzcgMjYgNzU3IDI2IDczN0MyNiA3MTYgMjYgNjk2IDI2IDY5NkMyNiA2NzUgNDcgNjc1IDY2IDY3NUM2NiA1NTIgNjYgNDI5IDY2IDMyNkM2NiAyNjUgNjYgMjAyIDY2IDE0MUM2NiAxMjAgNjkgOTMgNjkgOTNDNjkgMzIgNjYgLTIzIDY2IC04NkM2NiAtMTA3IDg3IC0xNDcgNjYgLTE2OEM0NyAtMTg5IDI2IC0xNjggMjYgLTE4OUM1IC0yMDggMjYgLTIyOSAyNiAtMjI5Qzg3IC0yNTAgMTY5IC0yMjkgMjExIC0yNTBDMjMyIC0yMjkgMjUxIC0yMjkgMjUxIC0yMDhDMjMyIC0xODkgMjExIC0xODkgMTkwIC0xNjhDMTkwIDU5IDIwNCAyODMgMjExIDQ5MEMyMTMgNTUyIDE5MCA2MTQgMjExIDY3NVoiLz48cGF0aCBkPSJNOTIgODAwIEwxMzUgODAwIEwyMzAgOTQ3IEwxNjggOTQ3IFoiLz48L2c+PC9zdmc+") center / contain no-repeat;
   mask: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgLTk2NSAyODAgMTIxNSI+PGcgdHJhbnNmb3JtPSJzY2FsZSgxLC0xKSI+PHBhdGggZD0iTTIxMSA2NzVDMjUxIDY3NSAyNzIgNzE2IDI1MSA3MzdDMjExIDc1NyAxMjkgNzM3IDg3IDczN0M0NyA3MzcgMjYgNzU3IDI2IDczN0MyNiA3MTYgMjYgNjk2IDI2IDY5NkMyNiA2NzUgNDcgNjc1IDY2IDY3NUM2NiA1NTIgNjYgNDI5IDY2IDMyNkM2NiAyNjUgNjYgMjAyIDY2IDE0MUM2NiAxMjAgNjkgOTMgNjkgOTNDNjkgMzIgNjYgLTIzIDY2IC04NkM2NiAtMTA3IDg3IC0xNDcgNjYgLTE2OEM0NyAtMTg5IDI2IC0xNjggMjYgLTE4OUM1IC0yMDggMjYgLTIyOSAyNiAtMjI5Qzg3IC0yNTAgMTY5IC0yMjkgMjExIC0yNTBDMjMyIC0yMjkgMjUxIC0yMjkgMjUxIC0yMDhDMjMyIC0xODkgMjExIC0xODkgMTkwIC0xNjhDMTkwIDU5IDIwNCAyODMgMjExIDQ5MEMyMTMgNTUyIDE5MCA2MTQgMjExIDY3NVoiLz48cGF0aCBkPSJNOTIgODAwIEwxMzUgODAwIEwyMzAgOTQ3IEwxNjggOTQ3IFoiLz48L2c+PC9zdmc+") center / contain no-repeat;
 }
+
