@@ -60,7 +60,7 @@ def shell(title, body, prefix, homepage, destinations, *, article=None, discover
         f'<link rel="stylesheet" href="{assets}catalogue.css?v=5">'
         if discovery or (article and article.get('related')) else ''
     )
-    discovery_style = f'<link rel="stylesheet" href="{assets}articles.css">' if discovery and title == 'Articles' else ''
+    discovery_style = f'<link rel="stylesheet" href="{assets}articles.css?v=pottery1">' if discovery and title == 'Articles' else ''
     discovery_script = f'<script defer src="{assets}catalogue.js?v=4"></script>' if discovery else ''
     return f'''<!doctype html>
 <html lang="en-US"><head><meta charset="utf-8">
