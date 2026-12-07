@@ -281,11 +281,14 @@ def references(notes):
         ret = (f'<a class="return-to-text" href="#{escape(note["returns"][0])}" data-return="{number}">Return to text</a>'
                if note.get('returns') else '')
         extra = f'<p class="reference-note">{note["note"]}</p>' if note.get('note') else ''
-        # An explicit disclosure exposes the original, including raw URLs, for
-        # selection and copying without depending on Clipboard API permissions.
-        full = note.get('full_citation', remaining)
-        copy = (f'<details class="full-citation"><summary>Full citation</summary><p>{full}</p></details>'
-                if urls or note.get('full_citation') else '')
+        full_citations = note.get('full_citations')
+        if not full_citations and note.get('full_citation'):
+            full_citations = [note['full_citation']]
+        copy = ''
+        if full_citations:
+            label = 'Full citation' if len(full_citations) == 1 else 'Full citations'
+            entries_html = ''.join(f'<p>{entry}</p>' for entry in full_citations)
+            copy = f'<details class="full-citation"><summary>{label}</summary>{entries_html}</details>'
         actions = f'<div class="reference-actions">{links}{copy}{ret}</div>' if links or ret else ''
         entries.append(f'''<li id="note-{number}" tabindex="-1"><span class="reference-number" aria-hidden="true">{number}</span>
 <div class="reference-content"><div class="reference-citation">{visible.strip()}</div>{extra}{actions}</div></li>''')

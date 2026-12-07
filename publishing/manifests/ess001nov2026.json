@@ -173,266 +173,344 @@
     {
       "number": 1,
       "citation": "S. Kilvington, P. G. Mann, and D. C. Warhurst, “Pathogenic <em>Naegleria</em> Amoebae in the Waters of Bath: A Fatality and Its Consequences,” in <em>Hot Springs of Bath</em>, ed. G. A. Kellaway (Bath: Bath City Council, 1991), 89.",
-      "full_citation": "S. Kilvington, P. G. Mann, and D. C. Warhurst, “Pathogenic <em>Naegleria</em> Amoebae in the Waters of Bath: A Fatality and Its Consequences,” in <em>Hot Springs of Bath</em>, ed. G. A. Kellaway (Bath: Bath City Council, 1991), 89.",
       "returns": [
         "cite-1-1",
         "cite-1-2",
         "cite-1-3"
+      ],
+      "full_citations": [
+        "S. Kilvington, P. G. Mann, and D. C. Warhurst, “Pathogenic <em>Naegleria</em> Amoebae in the Waters of Bath: A Fatality and Its Consequences,” in <em>Hot Springs of Bath</em>, ed. G. A. Kellaway (Bath: Bath City Council, 1991)."
       ]
     },
     {
       "number": 2,
       "citation": "Kilvington, Mann, and Warhurst, “Pathogenic <em>Naegleria</em> Amoebae,” 91–92; “The History of the Spa,” Thermae Bath Spa.",
-      "full_citation": "Kilvington, Mann, and Warhurst, “Pathogenic <em>Naegleria</em> Amoebae,” 91–92; “The History of the Spa,” Thermae Bath Spa.",
       "returns": [
         "cite-2-1"
+      ],
+      "full_citations": [
+        "S. Kilvington, P. G. Mann, and D. C. Warhurst, “Pathogenic <em>Naegleria</em> Amoebae in the Waters of Bath: A Fatality and Its Consequences,” in <em>Hot Springs of Bath</em>, ed. G. A. Kellaway (Bath: Bath City Council, 1991).",
+        "Thermae Bath Spa. “The History of the Spa.”"
       ]
     },
     {
       "number": 3,
       "citation": "Kilvington, Mann, and Warhurst, “Pathogenic <em>Naegleria</em> Amoebae,” 92.",
-      "full_citation": "Kilvington, Mann, and Warhurst, “Pathogenic <em>Naegleria</em> Amoebae,” 92.",
       "returns": [
         "cite-3-1",
         "cite-3-2"
+      ],
+      "full_citations": [
+        "S. Kilvington, P. G. Mann, and D. C. Warhurst, “Pathogenic <em>Naegleria</em> Amoebae in the Waters of Bath: A Fatality and Its Consequences,” in <em>Hot Springs of Bath</em>, ed. G. A. Kellaway (Bath: Bath City Council, 1991)."
       ]
     },
     {
       "number": 4,
       "citation": "Roger S. O. Tomlin, “The Curse Tablets,” in <em>The Temple of Sulis Minerva at Bath</em>, vol. 2, <em>The Finds from the Sacred Spring</em>, ed. Barry Cunliffe (Oxford: Oxford University Committee for Archaeology, 1988), 150–151, no. 32, lines 1–8 and commentary on line 3.",
-      "full_citation": "Roger S. O. Tomlin, “The Curse Tablets,” in <em>The Temple of Sulis Minerva at Bath</em>, vol. 2, <em>The Finds from the Sacred Spring</em>, ed. Barry Cunliffe (Oxford: Oxford University Committee for Archaeology, 1988), 150–151, no. 32, lines 1–8 and commentary on line 3.",
       "returns": [
         "cite-4-1",
         "cite-4-2"
+      ],
+      "full_citations": [
+        "Roger S. O. Tomlin, “The Curse Tablets,” in <em>The Temple of Sulis Minerva at Bath</em>, vol. 2, <em>The Finds from the Sacred Spring</em>, ed. Barry Cunliffe (Oxford: Oxford University Committee for Archaeology, 1988)."
       ]
     },
     {
       "number": 5,
       "citation": "Tomlin, “The Curse Tablets,” 150–151, no. 32, lines 1–15. Translation prepared from the published Latin transcription; ellipses mark damaged or uncertain passages rather than continuous surviving text.",
-      "full_citation": "Tomlin, “The Curse Tablets,” 150–151, no. 32, lines 1–15. Translation prepared from the published Latin transcription; ellipses mark damaged or uncertain passages rather than continuous surviving text.",
       "returns": [
         "cite-5-1"
+      ],
+      "full_citations": [
+        "Roger S. O. Tomlin, “The Curse Tablets,” in <em>The Temple of Sulis Minerva at Bath</em>, vol. 2, <em>The Finds from the Sacred Spring</em>, ed. Barry Cunliffe (Oxford: Oxford University Committee for Archaeology, 1988)."
       ]
     },
     {
       "number": 6,
       "citation": "Tomlin, “The Curse Tablets,” 150, no. 32, physical description and text field.",
-      "full_citation": "Tomlin, “The Curse Tablets,” 150, no. 32, physical description and text field.",
       "returns": [
         "cite-6-1"
+      ],
+      "full_citations": [
+        "Roger S. O. Tomlin, “The Curse Tablets,” in <em>The Temple of Sulis Minerva at Bath</em>, vol. 2, <em>The Finds from the Sacred Spring</em>, ed. Barry Cunliffe (Oxford: Oxford University Committee for Archaeology, 1988)."
       ]
     },
     {
       "number": 7,
       "citation": "Tomlin, “The Curse Tablets,” 150–151, no. 32, commentary.",
-      "full_citation": "Tomlin, “The Curse Tablets,” 150–151, no. 32, commentary.",
       "returns": [
         "cite-7-1"
+      ],
+      "full_citations": [
+        "Roger S. O. Tomlin, “The Curse Tablets,” in <em>The Temple of Sulis Minerva at Bath</em>, vol. 2, <em>The Finds from the Sacred Spring</em>, ed. Barry Cunliffe (Oxford: Oxford University Committee for Archaeology, 1988)."
       ]
     },
     {
       "number": 8,
       "citation": "Tomlin, “The Curse Tablets,” 151, no. 32, commentary on lines 9–11.",
-      "full_citation": "Tomlin, “The Curse Tablets,” 151, no. 32, commentary on lines 9–11.",
       "returns": [
         "cite-8-1"
+      ],
+      "full_citations": [
+        "Roger S. O. Tomlin, “The Curse Tablets,” in <em>The Temple of Sulis Minerva at Bath</em>, vol. 2, <em>The Finds from the Sacred Spring</em>, ed. Barry Cunliffe (Oxford: Oxford University Committee for Archaeology, 1988)."
       ]
     },
     {
       "number": 9,
       "citation": "<em>Roman Inscriptions of Britain</em>, RIB 306, “Curse upon Senicianus,” lines 1–11, <a href=\"https://romaninscriptionsofbritain.org/inscriptions/306\">https://romaninscriptionsofbritain.org/inscriptions/306</a>.",
-      "full_citation": "<em>Roman Inscriptions of Britain</em>, RIB 306, “Curse upon Senicianus,” lines 1–11, <a href=\"https://romaninscriptionsofbritain.org/inscriptions/306\">https://romaninscriptionsofbritain.org/inscriptions/306</a>.",
       "returns": [
         "cite-9-1"
+      ],
+      "full_citations": [
+        "Roman Inscriptions of Britain. RIB 306, “Curse upon Senicianus.” <a href=\"https://romaninscriptionsofbritain.org/inscriptions/306\">https://romaninscriptionsofbritain.org/inscriptions/306</a>."
       ]
     },
     {
       "number": 10,
       "citation": "Roger S. O. Tomlin, “A Prayer to the Goddess,” introduction to <em>The Curse Tablets from the Sacred Spring at Bath</em>, <a href=\"https://romaninscriptionsofbritain.org/tabsulis/prayer-to-the-goddess\">https://romaninscriptionsofbritain.org/tabsulis/prayer-to-the-goddess</a>; Daniela Urbanová, “Latin Curse Texts: Mediterranean Tradition and Local Diversity,” <em>Acta Antiqua</em> 57, no. 1 (2017): 57–82. Precise supporting pages in Urbanová remain to be verified.",
-      "full_citation": "Roger S. O. Tomlin, “A Prayer to the Goddess,” introduction to <em>The Curse Tablets from the Sacred Spring at Bath</em>, <a href=\"https://romaninscriptionsofbritain.org/tabsulis/prayer-to-the-goddess\">https://romaninscriptionsofbritain.org/tabsulis/prayer-to-the-goddess</a>; Daniela Urbanová, “Latin Curse Texts: Mediterranean Tradition and Local Diversity,” <em>Acta Antiqua</em> 57, no. 1 (2017): 57–82. Precise supporting pages in Urbanová remain to be verified.",
       "returns": [
         "cite-10-1"
+      ],
+      "full_citations": [
+        "Roger S. O. Tomlin, “A Prayer to the Goddess,” introduction to <em>The Curse Tablets from the Sacred Spring at Bath</em>, <a href=\"https://romaninscriptionsofbritain.org/tabsulis/prayer-to-the-goddess\">https://romaninscriptionsofbritain.org/tabsulis/prayer-to-the-goddess</a>.",
+        "Daniela Urbanová, “Latin Curse Texts: Mediterranean Tradition and Local Diversity,” <em>Acta Antiqua</em> 57, no. 1 (2017): 57–82."
       ]
     },
     {
       "number": 11,
       "citation": "Roger S. O. Tomlin, “Cursing a Thief in Iberia and Britain,” in <em>Magical Practice in the Latin West</em>, ed. Richard L. Gordon and Francisco Marco Simón (Leiden: Brill, 2010), 245–246.",
-      "full_citation": "Roger S. O. Tomlin, “Cursing a Thief in Iberia and Britain,” in <em>Magical Practice in the Latin West</em>, ed. Richard L. Gordon and Francisco Marco Simón (Leiden: Brill, 2010), 245–246.",
       "returns": [
         "cite-11-1"
+      ],
+      "full_citations": [
+        "Roger S. O. Tomlin, “Cursing a Thief in Iberia and Britain,” in <em>Magical Practice in the Latin West</em>, ed. Richard L. Gordon and Francisco Marco Simón (Leiden: Brill, 2010)."
       ]
     },
     {
       "number": 12,
       "citation": "Urbanová, “Latin Curse Texts,” 57–82. Precise supporting pages remain to be verified; the broader categories are also discussed in Greg Woolf, “Curse Tablets: The History of a Technology,” <em>Greece &amp; Rome</em> 69, no. 1 (2022): 120–134.",
-      "full_citation": "Urbanová, “Latin Curse Texts,” 57–82. Precise supporting pages remain to be verified; the broader categories are also discussed in Greg Woolf, “Curse Tablets: The History of a Technology,” <em>Greece &amp; Rome</em> 69, no. 1 (2022): 120–134.",
       "returns": [
         "cite-12-1"
+      ],
+      "full_citations": [
+        "Daniela Urbanová, “Latin Curse Texts: Mediterranean Tradition and Local Diversity,” <em>Acta Antiqua</em> 57, no. 1 (2017): 57–82.",
+        "Greg Woolf, “Curse Tablets: The History of a Technology,” <em>Greece &amp; Rome</em> 69, no. 1 (2022): 120–134."
       ]
     },
     {
       "number": 13,
       "citation": "Greg Woolf, “Curse Tablets: The History of a Technology,” <em>Greece &amp; Rome</em> 69, no. 1 (2022): 120–134. Exact supporting page remains to be verified.",
-      "full_citation": "Greg Woolf, “Curse Tablets: The History of a Technology,” <em>Greece &amp; Rome</em> 69, no. 1 (2022): 120–134. Exact supporting page remains to be verified.",
       "returns": [
         "cite-13-1"
+      ],
+      "full_citations": [
+        "Greg Woolf, “Curse Tablets: The History of a Technology,” <em>Greece &amp; Rome</em> 69, no. 1 (2022): 120–134."
       ]
     },
     {
       "number": 14,
       "citation": "Roger S. O. Tomlin, “The Curse Tablets,” in <em>The Temple of Sulis Minerva at Bath</em>, vol. 2, <em>The Finds from the Sacred Spring</em>, ed. Barry Cunliffe (Oxford: Oxford University Committee for Archaeology, 1988), <em>Tab. Sulis</em> 4, text and commentary; <a href=\"https://romaninscriptionsofbritain.org/inscriptions/TabSulis4\">https://romaninscriptionsofbritain.org/inscriptions/TabSulis4</a>.",
-      "full_citation": "Roger S. O. Tomlin, “The Curse Tablets,” in <em>The Temple of Sulis Minerva at Bath</em>, vol. 2, <em>The Finds from the Sacred Spring</em>, ed. Barry Cunliffe (Oxford: Oxford University Committee for Archaeology, 1988), <em>Tab. Sulis</em> 4, text and commentary; <a href=\"https://romaninscriptionsofbritain.org/inscriptions/TabSulis4\">https://romaninscriptionsofbritain.org/inscriptions/TabSulis4</a>.",
       "returns": [
         "cite-14-1",
         "cite-14-2"
+      ],
+      "full_citations": [
+        "Roger S. O. Tomlin, “The Curse Tablets,” in <em>The Temple of Sulis Minerva at Bath</em>, vol. 2, <em>The Finds from the Sacred Spring</em>, ed. Barry Cunliffe (Oxford: Oxford University Committee for Archaeology, 1988).",
+        "Roman Inscriptions of Britain. Tab. Sulis 4. <a href=\"https://romaninscriptionsofbritain.org/inscriptions/TabSulis4\">https://romaninscriptionsofbritain.org/inscriptions/TabSulis4</a>."
       ]
     },
     {
       "number": 15,
       "citation": "Jürgen Blänsdorf, “The <em>Defixiones</em> from the Sanctuary of Isis and Mater Magna in Mainz,” in <em>Magical Practice in the Latin West</em>, ed. Richard L. Gordon and Francisco Marco Simón (Leiden: Brill, 2010), 141–146.",
-      "full_citation": "Jürgen Blänsdorf, “The <em>Defixiones</em> from the Sanctuary of Isis and Mater Magna in Mainz,” in <em>Magical Practice in the Latin West</em>, ed. Richard L. Gordon and Francisco Marco Simón (Leiden: Brill, 2010), 141–146.",
       "returns": [
         "cite-15-1"
+      ],
+      "full_citations": [
+        "Jürgen Blänsdorf, “The <em>Defixiones</em> from the Sanctuary of Isis and Mater Magna in Mainz,” in <em>Magical Practice in the Latin West</em>, ed. Richard L. Gordon and Francisco Marco Simón (Leiden: Brill, 2010), 141–189."
       ]
     },
     {
       "number": 16,
       "citation": "Blänsdorf, “The <em>Defixiones</em>,” 170–171, DTM 15, including the transcription, translation, and commentary.",
-      "full_citation": "Blänsdorf, “The <em>Defixiones</em>,” 170–171, DTM 15, including the transcription, translation, and commentary.",
       "returns": [
         "cite-16-1"
+      ],
+      "full_citations": [
+        "Jürgen Blänsdorf, “The <em>Defixiones</em> from the Sanctuary of Isis and Mater Magna in Mainz,” in <em>Magical Practice in the Latin West</em>, ed. Richard L. Gordon and Francisco Marco Simón (Leiden: Brill, 2010), 141–189."
       ]
     },
     {
       "number": 17,
       "citation": "Blänsdorf, “The <em>Defixiones</em>,” 157, 179–180; Irene Salvo, “Experiencing Curses: Neurobehavioral Traits of Ritual and Spatiality in the Roman Empire,” in <em>Lived Religion in the Ancient Mediterranean World</em> (2020), discussion of the Mainz deposits.",
-      "full_citation": "Blänsdorf, “The <em>Defixiones</em>,” 157, 179–180; Irene Salvo, “Experiencing Curses: Neurobehavioral Traits of Ritual and Spatiality in the Roman Empire,” in <em>Lived Religion in the Ancient Mediterranean World</em> (2020), discussion of the Mainz deposits.",
       "returns": [
         "cite-17-1"
+      ],
+      "full_citations": [
+        "Jürgen Blänsdorf, “The <em>Defixiones</em> from the Sanctuary of Isis and Mater Magna in Mainz,” in <em>Magical Practice in the Latin West</em>, ed. Richard L. Gordon and Francisco Marco Simón (Leiden: Brill, 2010), 141–189.",
+        "Irene Salvo, “Experiencing Curses: Neurobehavioral Traits of Ritual and Spatiality in the Roman Empire,” in <em>Lived Religion in the Ancient Mediterranean World</em> (2020), 157–180."
       ]
     },
     {
       "number": 18,
       "citation": "Jürgen Blänsdorf, “The <em>Defixiones</em> from the Sanctuary of Isis and Mater Magna in Mainz,” in <em>Magical Practice in the Latin West</em>, ed. Richard L. Gordon and Francisco Marco Simón (Leiden: Brill, 2010), 179, no. 12 (DTM 11). Translation prepared from the published Latin.",
-      "full_citation": "Jürgen Blänsdorf, “The <em>Defixiones</em> from the Sanctuary of Isis and Mater Magna in Mainz,” in <em>Magical Practice in the Latin West</em>, ed. Richard L. Gordon and Francisco Marco Simón (Leiden: Brill, 2010), 179, no. 12 (DTM 11). Translation prepared from the published Latin.",
       "returns": [
         "cite-18-1"
+      ],
+      "full_citations": [
+        "Jürgen Blänsdorf, “The <em>Defixiones</em> from the Sanctuary of Isis and Mater Magna in Mainz,” in <em>Magical Practice in the Latin West</em>, ed. Richard L. Gordon and Francisco Marco Simón (Leiden: Brill, 2010), 141–189."
       ]
     },
     {
       "number": 19,
       "citation": "Blänsdorf, “The <em>Defixiones</em>,” 157, 179–180.",
-      "full_citation": "Blänsdorf, “The <em>Defixiones</em>,” 157, 179–180.",
       "returns": [
         "cite-19-1"
+      ],
+      "full_citations": [
+        "Jürgen Blänsdorf, “The <em>Defixiones</em> from the Sanctuary of Isis and Mater Magna in Mainz,” in <em>Magical Practice in the Latin West</em>, ed. Richard L. Gordon and Francisco Marco Simón (Leiden: Brill, 2010), 141–189."
       ]
     },
     {
       "number": 20,
       "citation": "James George Frazer, <em>The Golden Bough: A Study in Magic and Religion</em> (London: Macmillan, 1890), vol. 1, chap. 1, “Sympathetic Magic.” See especially the distinction between similarity and contact. The chapter numbering differs in later editions.",
-      "full_citation": "James George Frazer, <em>The Golden Bough: A Study in Magic and Religion</em> (London: Macmillan, 1890), vol. 1, chap. 1, “Sympathetic Magic.” See especially the distinction between similarity and contact. The chapter numbering differs in later editions.",
       "returns": [
         "cite-20-1"
+      ],
+      "full_citations": [
+        "James George Frazer, <em>The Golden Bough: A Study in Magic and Religion</em> (London: Macmillan, 1890), vol. 1."
       ]
     },
     {
       "number": 21,
       "citation": "Roger S. O. Tomlin, “The Curse Tablets,” in <em>The Temple of Sulis Minerva at Bath</em>, vol. 2, <em>The Finds from the Sacred Spring</em>, ed. Barry Cunliffe (Oxford: Oxford University Committee for Archaeology, 1988), 150, no. 32; <em>Roman Inscriptions of Britain</em>, RIB 306.",
-      "full_citation": "Roger S. O. Tomlin, “The Curse Tablets,” in <em>The Temple of Sulis Minerva at Bath</em>, vol. 2, <em>The Finds from the Sacred Spring</em>, ed. Barry Cunliffe (Oxford: Oxford University Committee for Archaeology, 1988), 150, no. 32; <em>Roman Inscriptions of Britain</em>, RIB 306.",
       "returns": [
         "cite-21-1"
+      ],
+      "full_citations": [
+        "Roger S. O. Tomlin, “The Curse Tablets,” in <em>The Temple of Sulis Minerva at Bath</em>, vol. 2, <em>The Finds from the Sacred Spring</em>, ed. Barry Cunliffe (Oxford: Oxford University Committee for Archaeology, 1988).",
+        "Roman Inscriptions of Britain. RIB 306, “Curse upon Senicianus.” <a href=\"https://romaninscriptionsofbritain.org/inscriptions/306\">https://romaninscriptionsofbritain.org/inscriptions/306</a>."
       ]
     },
     {
       "number": 22,
       "citation": "Roger S. O. Tomlin, “Cursing a Thief in Iberia and Britain,” in <em>Magical Practice in the Latin West</em>, 250.",
-      "full_citation": "Roger S. O. Tomlin, “Cursing a Thief in Iberia and Britain,” in <em>Magical Practice in the Latin West</em>, 250.",
       "returns": [
         "cite-22-1"
+      ],
+      "full_citations": [
+        "Roger S. O. Tomlin, “Cursing a Thief in Iberia and Britain,” in <em>Magical Practice in the Latin West</em>, ed. Richard L. Gordon and Francisco Marco Simón (Leiden: Brill, 2010)."
       ]
     },
     {
       "number": 23,
       "citation": "Auguste Audollent, <em>Defixionum Tabellae</em> (Paris: Albert Fontemoing, 1904), no. 237; John G. Gager, ed., <em>Curse Tablets and Binding Spells from the Ancient World</em> (New York: Oxford University Press, 1992), no. 9. The inscription names horses, racing factions, and charioteers, and invokes the spirit of a person who died prematurely. See also Alison Futrell, <em>The Roman Games: A Sourcebook</em> (Malden, MA: Blackwell, 2006), 204.",
-      "full_citation": "Auguste Audollent, <em>Defixionum Tabellae</em> (Paris: Albert Fontemoing, 1904), no. 237; John G. Gager, ed., <em>Curse Tablets and Binding Spells from the Ancient World</em> (New York: Oxford University Press, 1992), no. 9. The inscription names horses, racing factions, and charioteers, and invokes the spirit of a person who died prematurely. See also Alison Futrell, <em>The Roman Games: A Sourcebook</em> (Malden, MA: Blackwell, 2006), 204.",
       "returns": [
         "cite-23-1",
         "cite-23-2"
+      ],
+      "full_citations": [
+        "Auguste Audollent, <em>Defixionum Tabellae</em> (Paris: Albert Fontemoing, 1904).",
+        "John G. Gager, ed., <em>Curse Tablets and Binding Spells from the Ancient World</em> (New York: Oxford University Press, 1992).",
+        "Alison Futrell. <em>The Roman Games: A Sourcebook</em>. Malden, MA: Blackwell, 2006."
       ]
     },
     {
       "number": 24,
       "citation": "<em>Corpus Inscriptionum Latinarum</em> I² 1012 (= CIL VI 140), inscription against Rhodine; Mary Beard, John North, and Simon Price, <em>Religions of Rome</em>, vol. 2, <em>A Sourcebook</em> (Cambridge: Cambridge University Press, 1998), 268.",
-      "full_citation": "<em>Corpus Inscriptionum Latinarum</em> I² 1012 (= CIL VI 140), inscription against Rhodine; Mary Beard, John North, and Simon Price, <em>Religions of Rome</em>, vol. 2, <em>A Sourcebook</em> (Cambridge: Cambridge University Press, 1998), 268.",
       "returns": [
         "cite-24-1",
         "cite-24-2"
+      ],
+      "full_citations": [
+        "Corpus Inscriptionum Latinarum I² 1012 (= CIL VI 140), inscription against Rhodine.",
+        "Mary Beard, John North, and Simon Price, <em>Religions of Rome</em>, vol. 2, <em>A Sourcebook</em> (Cambridge: Cambridge University Press, 1998)."
       ]
     },
     {
       "number": 25,
       "citation": "Celia Sánchez Natalías, “Curse Tablets Against Thieves in Roman Britain: The Social and Legal Influences on a Magical-Religious Technology,” <em>Greece &amp; Rome</em> 69, no. 1 (2022): 89, 93; Roger S. O. Tomlin, “Cursing a Thief in Iberia and Britain,” in <em>Magical Practice in the Latin West</em>, ed. Richard L. Gordon and Francisco Marco Simón (Leiden: Brill, 2010), 245–246.",
-      "full_citation": "Celia Sánchez Natalías, “Curse Tablets Against Thieves in Roman Britain: The Social and Legal Influences on a Magical-Religious Technology,” <em>Greece &amp; Rome</em> 69, no. 1 (2022): 89, 93; Roger S. O. Tomlin, “Cursing a Thief in Iberia and Britain,” in <em>Magical Practice in the Latin West</em>, ed. Richard L. Gordon and Francisco Marco Simón (Leiden: Brill, 2010), 245–246.",
       "returns": [
         "cite-25-1"
+      ],
+      "full_citations": [
+        "Celia Sánchez Natalías, “Curse Tablets Against Thieves in Roman Britain: The Social and Legal Influences on a Magical-Religious Technology,” <em>Greece &amp; Rome</em> 69, no. 1 (2022).",
+        "Roger S. O. Tomlin, “Cursing a Thief in Iberia and Britain,” in <em>Magical Practice in the Latin West</em>, ed. Richard L. Gordon and Francisco Marco Simón (Leiden: Brill, 2010)."
       ]
     },
     {
       "number": 26,
       "citation": "György Németh, “Sequences of <em>Charakteres</em> in Some Circus <em>Defixiones</em> in Latin from Hadrumetum,” <em>Acta Classica Universitatis Scientiarum Debreceniensis</em> 47 (2011): 95–111, especially 95–96.",
-      "full_citation": "György Németh, “Sequences of <em>Charakteres</em> in Some Circus <em>Defixiones</em> in Latin from Hadrumetum,” <em>Acta Classica Universitatis Scientiarum Debreceniensis</em> 47 (2011): 95–111, especially 95–96.",
       "returns": [
         "cite-26-1"
+      ],
+      "full_citations": [
+        "György Németh, “Sequences of <em>Charakteres</em> in Some Circus <em>Defixiones</em> in Latin from Hadrumetum,” <em>Acta Classica Universitatis Scientiarum Debreceniensis</em> 47 (2011): 95–111."
       ]
     },
     {
       "number": 27,
       "citation": "Marina Piranomonte and Francisco Marco Simón, “The Daemon and the Nymph: Abraxas and Anna Perenna,” <em>Bollettino di Archeologia Online</em> 1, special volume D/D8 (2010): 1, 3.",
-      "full_citation": "Marina Piranomonte and Francisco Marco Simón, “The Daemon and the Nymph: Abraxas and Anna Perenna,” <em>Bollettino di Archeologia Online</em> 1, special volume D/D8 (2010): 1, 3.",
       "returns": [
         "cite-27-1",
         "cite-27-2",
         "cite-27-3"
+      ],
+      "full_citations": [
+        "Marina Piranomonte and Francisco Marco Simón, “The Daemon and the Nymph: Abraxas and Anna Perenna,” <em>Bollettino di Archeologia Online</em> 1, special volume D/D8 (2010)."
       ]
     },
     {
       "number": 28,
       "citation": "Piranomonte and Marco Simón, “The Daemon and the Nymph,” 3, 7; Marina Piranomonte, “Religion and Magic at Rome: The Fountain of Anna Perenna,” in <em>Magical Practice in the Latin West</em>, ed. Richard L. Gordon and Francisco Marco Simón (Leiden: Brill, 2010), 191–192.",
-      "full_citation": "Piranomonte and Marco Simón, “The Daemon and the Nymph,” 3, 7; Marina Piranomonte, “Religion and Magic at Rome: The Fountain of Anna Perenna,” in <em>Magical Practice in the Latin West</em>, ed. Richard L. Gordon and Francisco Marco Simón (Leiden: Brill, 2010), 191–192.",
       "returns": [
         "cite-28-1"
+      ],
+      "full_citations": [
+        "Marina Piranomonte and Francisco Marco Simón, “The Daemon and the Nymph: Abraxas and Anna Perenna,” <em>Bollettino di Archeologia Online</em> 1, special volume D/D8 (2010).",
+        "Marina Piranomonte, “Religion and Magic at Rome: The Fountain of Anna Perenna,” in <em>Magical Practice in the Latin West</em>, ed. Richard L. Gordon and Francisco Marco Simón (Leiden: Brill, 2010)."
       ]
     },
     {
       "number": 29,
       "citation": "Piranomonte and Marco Simón, “The Daemon and the Nymph,” 7–9, figs. 10–13.",
-      "full_citation": "Piranomonte and Marco Simón, “The Daemon and the Nymph,” 7–9, figs. 10–13.",
       "returns": [
         "cite-29-1"
+      ],
+      "full_citations": [
+        "Marina Piranomonte and Francisco Marco Simón, “The Daemon and the Nymph: Abraxas and Anna Perenna,” <em>Bollettino di Archeologia Online</em> 1, special volume D/D8 (2010)."
       ]
     },
     {
       "number": 30,
       "citation": "Barry Cunliffe, “The Excavation of the Roman Spring at Bath 1979: A Preliminary Description,” <em>The Antiquaries Journal</em> 60, no. 2 (1980): 200–201; Jürgen Blänsdorf, “The <em>Defixiones</em> from the Sanctuary of Isis and Mater Magna in Mainz,” in <em>Magical Practice in the Latin West</em>, 143–146; Piranomonte and Marco Simón, “The Daemon and the Nymph,” 3.",
-      "full_citation": "Barry Cunliffe, “The Excavation of the Roman Spring at Bath 1979: A Preliminary Description,” <em>The Antiquaries Journal</em> 60, no. 2 (1980): 200–201; Jürgen Blänsdorf, “The <em>Defixiones</em> from the Sanctuary of Isis and Mater Magna in Mainz,” in <em>Magical Practice in the Latin West</em>, 143–146; Piranomonte and Marco Simón, “The Daemon and the Nymph,” 3.",
       "returns": [
         "cite-30-1"
+      ],
+      "full_citations": [
+        "Barry Cunliffe, “The Excavation of the Roman Spring at Bath 1979: A Preliminary Description,” <em>The Antiquaries Journal</em> 60, no. 2 (1980).",
+        "Jürgen Blänsdorf, “The <em>Defixiones</em> from the Sanctuary of Isis and Mater Magna in Mainz,” in <em>Magical Practice in the Latin West</em>, ed. Richard L. Gordon and Francisco Marco Simón (Leiden: Brill, 2010), 141–189.",
+        "Marina Piranomonte and Francisco Marco Simón, “The Daemon and the Nymph: Abraxas and Anna Perenna,” <em>Bollettino di Archeologia Online</em> 1, special volume D/D8 (2010)."
       ]
     },
     {
       "number": 31,
       "citation": "Roger S. O. Tomlin, “Cursing a Thief in Iberia and Britain,” in <em>Magical Practice in the Latin West</em>, 250.",
-      "full_citation": "Roger S. O. Tomlin, “Cursing a Thief in Iberia and Britain,” in <em>Magical Practice in the Latin West</em>, 250.",
       "returns": [
         "cite-31-1"
+      ],
+      "full_citations": [
+        "Roger S. O. Tomlin, “Cursing a Thief in Iberia and Britain,” in <em>Magical Practice in the Latin West</em>, ed. Richard L. Gordon and Francisco Marco Simón (Leiden: Brill, 2010)."
       ]
     },
     {
       "number": 32,
       "citation": "Barry Cunliffe, “The Excavation of the Roman Spring at Bath 1979: A Preliminary Description,” <em>The Antiquaries Journal</em> 60, no. 2 (1980): 200–201; Roger S. O. Tomlin, “The Curse Tablets,” in <em>The Temple of Sulis Minerva at Bath</em>, vol. 2, <em>The Finds from the Sacred Spring</em>, ed. Barry Cunliffe (Oxford: Oxford University Committee for Archaeology, 1988), 150–151, no. 32.",
-      "full_citation": "Barry Cunliffe, “The Excavation of the Roman Spring at Bath 1979: A Preliminary Description,” <em>The Antiquaries Journal</em> 60, no. 2 (1980): 200–201; Roger S. O. Tomlin, “The Curse Tablets,” in <em>The Temple of Sulis Minerva at Bath</em>, vol. 2, <em>The Finds from the Sacred Spring</em>, ed. Barry Cunliffe (Oxford: Oxford University Committee for Archaeology, 1988), 150–151, no. 32.",
       "returns": [
         "cite-32-1"
+      ],
+      "full_citations": [
+        "Barry Cunliffe, “The Excavation of the Roman Spring at Bath 1979: A Preliminary Description,” <em>The Antiquaries Journal</em> 60, no. 2 (1980).",
+        "Roger S. O. Tomlin, “The Curse Tablets,” in <em>The Temple of Sulis Minerva at Bath</em>, vol. 2, <em>The Finds from the Sacred Spring</em>, ed. Barry Cunliffe (Oxford: Oxford University Committee for Archaeology, 1988)."
       ]
     }
   ],
