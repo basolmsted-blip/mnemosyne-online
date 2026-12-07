@@ -2,9 +2,46 @@
   width: min(74rem, calc(100% - clamp(2.25rem, 8vw, 8rem)));
   margin: clamp(1.5rem, 3vw, 3rem) auto 5rem;
 }
-.journal-heading { text-align: center; margin-bottom: clamp(2rem, 4vw, 3.5rem); }
-.journal-heading h1 { font-size: clamp(2.5rem, 5vw, 4.25rem); margin: 0; }
-.journal-heading::after { content: ''; display: block; width: 4rem; border-top: 1px solid var(--banner-rule); margin: .9rem auto 0; }
+main:has(.journal) { container-type: inline-size; }
+.journal.catalogue { margin-top: 0; }
+.journal-heading {
+  box-sizing: border-box;
+  width: 100cqw;
+  margin-inline-start: calc((100% - 100cqw) / 2);
+  aspect-ratio: 2357 / 722;
+  background: url("../images/articles/pottery-banner.png") center top / 100% auto no-repeat;
+  display: grid;
+  grid-template-rows: 42% 34% 24%;
+  justify-items: center;
+  margin-bottom: clamp(1.25rem, 2vw, 2rem);
+}
+.journal .journal-heading h1 {
+  grid-row: 2;
+  align-self: center;
+  font-size: clamp(1.75rem, 6vw, 4.25rem);
+  line-height: 1;
+  margin: 0;
+}
+@media (max-width: 1000px) {
+  .journal .journal-heading {
+    grid-template-rows: auto auto;
+    align-content: center;
+    row-gap: clamp(.8rem, 2cqw, 1.25rem);
+    padding-top: 9cqw;
+  }
+  .journal .journal-heading h1 {
+    grid-row: 1;
+    font-size: clamp(1.9rem, 8.1cqw, 4.05rem);
+  }
+  .journal .journal-heading::after { grid-row: 2; }
+}
+.journal-heading::after {
+  content: '';
+  grid-row: 3;
+  width: clamp(2rem, 5vw, 4rem);
+  align-self: start;
+  border-top: 1px solid var(--banner-rule);
+}
 .journal section + section { margin-top: clamp(2rem, 5vw, 4rem); }
 .journal .latest-track { list-style: none; padding: 0; margin: 0; border-block: 1px solid var(--banner-rule); }
 .journal .latest-track .publication-banner { max-width: none; width: 100%; border: 0; }
@@ -75,4 +112,8 @@
   .journal #all-articles .publication-subtitle { margin-top: .375rem; }
   .journal #all-articles .publication-byline::before { margin-block: .625rem .375rem; }
   .journal #all-articles .publication-description { margin-top: .4em; }
+}
+
+@media (min-width: 1001px) and (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .journal-heading { background-image: url("../images/articles/pottery-rocking.svg"); }
 }
