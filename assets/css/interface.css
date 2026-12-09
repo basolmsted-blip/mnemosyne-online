@@ -1,5 +1,13 @@
+@font-face {
+  font-family:"Red Hat Display";
+  src:url("RedHatDisplay.ttf") format("truetype");
+  font-weight:300 900;
+  font-style:normal;
+  font-display:swap;
+}
+
 /* Shared treatment for enclosed panels and controls. */
-:root { --ui-radius: .55rem; }
+:root { --ui-radius: .55rem; --mast-stroke: 2px; }
 
 button,
 input:not([type="range"]),
@@ -8,9 +16,7 @@ textarea,
 dialog,
 .searchbox,
 .feature-copy a,
-.showcase,
 .manuscript figure.standard,
-.manuscript figure.landscape img,
 #viewer .viewer-info,
 .journal-tools :is(input,select) {
   border-radius: var(--ui-radius);
@@ -118,7 +124,7 @@ body > .mast .article-bar {
   display:inline-flex;
   align-items:center;
   gap:clamp(.25rem,1vw,.75rem);
-  font:clamp(.72rem,1.4vw,1.15rem)/1.2 var(--sans, sans-serif);
+  font:500 clamp(.72rem,1.4vw,1.15rem)/1.2 "Red Hat Display", var(--sans, sans-serif);
   letter-spacing:.075em;
   text-transform:uppercase;
   padding:.52em .62em;
@@ -127,13 +133,19 @@ body > .mast .article-bar {
   justify-self:start;
   color:inherit;
   background:transparent;
-  border:1px solid #272722;
+  border:var(--mast-stroke) solid currentColor;
   border-radius:.42rem;
   text-decoration:none;
 }
 .mast .article-bar .menu-toggle {justify-self:end}
 .mast .article-bar .hamburger {width:clamp(.85rem,2.5vw,1.65rem);gap:7px}
-.mast .article-bar .hamburger i {height:2px}
+.mast :is(.back,.menu-toggle) {
+  font-family:"Red Hat Display", var(--sans, sans-serif);
+  font-weight:500;
+}
+.mast .hamburger i {height:var(--mast-stroke);background:currentColor}
+.mast .institutional-mobile .menu-toggle[aria-expanded=true] i:first-child {transform:translateY(11px) rotate(45deg)}
+.mast .institutional-mobile .menu-toggle[aria-expanded=true] i:last-child {transform:translateY(-11px) rotate(-45deg)}
 .mast .article-bar .menu-toggle[aria-expanded=true] i:first-child {transform:translateY(9px) rotate(45deg)}
 .mast .article-bar .menu-toggle[aria-expanded=true] i:last-child {transform:translateY(-9px) rotate(-45deg)}
 body > .mast > .mobile-menu {
@@ -246,3 +258,5 @@ body > .mast .institutional-mobile {display:none}
   max-width:50rem;
   margin-inline:auto;
 }
+
+.article-page .entrance h1, .publication-title, .feature-copy h2 {font-weight:700}
