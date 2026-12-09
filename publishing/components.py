@@ -42,10 +42,6 @@ def shell(title, body, prefix, homepage, destinations, *, article=None, discover
     kind = 'article-page' if article else 'listing-page'
     accent = article['accent'] if article else '#444039'
     description = f'<meta name="description" content="{escape(article["description"])}">' if article else ''
-    if body.startswith('<div class="reader"'):
-        reader_end = body.index('</div>') + len('</div>')
-        bar += body[:reader_end]
-        body = body[reader_end:]
     panel = f'<div class="mobile-menu" id="mobile-navigation" inert><nav aria-label="Site navigation" data-navigation>{nav}</nav></div>'
     banner_styles = (
         f'<link rel="stylesheet" href="{assets}catalogue.css?v=6">'
@@ -60,7 +56,7 @@ def shell(title, body, prefix, homepage, destinations, *, article=None, discover
 <link rel="stylesheet" href="{prefix}assets/css/homepage.css">
 <link rel="stylesheet" href="{assets}publishing.css?v=4">{banner_styles}{discovery_style}
 
-<script defer src="{assets}publishing.js?v=4"></script>{discovery_script}<link rel="icon" href="{prefix}favicon.svg?v=2" type="image/svg+xml" sizes="any">
+<script defer src="{assets}publishing.js?v=5"></script>{discovery_script}<link rel="icon" href="{prefix}favicon.svg?v=2" type="image/svg+xml" sizes="any">
 <link rel="icon" href="{prefix}favicon-dark.svg" type="image/svg+xml" sizes="any" media="(prefers-color-scheme: dark)"></head>
 <body class="{kind}" style="--accent:{escape(accent)}"><header class="mast">{bar}
 {panel}</header>

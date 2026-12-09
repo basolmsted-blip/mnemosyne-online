@@ -84,7 +84,7 @@ def add_footer(copyright):
         data=re.sub(r'<footer class="site-footer">.*?</footer>','',page.read_text(),flags=re.S)
         if 'site-footer.css' not in data:data=data.replace('</head>',f'<link rel="stylesheet" href="{prefix}assets/publishing/site-footer.css"></head>')
         if 'assets/css/interface.css' not in data:
-            data=data.replace('</head>',f'<link rel="stylesheet" href="{prefix}assets/css/interface.css"></head>')
+            data=data.replace('</head>',f'<link rel="stylesheet" href="{prefix}assets/css/interface.css?v=2"></head>')
         if 'assets/css/site-navigation.js' not in data:
             data=data.replace('</head>',f'<script defer src="{prefix}assets/css/site-navigation.js"></script></head>')
         page.write_text(data.replace('</body>',footer+'</body>'))

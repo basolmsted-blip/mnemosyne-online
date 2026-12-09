@@ -28,9 +28,9 @@ if (search) search.oninput = () => {
   for (const card of cards) card.hidden = !words.every(word => card.dataset.search.toLocaleLowerCase().includes(word));
   one('[role=status]').hidden = cards.some(card => !card.hidden);
 };
-const reader = one('.mast .reader');
+const reader = one('.article-page main > .reader, .mast > .reader');
 if (reader) {
-  const header = reader.parentElement;
+  const header = one('.article-page .mast');
   const article = one('.article-page main');
   function placeReader() {
     const destination = mobileNavigation.matches ? article : header;
