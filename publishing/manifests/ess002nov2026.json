@@ -951,5 +951,17 @@
   "thumbnail_width": 761,
   "thumbnail_height": 644,
   "editorial_order": 1,
-  "closing_section_rules": true
+  "closing_section_rules": true,
+  "question": {
+    "title": "Did humans drive California's pygmy mammoths to extinction?",
+    "subtitle": "Around 13,000 years ago, humans and pygmy mammoths may have shared an island off California's coast. What does the archaeological evidence reveal about their disappearance?"
+  },
+  "discovery_topics": [
+    "Zooarchaeology",
+    "Ice Age",
+    "Archaeology of the Americas",
+    "North America",
+    "Peopling of the Americas",
+    "Pacific"
+  ]
 }

@@ -18,16 +18,16 @@
   let selected = 0;
   let frame;
 
-  function searchText(value) {
-    return value.normalize('NFD').replace(/\p{M}/gu, '').toLocaleLowerCase();
-  }
-
+  const params = new URLSearchParams(location.search);
+  let topics = params.getAll('topic');
+  query.value = params.get('search') || '';
+  const type = (params.get('type') || '').replace(/-/g, ' ');
+  if ([...filter.options].some(option => option.value === type)) filter.value = type;
   function syncView() {
-    const terms = searchText(query.value).trim().split(/\s+/).filter(Boolean);
+    const terms = query.value.trim().split(/\s+/).filter(Boolean);
     let matches = 0;
     for (const row of rows) {
-      const keywords = searchText(row.dataset.catalogueKeywords);
-      row.hidden = (filter.value && row.dataset.publicationType !== filter.value) || !terms.every(term => keywords.includes(term));
+      row.hidden = (filter.value && row.dataset.publicationType !== filter.value) || !publicationMatches(row, query.value, topics);
       if (!row.hidden) matches++;
     }
     status.textContent = matches ? '' : terms.length ? 'No publications match your search.' : filter.value ? 'No publications of this type yet.' : '';
@@ -74,13 +74,14 @@
   const clear = catalogue.querySelector('[data-clear]');
   function filterRows() {
     syncView();
-    clear.hidden = !query.value && !filter.value;
+    clear.hidden = !topics.length && !query.value && !filter.value;
     clear.textContent = filter.value ? 'Clear filters' : 'Clear search';
   }
   catalogue.querySelector('form').addEventListener('submit', event => event.preventDefault());
-  query.addEventListener('input', filterRows);
+  query.addEventListener('input', () => {topics = []; filterRows()});
   filter.addEventListener('change', filterRows);
   clear.addEventListener('click', () => {
+    topics = [];
     filter.value = '';
     query.value = '';
     filterRows();
@@ -114,3 +115,4 @@
   mobile.addEventListener('change', restoreView);
   restoreView();
 })();
+

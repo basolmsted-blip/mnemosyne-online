@@ -48,11 +48,6 @@ article h3{text-align:left}
 }
 @media(max-width:580px){.art-credit{max-width:28%;line-height:1.15;font-size:8px}.learn{font-size:14px}}
 @media(max-width:1000px) and (min-aspect-ratio:3/2){.hero h1{left:15%;right:auto;top:4%;font-size:clamp(28px,9cqh,54px)}}
-@media(hover:hover) and (prefers-reduced-motion:no-preference){
- .learn:hover span,.learn:focus-visible span{animation:learn-nudge .48s ease-in-out}
- @keyframes learn-nudge{0%,100%{transform:translateY(-3px) rotate(45deg)}45%{transform:translateY(-7px) rotate(45deg)}}
-}
-
 .learn{bottom:8px;font-size:18px}
 .art-credit{display:block;position:static;max-width:none;margin:5px 12px 0;font-size:10px;line-height:1.45}
 .tabs{width:min(80%,1320px);gap:2.4vw}.tabs a{padding:1vw .4em;font-size:clamp(14px,1.35vw,23px)}

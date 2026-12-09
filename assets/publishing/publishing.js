@@ -21,11 +21,6 @@ document.addEventListener('keydown', event => {
     toggles.find(toggle => toggle.getClientRects().length)?.focus();
   }
 });
-one('.back')?.addEventListener('click', event => {
-  if (document.referrer && new URL(document.referrer).origin === location.origin && history.length > 1) {
-    event.preventDefault(); history.back();
-  }
-});
 const search = one('input[type=search]:not([data-catalogue-search])');
 if (search) search.oninput = () => {
   const words = search.value.trim().toLocaleLowerCase().split(/\s+/);
@@ -38,6 +33,32 @@ for (const button of many('[data-size]')) button.onclick = () => {
   for (const control of many('[data-size]')) control.disabled = control === button;
   many('[data-size]').find(b => !b.disabled).focus({preventScroll:true});
 };
+const sizeControls = many('.reader button');
+const landscapes = many('.manuscript figure.landscape .enlarge img');
+if (sizeControls.length && landscapes.length) {
+  let frame;
+  function updateSizeControlBackdrop() {
+    frame = undefined;
+    const imageBounds = landscapes.map(image => image.getBoundingClientRect());
+    for (const button of sizeControls) {
+      const circle = button.getBoundingClientRect();
+      const overlaps = imageBounds.some(image =>
+        circle.left < image.right && circle.right > image.left &&
+        circle.top < image.bottom && circle.bottom > image.top
+      );
+      button.classList.toggle('over-landscape', overlaps);
+    }
+  }
+  function scheduleBackdropUpdate() {
+    if (frame === undefined) frame = requestAnimationFrame(updateSizeControlBackdrop);
+  }
+  window.addEventListener('scroll', scheduleBackdropUpdate, {passive:true});
+  window.addEventListener('resize', scheduleBackdropUpdate);
+  const figuresResize = new ResizeObserver(scheduleBackdropUpdate);
+  for (const image of landscapes) figuresResize.observe(image);
+  figuresResize.observe(one('.manuscript'));
+  scheduleBackdropUpdate();
+}
 for (const choice of many('[data-map]')) choice.onclick = () => {
   const fig = choice.closest('figure'), link = one('.enlarge', fig);
   const url = choice.dataset.image;
@@ -61,7 +82,8 @@ function highlight(target) {
 function followCitation(id) {
   const target = document.getElementById(id);
   if (!target) return;
-  if (location.hash !== '#' + id) history.pushState(null, '', '#' + id);
+  if (location.hash !== '#' + id) history.replaceState(history.state, '', '#' + id);
+  openReferences(target);
   target.focus({preventScroll: true});
   target.scrollIntoView({block: 'start'});
   highlight(target);
@@ -83,8 +105,21 @@ one('.article-page main')?.addEventListener('click', event => {
     followCitation(id);
   }
 });
-window.addEventListener('hashchange', () => highlight(document.getElementById(location.hash.slice(1))));
-highlight(document.getElementById(location.hash.slice(1)));
+function openReferences(target) {
+  const disclosure = target?.closest('details.article-references');
+  if (disclosure) disclosure.open = true;
+}
+
+function revealHash() {
+  const target = document.getElementById(location.hash.slice(1));
+  if (target?.matches('[id^="note-"]')) {
+    openReferences(target);
+    target.scrollIntoView({block:'start'});
+  }
+  highlight(target);
+}
+window.addEventListener('hashchange', revealHash);
+revealHash();
 
 const viewer = one('#viewer');
 if (viewer) {

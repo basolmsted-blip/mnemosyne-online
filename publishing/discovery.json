@@ -1,0 +1,43 @@
+{
+  "featuredInvestigations": [
+    "INV002NOV2026"
+  ],
+  "questionBanners": [
+    "INV002NOV2026",
+    "ART004NOV2026",
+    "ESS002NOV2026"
+  ],
+  "quickReads": [
+    "QR01DEC2026"
+  ],
+  "suggestedTopics": [
+    "Maritime archaeology",
+    "Forensic anthropology",
+    "Ancient Rome",
+    "Architecture",
+    "Pacific",
+    "Zooarchaeology",
+    "Ice Age",
+    "Archaeology of the Americas",
+    "North America",
+    "Peopling of the Americas",
+    "Religion",
+    "Magic",
+    "Classical Archaeology",
+    "Europe",
+    "Africa",
+    "African Archaeology",
+    "Ethnography",
+    "Middle Ages",
+    "Medieval Archaeology",
+    "South America",
+    "Archaeoacoustics",
+    "Underwater archaeology",
+    "Historical archaeology",
+    "Aviation archaeology"
+  ],
+  "copyright": "© 2026 Mnemosyne. All rights reserved.",
+  "featuredMedia": {
+    "INV002NOV2026": "INV002NOV2026-feat-image-square.jpg"
+  }
+}

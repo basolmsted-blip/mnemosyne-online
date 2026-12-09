@@ -46,29 +46,13 @@
   "closing_section_rules": true,
   "manuscript": [
     {
-      "html": "<link rel=\"stylesheet\" href=\"table.css\"><p class=\"opening-drop\">Across the immense blue expanse of the Pacific, among thousands of distantly scattered islands, lies a repository of unfinished journeys. Beneath its waters rest merchant vessels that never reached their ports, warships that fought their final battles, and aircraft that disappeared somewhere between departure and destination. Time and tide have scattered their fragments across reefs and shorelines, while others lie almost undisturbed in the darkness of the deep. Some have occupied generations of researchers. Others have yet to be remembered.</p>"
-    },
-    {
-      "html": "<p>In September 2020, a man named Michael Ashmore was studying satellite imagery of one of those islands. Nikumaroro, a remote coral atoll belonging to the Republic of Kiribati, encloses a lagoon within a narrow ring of land and reef. Near a sandspit extending from the island's Taraia Peninsula, Ashmore noticed something strange. There, in the shallows of the lagoon, lay an object whose unusual shape and shine suggested it might be something other than a natural feature of the seabed.<sup><a href=\"#note-1\" id=\"cite-1-1\" aria-label=\"Note 1\">1</a></sup></p>"
-    },
-    {
-      "figure": {
-        "number": "I",
-        "format": "standard",
-        "image": "INV002NOV2026-fig-I.JPG",
-        "alt": "Historical black-and-white oblique aerial photograph of Nikumaroro showing its densely vegetated coral shoreline, enclosed lagoon, surrounding reef, and the wreck of the Norwich City protruding from the reef into the Pacific Ocean.",
-        "caption": "An aerial view of Nikumaroro, taken on December 1, 1938, seventeen months after the disappearance of Amelia Earhart and Fred Noonan. The wreck of the Norwich City is visible on the reef in the foreground.",
-        "source": "Source: Royal New Zealand Air Force (RNZAF Official). Aerial photograph of Gardner Island, December 1, 1938. Air Force Museum of New Zealand, photographic collection, WhTin75frame44. Copyright expired. <a href=\"https://fotoweb.airforcemuseum.co.nz/fotoweb/archives/5003-Search-the-Collection/Collection/WhTin75frame44.JPG.info\">Original publication</a>"
-      }
-    },
-    {
-      "html": "<p>Almost anywhere else in the Pacific, it might have gone unremarked. But Nikumaroro had been investigated for more than three decades.</p>"
+      "html": "<p class=\"opening-drop\">In September of 2020, a man named Michael Ashmore was examining satellite imagery of Nikumaroro. The remote Pacific atoll belongs to the Republic of Kiribati and encloses a lagoon within a narrow ring of land and reef. Near a sandspit extending from the island's Taraia Peninsula, Ashmore noticed something strange. There, in the shallows of the lagoon, lay an object whose unusual shape and shine suggested it might be something other than a natural feature of the seabed.<sup><a href=\"#note-1\" id=\"cite-1-1\" aria-label=\"Note 1\">1</a></sup> Almost anywhere else in the Pacific, it might have gone unremarked. But Nikumaroro had been investigated for more than three decades.</p>"
     },
     {
       "html": "<p>Ashmore suspected that he was looking at the remains of an airplane.</p>"
     },
     {
-      "html": "<p>If he was right, he had accomplished from behind a computer screen what generations of explorers, historians, archaeologists, and oceanographers had crossed the Pacific in hopes to find. The aircraft he suspected lay in the lagoon was a twin-engine Lockheed Electra, registration NR16020, last heard from on the morning of July 2, 1937. Its occupants were Amelia Earhart and Fred Noonan.<sup><a href=\"#note-2\" id=\"cite-2-1\" aria-label=\"Note 2\">2</a></sup></p>"
+      "html": "<p>If he was right, he had accomplished from behind a computer screen what generations of explorers, historians, archaeologists, and oceanographers had crossed the Pacific in hopes of finding. The aircraft he suspected lay in the lagoon was a twin-engine Lockheed Electra, registration NR16020, last heard from on the morning of July 2, 1937. Its occupants were Amelia Earhart and Fred Noonan.<sup><a href=\"#note-2\" id=\"cite-2-1\" aria-label=\"Note 2\">2</a></sup></p>"
     },
     {
       "html": "<p>There was, however, another possibility.</p>"
@@ -89,13 +73,10 @@
       "html": "<p>On October 7th, 2026, an expedition left Tarawa, Kiribati's capital, aboard a vessel ordinarily used to carry freight between islands.<sup><a href=\"#note-4\" id=\"cite-4-1\" aria-label=\"Note 4\">4</a></sup> Its seventeen members included maritime and terrestrial archaeologists, technical specialists, and three representatives of Kiribati, among them Meere Kenana, curator of the Kiribati Cultural Museum.<sup><a href=\"#note-4\" id=\"cite-4-2\" aria-label=\"Note 4\">4</a></sup> Nikumaroro rose into view at dusk on October 12th. The next morning, the team went ashore, cut a path through the forest, and crossed the lagoon in two small aluminum boats.<sup><a href=\"#note-4\" id=\"cite-4-3\" aria-label=\"Note 4\">4</a></sup></p>"
     },
     {
-      "html": "<p>Near the Taraia Object's location, they found a Y-shaped piece of wood. Whether it belonged to the accumulation visible in the satellite imagery or had arrived more recently was initially unclear.<sup><a href=\"#note-5\" id=\"cite-5-1\" aria-label=\"Note 5\">5</a></sup> The metallic sheen, too, had a possible explanation: a coating of carbonate material, much like the shiny crusts of consolidated coral sand the team saw covering other objects nearby.<sup><a href=\"#note-5\" id=\"cite-5-2\" aria-label=\"Note 5\">5</a></sup></p>"
+      "html": "<p>Near the Taraia Object's location, they found a Y-shaped piece of wood. Whether it belonged to the accumulation visible in the satellite imagery or had arrived more recently was initially unclear.<sup><a href=\"#note-5\" id=\"cite-5-1\" aria-label=\"Note 5\">5</a></sup> The metallic sheen, too, had a possible explanation. It might have been a coating of carbonate material, much like the shiny crusts of consolidated coral sand the team saw covering other objects nearby.<sup><a href=\"#note-5\" id=\"cite-5-2\" aria-label=\"Note 5\">5</a></sup></p>"
     },
     {
-      "html": "<p>Then, on October 14, maritime archaeologists Michael Krivor and William Wilson found an anomaly in their magnetometer data. A magnetometer works much the way a compass needle does, responding to disturbances in a magnetic field, and it can register iron-bearing objects that might otherwise go unnoticed. Somewhere in the lagoon, near the shore, was something made of metal.<sup><a href=\"#note-6\" id=\"cite-6-1\" aria-label=\"Note 6\">6</a></sup></p>"
-    },
-    {
-      "html": "<p>The weather, unfortunately, had other plans. For three days, conditions kept the expedition from going back ashore.<sup><a href=\"#note-7\" id=\"cite-7-1\" aria-label=\"Note 7\">7</a></sup> When the researchers finally managed to return to the lagoon, their boats were swamped with rainwater and one of their shelters had been destroyed by the storms.<sup><a href=\"#note-7\" id=\"cite-7-2\" aria-label=\"Note 7\">7</a></sup> Only then could they turn back to the question of what had produced the magnetometer’s signal.</p>"
+      "html": "<p>Then, on October 14, maritime archaeologists Michael Krivor and William Wilson found an anomaly in their magnetometer data. A magnetometer works much the way a compass needle does, responding to disturbances in a magnetic field, and it can register iron-bearing objects that might otherwise go unnoticed. Somewhere in the lagoon, near the shore, was something made of metal.<sup><a href=\"#note-6\" id=\"cite-6-1\" aria-label=\"Note 6\">6</a></sup> The weather, unfortunately, had other plans. For three days, conditions kept the expedition from going back ashore.<sup><a href=\"#note-7\" id=\"cite-7-1\" aria-label=\"Note 7\">7</a></sup> When the researchers finally managed to return to the lagoon, their boats were swamped with rainwater and one of their shelters had been destroyed by the storms.<sup><a href=\"#note-7\" id=\"cite-7-2\" aria-label=\"Note 7\">7</a></sup> Only then could they turn back to the question of what had produced the magnetometer’s signal.</p>"
     },
     {
       "html": "<p>It was an iron pipe.</p>"
@@ -116,22 +97,29 @@
       "html": "<p>Why Nikumaroro? Why had so many researchers given so much attention to this one strip of coral when Earhart and Noonan had been trying to reach another island entirely? To answer, we have to return to the morning of July 2, 1937, and to a few numbers and words written down aboard a United States Coast Guard cutter.</p>"
     },
     {
-      "movement": true
+      "figure": {
+        "number": "I",
+        "format": "standard",
+        "image": "INV002NOV2026-fig-I.JPG",
+        "alt": "Historical black-and-white oblique aerial photograph of Nikumaroro showing its densely vegetated coral shoreline, enclosed lagoon, surrounding reef, and the wreck of the Norwich City protruding from the reef into the Pacific Ocean.",
+        "caption": "An aerial view of Nikumaroro, taken on December 1, 1938, seventeen months after the disappearance of Amelia Earhart and Fred Noonan. The wreck of the Norwich City is visible on the reef in the foreground.",
+        "source": "Source: Royal New Zealand Air Force (RNZAF Official). Aerial photograph of Gardner Island, December 1, 1938. Air Force Museum of New Zealand, photographic collection, WhTin75frame44. Copyright expired. <a href=\"https://fotoweb.airforcemuseum.co.nz/fotoweb/archives/5003-Search-the-Collection/Collection/WhTin75frame44.JPG.info\">Original publication</a>"
+      }
     },
     {
       "html": "<p>Fred Noonan's chronometer was three seconds slow, and establishing that had taken some doing. He and Earhart had arrived at Lae, on the coast of New Guinea, on June 29, 1937. The following day, every attempt to calibrate the chronometer was frustrated by local radio interference.<sup><a href=\"#note-9\" id=\"cite-9-1\" aria-label=\"Note 9\">9</a></sup> Only on the evening of July 1, when ships in the area were asked to keep ten minutes of radio silence for a signal from Adelaide, could the discrepancy be established. A signal from Saigon at eight o'clock the next morning confirmed it.<sup><a href=\"#note-9\" id=\"cite-9-2\" aria-label=\"Note 9\">9</a></sup></p>"
     },
     {
-      "html": "<p>Three seconds hardly seems worth mentioning. But Noonan's task was to find a single island in the vastness of the Pacific.</p>"
+      "html": "<p>Three seconds doesn’t even seem worth mentioning. But Noonan's task was to find a single island in the vastness of the Pacific.</p>"
     },
     {
-      "html": "<p>Earhart and Noonan were pioneers of transoceanic aviation, each in their own way. Five years earlier, Earhart had become the first woman to fly solo across the Atlantic. In 1935, she flew from Hawaii to California, something no aviator before her, man or woman, had managed.<sup><a href=\"#note-10\" id=\"cite-10-1\" aria-label=\"Note 10\">10</a></sup> Noonan had come to aviation by way of the sea. A former merchant marine officer, he had helped Pan American Airways develop its trans-Pacific navigation and had worked aboard its famous flying boats.<sup><a href=\"#note-11\" id=\"cite-11-1\" aria-label=\"Note 11\">11</a></sup> Earhart had made history by flying across oceans; Noonan had helped establish the means by which aviators could navigate over them.</p>"
+      "html": "<p>Earhart and Noonan were pioneers of transoceanic aviation, each in their own way. Five years earlier, Earhart had become the first woman to fly solo across the Atlantic. In 1935, she flew from Hawaii to California, something no aviator before her, man or woman, had done before.<sup><a href=\"#note-10\" id=\"cite-10-1\" aria-label=\"Note 10\">10</a></sup> Noonan had come to aviation by way of the sea. A former merchant marine officer, he had helped Pan American Airways develop its trans-Pacific navigation and had worked aboard its famous flying boats.<sup><a href=\"#note-11\" id=\"cite-11-1\" aria-label=\"Note 11\">11</a></sup> Earhart had made history by flying across oceans; Noonan had helped establish the means by which aviators could navigate over them.</p>"
     },
     {
       "html": "<p>What joined them was ambition. Earhart intended to fly around the globe. Others had done it before her, but she wanted a route that kept as close to the equator as practicable, a journey of roughly 29,000 miles and the longest aerial circumnavigation yet attempted.<sup><a href=\"#note-12\" id=\"cite-12-1\" aria-label=\"Note 12\">12</a></sup></p>"
     },
     {
-      "html": "<p>Mutual acquaintances in the aviation community had introduced her to Noonan, whose years of navigating ships and aircraft across the world's oceans made him an ideal partner. A first attempt in March 1937 ended when the Electra was damaged on takeoff in Hawaii.<sup><a href=\"#note-11\" id=\"cite-11-2\" aria-label=\"Note 11\">11</a></sup><sup>,</sup><sup><a href=\"#note-13\" id=\"cite-13-1\" aria-label=\"Note 13\">13</a></sup> In June, with the aircraft repaired and the direction of the journey reversed, the two departed from Miami.<sup><a href=\"#note-12\" id=\"cite-12-2\" aria-label=\"Note 12\">12</a></sup><sup>,</sup><sup><a href=\"#note-13\" id=\"cite-13-2\" aria-label=\"Note 13\">13</a></sup></p>"
+      "html": "<p>Mutual acquaintances in the aviation community had introduced her to Noonan, whose years of navigating ships and aircraft across the world's oceans made him an ideal partner for the mission. A first attempt in March 1937 ended when the Electra was damaged on takeoff in Hawaii.<sup><a href=\"#note-11\" id=\"cite-11-2\" aria-label=\"Note 11\">11</a></sup><sup>,</sup><sup><a href=\"#note-13\" id=\"cite-13-1\" aria-label=\"Note 13\">13</a></sup> In June, with the aircraft repaired and the direction of the journey reversed, the two departed from Miami.<sup><a href=\"#note-12\" id=\"cite-12-2\" aria-label=\"Note 12\">12</a></sup><sup>,</sup><sup><a href=\"#note-13\" id=\"cite-13-2\" aria-label=\"Note 13\">13</a></sup></p>"
     },
     {
       "html": "<p>Over the following weeks, they crossed the Atlantic, traversed Africa, and made their way across southern Asia toward Australia. By the time the two arrived at Lae in June 1937, they had already traveled some 22,000 miles.<sup><a href=\"#note-14\" id=\"cite-14-1\" aria-label=\"Note 14\">14</a></sup></p>"
@@ -140,10 +128,7 @@
       "html": "<p>Now came one of the most formidable stretches of the entire journey. Approximately 2,227 nautical miles of open ocean between New Guinea and their next stop, Howland Island.<sup><a href=\"#note-15\" id=\"cite-15-1\" aria-label=\"Note 15\">15</a></sup></p>"
     },
     {
-      "html": "<p>A ship at sea can stop when its navigator is unsure of its position. An airplane cannot. Every minute spent searching for a destination is a minute of fuel no longer available to reach it. And Howland was an unforgiving target: a low-lying speck of land whose smallness was matched only by how much the world flight depended on it.</p>"
-    },
-    {
-      "html": "<p>Much of what happened at Lae is documented in a letter written later that month by Eric Chater, general manager of Guinea Airways, an Australian airline founded a decade earlier to serve gold-mining operations in New Guinea.<sup><a href=\"#note-9\" id=\"cite-9-3\" aria-label=\"Note 9\">9</a></sup><sup>,</sup><sup><a href=\"#note-16\" id=\"cite-16-1\" aria-label=\"Note 16\">16</a></sup> The letter describes two aviators absorbed in the practical business of their profession. On July 1, during a test flight, Earhart tried to establish the direction of Lae's radio transmitter using the aircraft's direction-finding equipment. She couldn't get a satisfactory bearing, and afterward suggested the station might be too powerful and too close.<sup><a href=\"#note-17\" id=\"cite-17-1\" aria-label=\"Note 17\">17</a></sup> It was a small failure, and it would not be the last of its kind. Meanwhile, under Earhart's supervision, engineers serviced the Electra's engines, attended to its instruments, and investigated fluctuations in the fuel pressure of the starboard engine.<sup><a href=\"#note-17\" id=\"cite-17-2\" aria-label=\"Note 17\">17</a></sup></p>"
+      "html": "<p>A ship at sea can stop when its navigator is unsure of its position. An airplane naturally can’t. Every minute spent searching for a destination is a minute of fuel no longer available to reach it. And Howland was an unforgiving target: a low-lying speck of land whose tiny size was matched only by how much the world flight depended on it. Much of what happened at Lae is documented in a letter written later that month by Eric Chater, general manager of Guinea Airways, an Australian airline founded a decade earlier to serve gold-mining operations in their colony of New Guinea.<sup><a href=\"#note-9\" id=\"cite-9-3\" aria-label=\"Note 9\">9</a></sup><sup>,</sup><sup><a href=\"#note-16\" id=\"cite-16-1\" aria-label=\"Note 16\">16</a></sup> The letter describes two aviators absorbed in the practical business of their profession. On July 1, during a test flight, Earhart tried to establish the direction of Lae's radio transmitter using the aircraft's direction-finding equipment. She couldn't get a satisfactory bearing, and afterward suggested the station might be too powerful and too close.<sup><a href=\"#note-17\" id=\"cite-17-1\" aria-label=\"Note 17\">17</a></sup> It was a small failure, and it would not be the last of its kind. Meanwhile, under Earhart's supervision, engineers serviced the Electra's engines, attended to its instruments, and investigated fluctuations in the fuel pressure of the starboard engine.<sup><a href=\"#note-17\" id=\"cite-17-2\" aria-label=\"Note 17\">17</a></sup></p>"
     },
     {
       "html": "<p>The tanks were filled. By Chater's estimate, the aircraft carried approximately 1,100 U.S. gallons of fuel when it began its takeoff at ten o'clock the following morning. The heavily loaded Electra used some 850 yards of airfield before it left the ground.<sup><a href=\"#note-17\" id=\"cite-17-3\" aria-label=\"Note 17\">17</a></sup></p>"
@@ -155,7 +140,7 @@
       "html": "<p>The Itasca had been assigned to help the aviators find their destination. Among its radio personnel was Leo Bellarts, whose surviving log records the effort to reach the Electra. Amid the abbreviations, frequencies, and accumulated entries on its pages, the airplane is identified by five letters: KHAQQ.<sup><a href=\"#note-18\" id=\"cite-18-1\" aria-label=\"Note 18\">18</a></sup></p>"
     },
     {
-      "html": "<p>The trouble at Lae had followed them. Throughout the evening of July 1, the radio operators aboard the Itasca tried to establish intelligible contact with the Electra.<sup><a href=\"#note-18\" id=\"cite-18-2\" aria-label=\"Note 18\">18</a></sup> The log is frustrating to read. Instructions were sent, frequencies changed, listening periods observed, but hearing something on the radio was not the same as understanding it.</p>"
+      "html": "<p>The trouble at Lae had followed them. Throughout the evening of July 1, the radio operators aboard the Itasca tried to establish intelligible contact with the Electra.<sup><a href=\"#note-18\" id=\"cite-18-2\" aria-label=\"Note 18\">18</a></sup> The log is pretty frustrating to read. Instructions were repeatedly sent, frequencies changed, listening periods observed, but hearing something on the radio was not the same as understanding it.</p>"
     },
     {
       "html": "<p>At about 6:15 the next morning, Earhart reported that the aircraft was some two hundred miles out. By 6:46, the distance had apparently shrunk down to half that. These were estimates transmitted by the aircraft, not positions established independently by the vessel, but the Electra seemed to be closing in. At 7:18, Earhart reported difficulty obtaining a bearing and asked the Itasca to transmit on a different frequency.<sup><a href=\"#note-19\" id=\"cite-19-1\" aria-label=\"Note 19\">19</a></sup></p>"
@@ -167,10 +152,7 @@
       "html": "<blockquote><p>“CANNOT SEE U BUT GAS IS RUNNING LOW”</p></blockquote>"
     },
     {
-      "html": "<p>The Electra was reportedly flying at one thousand feet.<sup><a href=\"#note-19\" id=\"cite-19-2\" aria-label=\"Note 19\">19</a></sup></p>"
-    },
-    {
-      "html": "<p>From Chater's letter, we know roughly how much fuel the aircraft carried when it left Lae. Now we have Earhart's own word that the supply was dwindling. What we lack, inconveniently, is any measure of what remained. It's a question that would preoccupy researchers for decades.</p>"
+      "html": "<p>The Electra was reportedly flying at one thousand feet.<sup><a href=\"#note-19\" id=\"cite-19-2\" aria-label=\"Note 19\">19</a></sup> From Chater's letter, we know roughly how much fuel the aircraft carried when it left Lae. Now we have Earhart's own word that the supply was dwindling. What we lack, inconveniently, is any measure of what remained. It's a question that would preoccupy researchers for decades.</p>"
     },
     {
       "html": "<p>At 7:58, another transmission reached the Itasca:</p>"
@@ -191,7 +173,7 @@
       "html": "<p>Now imagine a phone call from someone who says they're stranded somewhere along a railway track. Even if you knew exactly which railway they meant, you'd have no idea which station to meet them at. They could be a few hundred yards away or several miles down the line.</p>"
     },
     {
-      "html": "<p>The men aboard the Itasca faced something worse. The transmission hadn't named a point the line passed through. A navigational reconstruction might run it through Howland Island, but that still left the question of where along it the Electra was flying.<sup><a href=\"#note-20\" id=\"cite-20-2\" aria-label=\"Note 20\">20</a></sup><sup>,</sup><sup><a href=\"#note-21\" id=\"cite-21-1\" aria-label=\"Note 21\">21</a></sup></p>"
+      "html": "<p>The men aboard the Itasca faced something even more daunting. The transmission hadn't named a point the line passed through. A navigational reconstruction might run it through Howland Island, but that still left the question of where along it the Electra was flying.<sup><a href=\"#note-20\" id=\"cite-20-2\" aria-label=\"Note 20\">20</a></sup><sup>,</sup><sup><a href=\"#note-21\" id=\"cite-21-1\" aria-label=\"Note 21\">21</a></sup></p>"
     },
     {
       "html": "<p>The surviving accounts of the final communications also disagree, particularly over a reported statement about flying north and south. What isn't in dispute is that the operators lost contact with KHAQQ.<sup><a href=\"#note-21\" id=\"cite-21-2\" aria-label=\"Note 21\">21</a></sup></p>"
@@ -200,13 +182,10 @@
       "html": "<p>No entry records the moment the airplane came down. Nobody aboard the Itasca saw it happen.</p>"
     },
     {
-      "html": "<p>And so the search began.</p>"
+      "html": "<p>The search began.</p>"
     },
     {
-      "html": "<p>Commander Warner K. Thompson of the Itasca initially favored an area northwest of Howland.<sup><a href=\"#note-22\" id=\"cite-22-1\" aria-label=\"Note 22\">22</a></sup> Elsewhere, naval officers were weighing a different explanation: stronger-than-expected winds might have pushed the aircraft far enough southeast that the aviators had missed the island.<sup><a href=\"#note-22\" id=\"cite-22-2\" aria-label=\"Note 22\">22</a></sup></p>"
-    },
-    {
-      "html": "<p>Reports of radio signals complicated matters further. In the days after the disappearance, stations and private listeners claimed to have intercepted transmissions. Some proved unreliable; others seemed credible enough to investigate. Lockheed's own engineers were reported to believe the aircraft could not have transmitted under the conditions expected if it had come down in the ocean.<sup><a href=\"#note-22\" id=\"cite-22-3\" aria-label=\"Note 22\">22</a></sup> If any of those signals really came from the Electra, then perhaps Earhart and Noonan had reached land.<sup><a href=\"#note-22\" id=\"cite-22-4\" aria-label=\"Note 22\">22</a></sup></p>"
+      "html": "<p>Commander Warner K. Thompson of the Itasca initially favored an area northwest of Howland.<sup><a href=\"#note-22\" id=\"cite-22-1\" aria-label=\"Note 22\">22</a></sup> Elsewhere, naval officers were weighing a different explanation: stronger-than-expected winds might have pushed the aircraft far enough southeast that the aviators had missed the island.<sup><a href=\"#note-22\" id=\"cite-22-2\" aria-label=\"Note 22\">22</a></sup> Reports of radio signals complicated matters further. In the days after the disappearance, stations and private listeners claimed to have intercepted transmissions. Some proved unreliable; others seemed credible enough to investigate. Lockheed's own engineers were reported to believe the aircraft could not have transmitted under the conditions expected if it had come down in the ocean.<sup><a href=\"#note-22\" id=\"cite-22-3\" aria-label=\"Note 22\">22</a></sup> If any of those signals really came from the Electra, then perhaps Earhart and Noonan had reached land.<sup><a href=\"#note-22\" id=\"cite-22-4\" aria-label=\"Note 22\">22</a></sup></p>"
     },
     {
       "html": "<p>And southeast of Howland lay the scattered atolls of the Phoenix Islands.</p>"
@@ -222,7 +201,7 @@
       }
     },
     {
-      "html": "<p>On the morning of Friday, July 9, aircraft launched from the USS Colorado flew toward two of them, M'Kean and Gardner.<sup><a href=\"#note-23\" id=\"cite-23-1\" aria-label=\"Note 23\">23</a></sup> The senior aviator, Lieutenant John O. Lambrecht, later wrote an account of the search. His description of Gardner should sound familiar by now: a narrow ring of land around a large lagoon, mostly covered in tropical vegetation, with occasional groves of coconut palms.<sup><a href=\"#note-23\" id=\"cite-23-2\" aria-label=\"Note 23\">23</a></sup></p>"
+      "html": "<p>On the morning of Friday, July 9, aircraft launched from the USS Colorado flew toward two of them, McKean and Gardner.<sup><a href=\"#note-23\" id=\"cite-23-1\" aria-label=\"Note 23\">23</a></sup> The senior aviator, Lieutenant John O. Lambrecht, later wrote an account of the search. His description of Gardner should sound familiar by now: a narrow ring of land around a large lagoon, mostly covered in tropical vegetation, with occasional groves of coconut palms.<sup><a href=\"#note-23\" id=\"cite-23-2\" aria-label=\"Note 23\">23</a></sup></p>"
     },
     {
       "html": "<p>At the island's western end lay the wreck of a merchant vessel, the Norwich City, its hull broken against the coral shore.</p>"
@@ -258,13 +237,13 @@
       "html": "<p>There were some other things of interest nearby. Twelve additional bones were recovered, along with part of what Gallagher believed to be a woman's shoe, a sextant box, and a Benedictine bottle.<sup><a href=\"#note-24\" id=\"cite-24-4\" aria-label=\"Note 24\">24</a></sup> There were signs, too, that somebody might have lived beneath a tree, subsisting on the birds and turtles whose remains Gallagher described in his letters.<sup><a href=\"#note-24\" id=\"cite-24-5\" aria-label=\"Note 24\">24</a></sup></p>"
     },
     {
-      "html": "<p>It was a suggestive collection. A sextant, after all, was exactly the kind of item one would expect a navigator to carry. But ships carried sextants as well as aircraft, and Gardner had a maritime history of its own. The discovery warranted an investigation, but establishing the identity of the individual would require a lot more than examining their apparent belongings.</p>"
+      "html": "<p>It was a promising collection. A sextant, after all, was exactly the kind of item somebody would expect a navigator to carry. But ships carried sextants as well as aircraft, and Gardner had a maritime history of its own. The discovery warranted an investigation, but establishing the identity of the individual would require a lot more than examining their apparent belongings.</p>"
     },
     {
-      "html": "<p>The bones were packed into a box fashioned from local kanawa wood and eventually made their way to Fiji. On April 4, 1941, Dr. David W. Hoodless, principal of the Central Medical School, submitted a report on his examination of the remains.<sup><a href=\"#note-24\" id=\"cite-24-6\" aria-label=\"Note 24\">24</a></sup><sup>,</sup><sup><a href=\"#note-25\" id=\"cite-25-1\" aria-label=\"Note 25\">25</a></sup></p>"
+      "html": "<p>The bones were packed into a box fashioned from local kanawa wood and eventually made their way to the Colony of Fiji. On April 4, 1941, Dr. David W. Hoodless, principal of the Central Medical School, submitted a report on his examination of the remains.<sup><a href=\"#note-24\" id=\"cite-24-6\" aria-label=\"Note 24\">24</a></sup><sup>,</sup><sup><a href=\"#note-25\" id=\"cite-25-1\" aria-label=\"Note 25\">25</a></sup></p>"
     },
     {
-      "html": "<p>His assessment offered little comfort to anyone hoping Gallagher had found Amelia Earhart. Hoodless believed the bones belonged to a relatively stocky, middle-aged man, about five feet five and a half inches tall.<sup><a href=\"#note-25\" id=\"cite-25-2\" aria-label=\"Note 25\">25</a></sup> Dr. Lindsay Isaac, who had examined the remains before they reached Fiji, had also judged them male, though his estimates of age and ancestry differed from those of Hoodless.<sup><a href=\"#note-26\" id=\"cite-26-1\" aria-label=\"Note 26\">26</a></sup> Fred Noonan was no better a fit. The navigator stood just over six feet, and even a later reassessment using modern forensic techniques suggested the bones were unlikely to have been his.<sup><a href=\"#note-27\" id=\"cite-27-1\" aria-label=\"Note 27\">27</a></sup></p>"
+      "html": "<p>His assessment offered little promise to anyone hoping Gallagher had found Amelia Earhart. Hoodless believed the bones belonged to a relatively stocky, middle-aged man, about five feet five and a half inches tall.<sup><a href=\"#note-25\" id=\"cite-25-2\" aria-label=\"Note 25\">25</a></sup> Dr. Lindsay Isaac, who had examined the remains before they reached Fiji, had also judged them male, though his estimates of age and ancestry differed from those of Hoodless.<sup><a href=\"#note-26\" id=\"cite-26-1\" aria-label=\"Note 26\">26</a></sup> Fred Noonan was no better a fit. The navigator stood just over six feet, and even a later reassessment using modern forensic techniques suggested the bones were unlikely to have been his.<sup><a href=\"#note-27\" id=\"cite-27-1\" aria-label=\"Note 27\">27</a></sup></p>"
     },
     {
       "html": "<p>And there the investigation might ordinarily have ended.</p>"
@@ -303,7 +282,7 @@
       "html": "<p>There was an obvious difficulty. Nobody had access to Earhart's skeleton, either.</p>"
     },
     {
-      "html": "<p>Consider an old photograph of Earhart standing with her right arm outstretched, holding a can of Mobil lubricant. To most of us, it's a snapshot of a famous aviator. To someone interested in the dimensions of her skeleton, it holds something a lot more useful. The can in her hand, provided its dimensions could be established, introduced a physical scale into the picture. With the help of forensic imagery specialist Jeff Glickman, estimates were produced for the lengths of Earhart's humerus and radius, the bones of her upper arm and forearm.<sup><a href=\"#note-32\" id=\"cite-32-1\" aria-label=\"Note 32\">32</a></sup></p>"
+      "html": "<p>But let’s consider an old photograph of Earhart standing with her right arm outstretched, holding a can of Mobil lubricant. To most of us, it's a snapshot of a famous aviator. To someone interested in the dimensions of her skeleton, it holds something a lot more useful. The can in her hand, provided its dimensions could be established, introduced a physical scale into the picture. With the help of forensic imagery specialist Jeff Glickman, estimates were produced for the lengths of Earhart's humerus and radius, the bones of her upper arm and forearm.<sup><a href=\"#note-32\" id=\"cite-32-1\" aria-label=\"Note 32\">32</a></sup></p>"
     },
     {
       "html": "<p>No suitable photograph existed from which to measure her tibia. For that, Jantz turned in part to a pair of Earhart's trousers preserved at Purdue University.<sup><a href=\"#note-32\" id=\"cite-32-2\" aria-label=\"Note 32\">32</a></sup> Their inseam, considered alongside anthropometric data, offered another way to estimate the length of a bone nobody could physically measure.<sup><a href=\"#note-32\" id=\"cite-32-3\" aria-label=\"Note 32\">32</a></sup></p>"
@@ -315,10 +294,7 @@
       "html": "<div class=\"measurements\"><table aria-label=\"Recorded Nikumaroro skeletal measurements and estimated measurements of Amelia Earhart\"><thead><tr><th scope=\"col\">Bone</th><th scope=\"col\">Nikumaroro remains</th><th scope=\"col\">Earhart (estimated)</th></tr></thead><tbody><tr><th scope=\"row\">Humerus</th><td>325 mm</td><td>321.1 mm</td></tr><tr><th scope=\"row\">Radius</th><td>245 mm</td><td>243.7 mm</td></tr><tr><th scope=\"row\">Tibia</th><td>372 mm</td><td>~372 mm</td></tr></tbody></table><div class=\"table-note\"><sup><a href=\"#note-32\" id=\"cite-32-4\" aria-label=\"Note 32\">32</a></sup></div></div>"
     },
     {
-      "html": "<p>Jantz used a statistical technique known as Mahalanobis distance, which let him consider the measurements together rather than in isolation. By that measure, Earhart's reconstructed dimensions resembled those of the Nikumaroro bones more closely than the measurements of roughly 99 percent of the individuals in his reference sample.<sup><a href=\"#note-33\" id=\"cite-33-1\" aria-label=\"Note 33\">33</a></sup></p>"
-    },
-    {
-      "html": "<p>It's worth pausing over what that figure represents. A percentile is not a probability. If a footprint matches a size nine, you've narrowed the field, but you haven't named the wearer, because plenty of people wear size nine. In the same way, a close match is not a 99 percent chance that the bones were hers.</p>"
+      "html": "<p>Jantz used a statistical technique known as Mahalanobis distance, which let him consider the measurements together rather than in isolation. By that measure, Earhart's reconstructed dimensions resembled those of the Nikumaroro bones more closely than the measurements of roughly 99 percent of the individuals in his reference sample.<sup><a href=\"#note-33\" id=\"cite-33-1\" aria-label=\"Note 33\">33</a></sup> It's worth pausing over what that figure represents. A percentile is not a probability. If a footprint matches a size nine, you've narrowed the field, but you haven't named the wearer, because plenty of people wear size nine. In the same way, a close match is not a 99 percent chance that the bones were hers.</p>"
     },
     {
       "html": "<p>There is a second caveat. Earhart's bones had never been measured in the first place. Their dimensions had been reconstructed from a photograph and a pair of trousers, and the apparent correspondence between the two tibia lengths, for instance, involved the rounding of an estimate.</p>"
@@ -339,28 +315,25 @@
       "html": "<p>Of all the places one might expect to find clues to the disappearance of Amelia Earhart, the canned goods aisle of a supermarket is probably not among the first that come to mind. And yet, in the summer of 1998, that was where Vern Klein's investigations had taken him. He was interested in the little grooves that run around the circumference of a tin or aluminum can, and in whether they might help establish the age of something recovered thousands of miles away, on a small Pacific atoll.<sup><a href=\"#note-34\" id=\"cite-34-1\" aria-label=\"Note 34\">34</a></sup></p>"
     },
     {
-      "html": "<p>Although Nikumaroro has no permanent inhabitants today, it was once home to a small but established community. And there is a particular difficulty in going to look for somebody on an island that has been inhabited by a great many other people. Things have a habit of turning up.</p>"
+      "html": "<p>Although Nikumaroro has no permanent inhabitants today, it was once home to a small but established community. And there is a notable difficulty in going to look for somebody on an island that has been inhabited by a great many other people. Things have a habit of turning up.</p>"
     },
     {
-      "html": "<p>In 1938, preparations began for the settlement of Gardner Island as part of a British colonial initiative known as the Phoenix Islands Settlement Scheme, intended to relieve population pressure in the southern Gilbert Islands.<sup><a href=\"#note-35\" id=\"cite-35-1\" aria-label=\"Note 35\">35</a></sup> A community gradually began to form on the atoll, and during the Second World War its inhabitants gained neighbors in uniform when the United States Coast Guard established a navigational station on the island.<sup><a href=\"#note-35\" id=\"cite-35-2\" aria-label=\"Note 35\">35</a></sup><sup>,</sup><sup><a href=\"#note-36\" id=\"cite-36-1\" aria-label=\"Note 36\">36</a></sup> By the time TIGHAR's first expedition arrived in 1989, the village was long abandoned, but it had left an assortment of belongings behind. Among the remnants lay broken glass, corroded utensils, and the rusting frames of beds.<sup><a href=\"#note-36\" id=\"cite-36-2\" aria-label=\"Note 36\">36</a></sup></p>"
+      "html": "<p>In 1938, preparations began for the settlement of Gardner Island as part of a British colonial initiative known as the Phoenix Islands Settlement Scheme, intended to relieve population pressure in the southern Gilbert Islands.<sup><a href=\"#note-35\" id=\"cite-35-1\" aria-label=\"Note 35\">35</a></sup> A community gradually began to form on the atoll, and during the Second World War its inhabitants gained neighbors in uniform when the United States Coast Guard established a navigational station on the island.<sup><a href=\"#note-35\" id=\"cite-35-2\" aria-label=\"Note 35\">35</a></sup><sup>,</sup><sup><a href=\"#note-36\" id=\"cite-36-1\" aria-label=\"Note 36\">36</a></sup> By the time TIGHAR's first expedition arrived in 1989, both the village and the USCG station were long abandoned, but they had left an assortment of belongings behind. Among the remnants lay broken glass, corroded utensils, and the rusting frames of beds.<sup><a href=\"#note-36\" id=\"cite-36-2\" aria-label=\"Note 36\">36</a></sup></p>"
     },
     {
-      "html": "<p>Elsewhere on the island, there were graves.</p>"
-    },
-    {
-      "html": "<p>On October 6, 1989, three members of the expedition came across a small burial near the lagoon shore.<sup><a href=\"#note-37\" id=\"cite-37-1\" aria-label=\"Note 37\">37</a></sup> Subsequent research brought to their attention local accounts of human bones supposedly recovered in the area in 1938.<sup><a href=\"#note-37\" id=\"cite-37-2\" aria-label=\"Note 37\">37</a></sup> Might the two be related? With permission from I-Kiribati authorities, the archaeologists excavated the grave when they returned to Nikumaroro a few years later in 1991. Unlike the bones sent to Fiji half a century earlier, these could be examined directly. According to the excavators, the remains belonged to a very young infant, possibly stillborn.<sup><a href=\"#note-37\" id=\"cite-37-3\" aria-label=\"Note 37\">37</a></sup></p>"
+      "html": "<p>Elsewhere on the island, there were graves. On October 6, 1989, three members of the expedition came across a small burial near the lagoon shore.<sup><a href=\"#note-37\" id=\"cite-37-1\" aria-label=\"Note 37\">37</a></sup> Subsequent research brought to their attention local accounts of human bones supposedly recovered in the area in 1938.<sup><a href=\"#note-37\" id=\"cite-37-2\" aria-label=\"Note 37\">37</a></sup> Might the two be related? With permission from I-Kiribati authorities, the archaeologists excavated the grave when they returned to Nikumaroro a few years later in 1991. Unlike the bones sent to Fiji half a century earlier, these could be examined directly. According to the excavators, the remains belonged to a very young infant, possibly stillborn.<sup><a href=\"#note-37\" id=\"cite-37-3\" aria-label=\"Note 37\">37</a></sup></p>"
     },
     {
       "html": "<p>Whoever had buried the child had done so on an island that was once home to an entire community. The archaeologists found nothing to suggest the burial had anything to do with the disappearance of the two aviators. It wouldn’t be the last candidate to be set aside.</p>"
     },
     {
-      "html": "<p>Among the debris of the village, John Clauss and Veryl Fenlason had found something quite different: an aluminum box roughly the size of a breadbox, its corners crudely separated and its interior scarred where fittings had been forcibly removed.<sup><a href=\"#note-36\" id=\"cite-36-3\" aria-label=\"Note 36\">36</a></sup> Something about its construction reminded the two men of an aircraft component. Closer examination revealed a series of characters stamped into the metal:</p>"
+      "html": "<p>Among the debris of the village, John Clauss and Veryl Fenlason had found something quite different. An aluminum box roughly the size of a breadbox, its corners crudely separated and its interior scarred where fittings had been forcibly removed.<sup><a href=\"#note-36\" id=\"cite-36-3\" aria-label=\"Note 36\">36</a></sup> Something about its construction reminded the two men of an aircraft component. Closer examination revealed a series of characters stamped into the metal:</p>"
     },
     {
       "html": "<p>28F 4023 4<sup><a href=\"#note-36\" id=\"cite-36-4\" aria-label=\"Note 36\">36</a></sup></p>"
     },
     {
-      "html": "<p>The identification began with a phone call to Larry Webster, an aircraft wreck enthusiast and collector in Rhode Island in the United States, who recognized the numbering convention of the Consolidated Aircraft Corporation.<sup><a href=\"#note-36\" id=\"cite-36-5\" aria-label=\"Note 36\">36</a></sup> The San Diego Aerospace Museum helped decipher the rest. The 28 referred to the company's Model 28 flying boat; the F identified a fuselage component; and 4023 designated a compartment in which a navigator might store charts, books, and papers. Documentation from the New England Air Museum supported the identification.<sup><a href=\"#note-36\" id=\"cite-36-6\" aria-label=\"Note 36\">36</a></sup></p>"
+      "html": "<p>The identification began with a phone call to Larry Webster, an aircraft wreck enthusiast and collector in Rhode Island, who recognized the numbering convention of the Consolidated Aircraft Corporation.<sup><a href=\"#note-36\" id=\"cite-36-5\" aria-label=\"Note 36\">36</a></sup> The San Diego Aerospace Museum helped decipher the rest. The 28 referred to the company's Model 28 flying boat; the F identified a fuselage component; and 4023 designated a compartment in which a navigator might store charts, books, and papers. Documentation from the New England Air Museum supported the identification.<sup><a href=\"#note-36\" id=\"cite-36-6\" aria-label=\"Note 36\">36</a></sup></p>"
     },
     {
       "html": "<p>It was a navigator's bookcase from a PBY Catalina.</p>"
@@ -375,10 +348,7 @@
       "html": "<blockquote><p>“...the most promising clue ever discovered in the 53 year search for Amelia Earhart.”<sup><a href=\"#note-38\" id=\"cite-38-1\" aria-label=\"Note 38\">38</a></sup></p></blockquote>"
     },
     {
-      "html": "<p>The authors were talking about the very same aluminum box.</p>"
-    },
-    {
-      "html": "<p>Further investigation had turned up several peculiarities. According to the specialists TIGHAR consulted, the mounting holes did not match those expected of a bookcase installed in a Catalina.<sup><a href=\"#note-38\" id=\"cite-38-2\" aria-label=\"Note 38\">38</a></sup> The surviving paint seemed inconsistent with military specifications, and the component belonged to an earlier design than the ones carried by wartime Catalinas.<sup><a href=\"#note-38\" id=\"cite-38-3\" aria-label=\"Note 38\">38</a></sup> It seemed possible that the bookcase had been obtained from the Consolidated Aircraft Corporation and adapted for use aboard a different aircraft, possibly Earhart's Electra.</p>"
+      "html": "<p>The authors were talking about the very same aluminum box. Further investigation had turned up several peculiarities. According to the specialists TIGHAR consulted, the mounting holes did not match those expected of a bookcase installed in a Catalina.<sup><a href=\"#note-38\" id=\"cite-38-2\" aria-label=\"Note 38\">38</a></sup> The surviving paint seemed inconsistent with military specifications, and the component belonged to an earlier design than the ones carried by wartime Catalinas.<sup><a href=\"#note-38\" id=\"cite-38-3\" aria-label=\"Note 38\">38</a></sup> It seemed possible that the bookcase had been obtained from the Consolidated Aircraft Corporation and adapted for use aboard a different aircraft, possibly Earhart's Electra.</p>"
     },
     {
       "html": "<p>There was also a small document, discovered in the collections of New York's American Merchant Marine Museum in 1990. Dated March 20, 1937, it was a handwritten receipt recording the transfer of a U.S. Navy bubble octant from Harry Manning to Fred Noonan.<sup><a href=\"#note-39\" id=\"cite-39-1\" aria-label=\"Note 39\">39</a></sup> Navigational equipment had evidently been borrowed for Earhart's expedition. Might the aluminum bookcase have been acquired through a similar arrangement?</p>"
@@ -387,7 +357,7 @@
       "html": "<p>Unfortunately, the receipt was for an octant, not a bookcase.</p>"
     },
     {
-      "html": "<p>The theory did not survive. In 1992, an appeal in TIGHAR Tracks asked for information on navigator's bookcases installed in another Consolidated aircraft family, the Liberator.<sup><a href=\"#note-40\" id=\"cite-40-1\" aria-label=\"Note 40\">40</a></sup> Researchers learned that certain models of the bomber had been fitted with the same type of compartment originally designed for the Catalina.<sup><a href=\"#note-40\" id=\"cite-40-2\" aria-label=\"Note 40\">40</a></sup> By 1996, the organization's aircraft catalog attributed the bookcase to a B-24-type installation and expressly rejected any association with the Electra.<sup><a href=\"#note-41\" id=\"cite-41-1\" aria-label=\"Note 41\">41</a></sup></p>"
+      "html": "<p>The theory didn’t survive. In 1992, an appeal in TIGHAR Tracks asked for information on navigator's bookcases installed in another Consolidated aircraft family, the Liberator.<sup><a href=\"#note-40\" id=\"cite-40-1\" aria-label=\"Note 40\">40</a></sup> Researchers learned that certain models of the bomber had been fitted with the same type of compartment originally designed for the Catalina.<sup><a href=\"#note-40\" id=\"cite-40-2\" aria-label=\"Note 40\">40</a></sup> By 1996, the organization's aircraft catalog attributed the bookcase to a B-24-type installation and expressly rejected any association with the Electra.<sup><a href=\"#note-41\" id=\"cite-41-1\" aria-label=\"Note 41\">41</a></sup></p>"
     },
     {
       "html": "<p>It had taken several years, the expertise of numerous specialists, and a great deal of detective work to establish the probable origin of what might otherwise have been dismissed as scrap metal.</p>"
@@ -405,13 +375,10 @@
       "html": "<p>Which brings us back to the supermarket.</p>"
     },
     {
-      "html": "<p>Vern Klein had been studying a series of indentations preserved on the paper, spaced about one-eighth of an inch apart.<sup><a href=\"#note-34\" id=\"cite-34-2\" aria-label=\"Note 34\">34</a></sup> They appeared to have been pressed into it by the corrugations of a metal can. By examining modern containers, Klein hoped to learn whether these manufacturing characteristics might reveal the age of the label.<sup><a href=\"#note-34\" id=\"cite-34-3\" aria-label=\"Note 34\">34</a></sup></p>"
+      "html": "<p>Vern Klein had been studying a series of indentations preserved on said paper, spaced about one-eighth of an inch apart.<sup><a href=\"#note-34\" id=\"cite-34-2\" aria-label=\"Note 34\">34</a></sup> They appeared to have been pressed into it by the corrugations of a metal can. By examining modern containers, Klein hoped to learn whether these manufacturing characteristics might reveal the age of the label.<sup><a href=\"#note-34\" id=\"cite-34-3\" aria-label=\"Note 34\">34</a></sup></p>"
     },
     {
-      "html": "<p>At an Earhart research conference in California that July, another TIGHAR member, Walt Holm, noticed something odd in a photo of the fragment. Near its torn edge were several narrow vertical markings.<sup><a href=\"#note-43\" id=\"cite-43-1\" aria-label=\"Note 43\">43</a></sup></p>"
-    },
-    {
-      "html": "<p>Anyone who has spent enough time in a supermarket will recognize what Holm suspected he was looking at.</p>"
+      "html": "<p>At an Earhart research conference in California that July, another TIGHAR member, Walt Holm, noticed something odd in a photo of the fragment. Near its torn edge were several narrow vertical markings.<sup><a href=\"#note-43\" id=\"cite-43-1\" aria-label=\"Note 43\">43</a></sup> Anyone who has spent enough time in a supermarket will recognize what Holm suspected he was looking at.</p>"
     },
     {
       "html": "<p>A barcode.</p>"
@@ -423,7 +390,7 @@
       "html": "<p>Commercial UPC standards had been adopted in 1973, and the first retail scan took place the following year.<sup><a href=\"#note-45\" id=\"cite-45-1\" aria-label=\"Note 45\">45</a></sup> The international EAN organization was established in 1977.<sup><a href=\"#note-45\" id=\"cite-45-2\" aria-label=\"Note 45\">45</a></sup> Whatever else the label might reveal about the person who left it on Nikumaroro, it couldn't possibly have belonged to somebody who disappeared all the way back in 1937.</p>"
     },
     {
-      "html": "<p>There was, however, a complication.</p>"
+      "html": "<p>There was, however, one issue.</p>"
     },
     {
       "html": "<p>The archaeologist Tom King pointed out that the fragment had been recovered by screening the sediment removed while the fire was exposed.<sup><a href=\"#note-46\" id=\"cite-46-1\" aria-label=\"Note 46\">46</a></sup> Its exact position within the five centimeters of overlying material was unknown. Ric Gillespie noted that the fragment's edges appeared burned, suggesting it belonged to the fire itself.<sup><a href=\"#note-46\" id=\"cite-46-2\" aria-label=\"Note 46\">46</a></sup> King agreed this was a reasonable interpretation, provided the apparent charring really was the product of burning, but drew an important distinction:</p>"
@@ -438,10 +405,7 @@
       "html": "<p>TIGHAR ultimately abandoned its proposed identification of the site with Gallagher's discovery, later suggesting the fire might instead date from a survey of the island in 1978.<sup><a href=\"#note-42\" id=\"cite-42-3\" aria-label=\"Note 42\">42</a></sup></p>"
     },
     {
-      "html": "<p>The grave, the bookcase, the label in the fire: each had been a candidate, and each was eventually set aside, in most cases by the investigators who had raised it. Whatever else might be said of the search for Amelia Earhart, it has not lacked for people willing to retire their own leads.</p>"
-    },
-    {
-      "html": "<p>But there was, of course, another large piece of manufactured material on Nikumaroro whose identity had never been in doubt. Lieutenant Lambrecht had seen it from the air in 1937, its hull broken against the coral shore at the western end of the island. The missing Electra couldn’t offer what this wreck could: a chance to see what actually becomes of a large manufactured object on these shores.</p>"
+      "html": "<p>The grave, the bookcase, the label in the fire: each had been a candidate, and each was eventually set aside, in most cases by the investigators who had raised it. Whatever else might be said of the search for Amelia Earhart, it has not lacked for people willing to retire their own leads. But there was, of course, another large piece of manufactured material on Nikumaroro whose identity had never been in doubt. Lieutenant Lambrecht had seen it from the air in 1937, its hull broken against the coral shore at the western end of the island. The missing Electra couldn’t offer what this wreck could: a chance to see what actually becomes of a large manufactured object on these shores.</p>"
     },
     {
       "html": "<p>The Norwich City, as a new generation of researchers would discover, had an answer.</p>"
@@ -450,7 +414,10 @@
       "movement": true
     },
     {
-      "html": "<p>On the night of November 29, 1929, in heavy rain and darkness, a British steamship by the name of Norwich City ran aground on the reef of Gardner Island. A fire broke out aboard in the hours that followed, forcing the crew to abandon ship.<sup><a href=\"#note-47\" id=\"cite-47-1\" aria-label=\"Note 47\">47</a></sup> Eleven men died trying to reach safety. Among the survivors was the ship's captain, Daniel Hamer, whose account of the survivors' ordeal on the island includes a notable complaint:</p>"
+      "html": "<p>On the night of November 29, 1929, in heavy rain and darkness, a British steamship by the name of Norwich City ran aground on the reef of Gardner Island. A fire broke out aboard in the hours that followed, forcing the crew to abandon ship.<sup><a href=\"#note-47\" id=\"cite-47-1\" aria-label=\"Note 47\">47</a></sup> Eleven men died trying to reach safety. Among the survivors was the ship's captain,</p>"
+    },
+    {
+      "html": "<p>Daniel Hamer, whose account of the survivors' ordeal on the island includes a notable complaint:</p>"
     },
     {
       "html": "<blockquote><p>“Trying to sleep on the hardest of soft planks is bad enough, but it’s a feather compared to coral.”<sup><a href=\"#note-47\" id=\"cite-47-2\" aria-label=\"Note 47\">47</a></sup></p></blockquote>"
@@ -502,16 +469,16 @@
       "html": "<p>At the surface, aerial drones and underwater cameras examined the reef, while Fundis and fellow expedition member Samantha Wishnak made scuba surveys in areas beyond the reach of the ship and its underwater vehicles.<sup><a href=\"#note-49\" id=\"cite-49-2\" aria-label=\"Note 49\">49</a></sup><sup>,</sup><sup><a href=\"#note-52\" id=\"cite-52-1\" aria-label=\"Note 52\">52</a></sup> Farther down the mountainside, the work fell to two remotely operated vehicles, Hercules and Argus, whose cameras sent images of the submarine landscape to the scientists aboard the Nautilus.<sup><a href=\"#note-52\" id=\"cite-52-2\" aria-label=\"Note 52\">52</a></sup></p>"
     },
     {
-      "html": "<p>If the Electra had been washed over the edge of the reef, it might have broken apart on the way down, leaving pieces scattered among the rubble slopes. But at 300 meters, the only metallic debris the researchers reported belonged to a familiar vessel. At 900 meters, below the proposed landing area, the result was much the same.<sup><a href=\"#note-52\" id=\"cite-52-3\" aria-label=\"Note 52\">52</a></sup></p>"
+      "html": "<p>If the Electra had been washed over the edge of the reef, it might have broken apart on the way down, leaving pieces scattered among the rubble slopes. But at 300 meters, the only metallic debris the researchers reported belonged to the 1929 shipwreck. At 900 meters, below the proposed landing area, the result was much the same.<sup><a href=\"#note-52\" id=\"cite-52-3\" aria-label=\"Note 52\">52</a></sup></p>"
     },
     {
-      "html": "<p>Remnants of the Norwich City were proving considerably easier to find than the Electra.</p>"
+      "html": "<p>Remnants of the Norwich City were proving a lot easier to find than the Electra.</p>"
     },
     {
       "html": "<p>But what if fragments of the airplane had not stayed where they first came to rest?</p>"
     },
     {
-      "html": "<p>Much as streams on a mountainside collect and carry loose stones, the gullies beneath Nikumaroro offered pathways for debris to travel into deeper water. The researchers mapped these channels, then sent their vehicles down them.<sup><a href=\"#note-52\" id=\"cite-52-4\" aria-label=\"Note 52\">52</a></sup> The imagery transmitted to the Nautilus showed recognizable pieces of the old steamship: propellers, boilers, and other fragments of its machinery. Some of the iron debris attributed to the vessel lay deeper than 1,500 meters.<sup><a href=\"#note-49\" id=\"cite-49-3\" aria-label=\"Note 49\">49</a></sup><sup>,</sup><sup><a href=\"#note-52\" id=\"cite-52-5\" aria-label=\"Note 52\">52</a></sup></p>"
+      "html": "<p>Much the same way as streams on a mountainside collect and carry loose stones, the gullies beneath Nikumaroro offered pathways for debris to travel into deeper water. The researchers mapped these channels, then sent their vehicles down them.<sup><a href=\"#note-52\" id=\"cite-52-4\" aria-label=\"Note 52\">52</a></sup> The imagery transmitted to the Nautilus showed recognizable pieces of the old steamship: propellers, boilers, and other fragments of its machinery. Some of the iron debris attributed to the vessel lay deeper than 1,500 meters.<sup><a href=\"#note-49\" id=\"cite-49-3\" aria-label=\"Note 49\">49</a></sup><sup>,</sup><sup><a href=\"#note-52\" id=\"cite-52-5\" aria-label=\"Note 52\">52</a></sup></p>"
     },
     {
       "html": "<p>Speaking to journalist Rachel Hartigan during the expedition, Ballard stated that he’d “learned a tremendous amount from the Norwich City.”<sup><a href=\"#note-49\" id=\"cite-49-4\" aria-label=\"Note 49\">49</a></sup></p>"
@@ -523,10 +490,10 @@
       "html": "<p>They found nothing in the channels that they could identify as belonging to the Electra.</p>"
     },
     {
-      "html": "<p>One possibility remained. If the airplane's fuel tanks had provided enough buoyancy, the rising tide might have carried it some distance offshore before it flooded and sank. The researchers sent Argus across the flatter terrain farther out, using side-scan sonar, which reveals objects through their acoustic reflections and the shadows they cast on the seabed. The survey reached depths beyond 1,800 meters. No promising targets were reported.<sup><a href=\"#note-50\" id=\"cite-50-5\" aria-label=\"Note 50\">50</a></sup><sup>,</sup><sup><a href=\"#note-52\" id=\"cite-52-6\" aria-label=\"Note 52\">52</a></sup></p>"
+      "html": "<p>But there was another possibility. If the airplane's fuel tanks had provided enough buoyancy, the rising tide might have carried it some distance offshore before it flooded and sank. The researchers sent Argus across the flatter terrain farther out, using side-scan sonar, which reveals objects through their acoustic reflections and the shadows they cast on the seabed. The survey reached depths beyond 1,800 meters. No promising targets were reported.<sup><a href=\"#note-50\" id=\"cite-50-5\" aria-label=\"Note 50\">50</a></sup><sup>,</sup><sup><a href=\"#note-52\" id=\"cite-52-6\" aria-label=\"Note 52\">52</a></sup></p>"
     },
     {
-      "html": "<p>Look at what the researchers had done. They had examined the reef from above and below. They had sent divers into its shallows, run cameras along its submerged cliffs, followed channels into the depths of the Pacific, and searched the seabed kilometers offshore.</p>"
+      "html": "<p>At this point the researchers had examined the reef from above and below. They had sent divers into its shallows, run cameras along its submerged cliffs, followed channels into the depths of the Pacific, and searched the seabed kilometers offshore.</p>"
     },
     {
       "html": "<p>But had they established that Earhart and Noonan had never reached Nikumaroro?</p>"
@@ -544,7 +511,7 @@
       "html": "<p>In the concluding lines of their report, Ballard and Fundis suggested that future investigations should extend to the waters around another island in the Pacific.<sup><a href=\"#note-52\" id=\"cite-52-8\" aria-label=\"Note 52\">52</a></sup></p>"
     },
     {
-      "html": "<p>We have spent much of our investigation on an island Earhart and Noonan might have reached.</p>"
+      "html": "<p>We’ve spent much of our investigation on an island Earhart and Noonan might have reached.</p>"
     },
     {
       "html": "<p>It’s time to return to the one they had intended to reach.</p>"
@@ -565,10 +532,7 @@
       "html": "<p>Of all the places in the Pacific where Amelia Earhart's airplane might have been, this little rectangle of ocean floor had come to matter most to Jourdan. It lay within the region that he and his colleagues considered most likely to contain the Electra.</p>"
     },
     {
-      "html": "<p>In the years before the first expedition, Jourdan and his company, Nauticos, had worked with the American aviator Elgen Long, whose research with his wife, Marie, had led him to conclude that Earhart and Noonan ran out of fuel somewhere near Howland Island.<sup><a href=\"#note-54\" id=\"cite-54-1\" aria-label=\"Note 54\">54</a></sup> But even Long's reconstruction left an enormous area in which the aircraft might have come down. Jourdan wanted to know whether it could be narrowed further.<sup><a href=\"#note-54\" id=\"cite-54-2\" aria-label=\"Note 54\">54</a></sup></p>"
-    },
-    {
-      "html": "<p>Remember the two numbers recorded in the radio log of the Itasca?</p>"
+      "html": "<p>In the years before the first expedition, Jourdan and his company, Nauticos, had worked with the American aviator Elgen Long, whose research with his wife, Marie, had led him to conclude that Earhart and Noonan ran out of fuel somewhere near Howland Island.<sup><a href=\"#note-54\" id=\"cite-54-1\" aria-label=\"Note 54\">54</a></sup> But even Long's reconstruction left an enormous area in which the aircraft might have come down. Jourdan wanted to know whether it could be narrowed further.<sup><a href=\"#note-54\" id=\"cite-54-2\" aria-label=\"Note 54\">54</a></sup> Remember the two numbers recorded in the radio log of the Itasca?</p>"
     },
     {
       "html": "<p>157 and 337.</p>"
@@ -577,7 +541,7 @@
       "html": "<p>The end of the Electra's flight could have unfolded very differently depending on which way it was traveling along that line, how much fuel remained, and where Noonan believed the airplane to be. Each combination would put it in a different part of the Pacific.</p>"
     },
     {
-      "html": "<p>Jourdan and his colleagues explored a multitude of such combinations using a statistical technique known as the Monte Carlo method. In effect, they used computer simulations to fly the route again and again, each time with slightly different assumptions about the aircraft's speed and other uncertain quantities, and watched where the airplane kept ending up.<sup><a href=\"#note-54\" id=\"cite-54-3\" aria-label=\"Note 54\">54</a></sup> The geographic spread of those outcomes helped the researchers decide which parts of the ocean floor to search first.<sup><a href=\"#note-54\" id=\"cite-54-4\" aria-label=\"Note 54\">54</a></sup></p>"
+      "html": "<p>Jourdan and his colleagues explored a multitude of such combinations using a statistical technique known as the Monte Carlo method. In effect, they used computer simulations to fly the route again and again and again, each time with slightly different assumptions about the aircraft's speed and other uncertain quantities, and watched where the airplane kept ending up.<sup><a href=\"#note-54\" id=\"cite-54-3\" aria-label=\"Note 54\">54</a></sup> The geographic spread of those outcomes helped the researchers decide which parts of the ocean floor to search first.<sup><a href=\"#note-54\" id=\"cite-54-4\" aria-label=\"Note 54\">54</a></sup></p>"
     },
     {
       "html": "<p>In March 2002, the research vessel Davidson departed for the waters surrounding Howland Island.</p>"
@@ -604,10 +568,7 @@
       "html": "<p>In 1975, the American mathematician Lawrence D. Stone published a book called Theory of Optimal Search. Among the problems Stone took up was how to distribute one's effort when searching for an object whose location is uncertain, especially when even a search of the right place might fail to find it.<sup><a href=\"#note-59\" id=\"cite-59-1\" aria-label=\"Note 59\">59</a></sup></p>"
     },
     {
-      "html": "<p>We can work through a small piece of that problem ourselves.</p>"
-    },
-    {
-      "html": "<p>Suppose we divide our search between two regions of the Pacific and consider it equally likely that the Electra lies in either. We run our equipment across the first region, examine the imagery, and find nothing.</p>"
+      "html": "<p>We can work through a small piece of that problem ourselves. Suppose we divide our search between two regions of the Pacific and consider it equally likely that the Electra lies in either. We run our equipment across the first region, examine the imagery, and find nothing.</p>"
     },
     {
       "html": "<p>Should we now believe the airplane is more likely to be in the second region? Before answering, we need to know something about our equipment.</p>"
@@ -658,7 +619,7 @@
       "html": "<p>How much we learn depends entirely on the instrument. A perfect one, certain to spot the airplane if it were there, would reduce the first region to zero and the second to certainty. A useless one would leave us at fifty-fifty. Our seventy percent sits somewhere between. It's the same lesson as Jantz's 99 percent, a number means something only if you know what it measures.</p>"
     },
     {
-      "html": "<p>There's a second difficulty. The odds we started with were themselves assumptions. If our reconstruction of the flight were wrong, even the most extraordinary underwater technology could be pointed at an unproductive stretch of ocean.</p>"
+      "html": "<p>There's a second problem. The odds we started with were themselves assumptions. If our reconstruction of the flight were wrong, even the most extraordinary underwater technology could be pointed at an unproductive stretch of ocean.</p>"
     },
     {
       "html": "<p>Think of the three seconds Fred Noonan had gone to such trouble to establish before leaving Lae. In 2011, a researcher named Liz Smith began publicly discussing the possible consequences of a much bigger discrepancy: a mistake of an entire day.</p>"
@@ -667,13 +628,10 @@
       "html": "<p>Smith wondered whether crossing the International Date Line might have led Noonan to consult astronomical data for the wrong date. Other researchers challenged her calculations, arguing that an error like that would have affected observations of the Sun differently from observations of the stars.<sup><a href=\"#note-61\" id=\"cite-61-1\" aria-label=\"Note 61\">61</a></sup> Whether or not Noonan made the mistake, Smith's reconstruction would eventually help decide where another expedition went looking for the Electra.</p>"
     },
     {
-      "html": "<p>In September 2023, Tony Romeo and his colleagues at Deep Sea Vision set out on their own search of the Pacific aboard the Oﬀshore Surveyor. Their autonomous underwater vehicle, a HUGIN 6000, collected extensive acoustic imagery of the ocean floor. By late November, the researchers had called off the search and were headed for American Samoa, where another assignment awaited.<sup><a href=\"#note-62\" id=\"cite-62-1\" aria-label=\"Note 62\">62</a></sup><sup>,</sup><sup><a href=\"#note-63\" id=\"cite-63-1\" aria-label=\"Note 63\">63</a></sup></p>"
+      "html": "<p>In September 2023, Tony Romeo and his colleagues at Deep Sea Vision set out on their own search of the Pacific aboard the Offshore Surveyor. Their autonomous underwater vehicle, a HUGIN 6000, collected extensive acoustic imagery of the ocean floor. By late November, the researchers had called off the search and were headed for American Samoa, where another assignment awaited.<sup><a href=\"#note-62\" id=\"cite-62-1\" aria-label=\"Note 62\">62</a></sup><sup>,</sup><sup><a href=\"#note-63\" id=\"cite-63-1\" aria-label=\"Note 63\">63</a></sup></p>"
     },
     {
-      "html": "<p>During that voyage, Craig Wallace, the company's head of operations, managed to recover some data from a troublesome hard drive. Among the imagery from the expedition's thirty-second day was something the researchers had missed.<sup><a href=\"#note-63\" id=\"cite-63-2\" aria-label=\"Note 63\">63</a></sup></p>"
-    },
-    {
-      "html": "<p>Against the dark background of the sonar image lay a bright, strikingly airplane-like silhouette. There seemed to be a fuselage, two wings, and something resembling the distinctive arrangement of the Electra's tail.<sup><a href=\"#note-62\" id=\"cite-62-2\" aria-label=\"Note 62\">62</a></sup></p>"
+      "html": "<p>During that voyage, Craig Wallace, the company's head of operations, managed to recover some data from a troublesome hard drive. Among the imagery from the expedition's thirty-second day was something the researchers had missed.<sup><a href=\"#note-63\" id=\"cite-63-2\" aria-label=\"Note 63\">63</a></sup> Against the dark background of the sonar image lay a bright, strikingly airplane-like silhouette. There seemed to be a fuselage, two wings, and something resembling the distinctive arrangement of the Electra's tail.<sup><a href=\"#note-62\" id=\"cite-62-2\" aria-label=\"Note 62\">62</a></sup></p>"
     },
     {
       "html": "<p>Unfortunately, the vehicle's camera had malfunctioned, and the readings from several of its other instruments that should have accompanied the image could not be recovered.<sup><a href=\"#note-63\" id=\"cite-63-3\" aria-label=\"Note 63\">63</a></sup> The researchers had a tantalizing picture of something on the ocean floor and little else with which to identify it.</p>"
@@ -691,19 +649,19 @@
       "html": "<p>Speaking later to Hartigan, Romeo called it \"...the cruelest trick of nature.\"<sup><a href=\"#note-65\" id=\"cite-65-1\" aria-label=\"Note 65\">65</a></sup></p>"
     },
     {
-      "html": "<p>It was a disappointing discovery, but Romeo drew some encouragement from how much terrain his team had examined. In their estimation, much of the region they had considered most promising had been eliminated. Their hopes now rested on a small portion of the original search area.</p>"
+      "html": "<p>It was a disappointing discovery, but Romeo drew some optimism from how much terrain his team had examined. In their estimation, much of the region they had considered most promising had been eliminated. Their hopes now rested on a small portion of the original search area.</p>"
     },
     {
       "html": "<p>That is the arithmetic of our two regions, played out on the ocean floor. An unsuccessful search doesn't prove absence. It shifts the odds, by an amount that depends on how well the equipment could have seen the airplane.</p>"
     },
     {
-      "html": "<p>Further searching did not turn up the aircraft there either.<sup><a href=\"#note-65\" id=\"cite-65-2\" aria-label=\"Note 65\">65</a></sup></p>"
+      "html": "<p>Further searching didn’t turn up the aircraft there either.<sup><a href=\"#note-65\" id=\"cite-65-2\" aria-label=\"Note 65\">65</a></sup></p>"
     },
     {
       "html": "<p>Think of that strip of ocean floor that frustrated David Jourdan. Whether or not the Electra ever lay within it, its significance went beyond the chance of finding an airplane there. It illustrated the unusual difficulty of establishing where something is not.</p>"
     },
     {
-      "html": "<p>We have met that difficulty in a lagoon, in a garage in Fiji, among the ruins of an abandoned village, on the slopes beneath a reef, and on the ocean floor near Howland.</p>"
+      "html": "<p>We’ve witnessed that difficulty in Nikumaroro’s lagoon, in a garage in Fiji, among the ruins of an abandoned village, on the slopes beneath a reef, and on the ocean floor near Howland.</p>"
     },
     {
       "html": "<p>What, after nearly ninety years, has the search for Amelia Earhart and Fred Noonan actually established?</p>"
@@ -712,7 +670,7 @@
       "movement": true
     },
     {
-      "html": "<p>Were we to assemble an exhibition of the things discovered in the search for Amelia Earhart, it would contain some strange exhibits. Among them might be a little aluminum bookcase from a military aircraft, a fragment of a label from a tin can, and a sonar portrait of a deceptive rock formation on the ocean floor. There would be photographs of things that had disappeared, measurements of bones that could no longer be found, and maps of places where researchers had found very little at all.</p>"
+      "html": "<p>Were we to assemble an exhibition of the things discovered in the search for Amelia Earhart, it would contain some strange exhibits. Among them might be a little aluminum bookcase from a military aircraft, a fragment of a label from a tin can, and a sonar portrait of a deceptively airplane-shaped rock formation on the ocean floor. There would be photographs of things that had disappeared, measurements of bones that could no longer be found, and maps of places where researchers had found very little at all.</p>"
     },
     {
       "html": "<p>The two people whose disappearance had occasioned the collection would be conspicuously absent. And yet one could spend a rewarding afternoon wandering through it.</p>"
@@ -721,31 +679,28 @@
       "html": "<p>Take the bookcase. We learned the history of its manufacture and the aircraft for which it was designed. About its reuse by the Nikumaroro settlers. A scrap of packaging took us into the history of the barcode. In looking for an airplane, oceanographers mapped a submarine landscape and simulated how debris moves through it.</p>"
     },
     {
-      "html": "<p>These weren’t the things the researchers set out to find. They were discoveries all the same.</p>"
+      "html": "<p>These weren’t the things the researchers set out to find, but they were discoveries all the same.</p>"
     },
     {
-      "html": "<p>Set them side by side, though, and the pattern is plain: the search has established a great deal without establishing the one thing that first brought researchers to the Pacific. The reason is that not every negative result is the same kind of result.</p>"
+      "html": "<p>Set them side by side, though, and the pattern is simple. The search has established a great deal without establishing the one thing that first brought researchers to the Pacific. The reason is that not every negative result is the same kind of result.</p>"
     },
     {
       "html": "<p>Some rejections are specific. The infant's grave contained remains incompatible with either missing aviator. The bookcase, once traced to a B-24-type installation, could no longer be linked to the Electra. But ruling out the bookcase didn’t show that Earhart never reached Nikumaroro. It settled what one object recovered from the island was and was not.</p>"
     },
     {
-      "html": "<p>Other results depend on how well we could have seen. Remember the hundred versions of our search. A seventy percent chance of spotting the airplane turned an empty region into a shift in the odds, not a closed door. The seabed around Howland worked the same way. The surveys challenged predictions drawn from a reconstruction of the flight without showing the reconstruction itself to be wrong. Romeo's rock formation, for all its cruelty, narrowed a search area. It did not end one.</p>"
+      "html": "<p>Other results depend on how well we could have seen. Remember the hundred versions of our search. A seventy percent chance of spotting the airplane turned an empty region into a shift in the odds, not a closed door. The seabed around Howland worked the same way. The surveys challenged predictions drawn from a reconstruction of the flight without showing the reconstruction itself to be wrong. Romeo's rock formation, for all its cruelty, narrowed a search area. It didn’t end one.</p>"
     },
     {
-      "html": "<p>And then there is the question underneath the others: what happened to the two people on board. This piece has met two principal answers. In one, the Electra came down in the ocean near Howland. In the other, Earhart and Noonan reached Nikumaroro and died there as castaways. Neither has been decisively resolved.</p>"
+      "html": "<p>And then there’s the question underneath the others: what happened to the two people on board? This piece has met two principal answers. In one, the Electra came down in the ocean near Howland. In the other, Earhart and Noonan reached Nikumaroro and died there as castaways. Neither has been decisively resolved.</p>"
     },
     {
-      "html": "<p>None of this means that identifying an object is easy and surveying a landscape is hard. Consider the anthropologists who spent decades trying to identify the Nikumaroro bones. Much depends on what observations survive and on exactly what we are trying to establish.<sup><a href=\"#note-26\" id=\"cite-26-3\" aria-label=\"Note 26\">26</a></sup><sup>,</sup><sup><a href=\"#note-33\" id=\"cite-33-2\" aria-label=\"Note 33\">33</a></sup></p>"
+      "html": "<p>None of this means that identifying an object is easy and surveying a landscape is hard. Consider the anthropologists who spent decades trying to identify the Nikumaroro bones. A lot depends on what observations survive and on exactly what we’re trying to establish.<sup><a href=\"#note-26\" id=\"cite-26-3\" aria-label=\"Note 26\">26</a></sup><sup>,</sup><sup><a href=\"#note-33\" id=\"cite-33-2\" aria-label=\"Note 33\">33</a></sup></p>"
     },
     {
       "html": "<p>Our cases were assembled deliberately, not drawn from a statistical sample of every investigation into the disappearance, and several rely on the same records, researchers, and sites. We can't assume the pattern holds for every corner of the search. It does help explain how researchers could learn so much and still miss the one thing they came for.</p>"
     },
     {
-      "html": "<p>But suppose that, tomorrow, somebody discovered the Electra.</p>"
-    },
-    {
-      "html": "<p>What might we actually learn from it?</p>"
+      "html": "<p>But suppose that, tomorrow, somebody discovered the Electra. What might we actually learn from it?</p>"
     },
     {
       "html": "<p>In 2025, maritime archaeologists Alexander Morrow and Jennifer McKinnon published an investigation of an American fighter aircraft that came down in the waters off Saipan during the Second World War. Combining archaeological methods with techniques used by aircraft accident investigators, they examined the distribution of the wreckage, the deformation of individual components, and the physical forces that might have caused the damage. They developed an incredibly detailed reconstruction of how the aircraft might have entered the water, although uncertainties remained about its individual identity.<sup><a href=\"#note-67\" id=\"cite-67-1\" aria-label=\"Note 67\">67</a></sup></p>"
@@ -769,16 +724,13 @@
       "html": "<p>Among the papers preserved at Purdue University are letters and telegrams that Fred Noonan sent home to his wife during the world flight.<sup><a href=\"#note-69\" id=\"cite-69-1\" aria-label=\"Note 69\">69</a></sup> They belong to a journey still unfolding, written by people with every reason to think about what they would do when it was over.</p>"
     },
     {
-      "html": "<p>By the time the two aviators reached Lae, they had flown some twenty-two thousand miles together. They had crossed the Atlantic, traversed Africa, and flown over much of southern Asia. Beyond Howland lay Hawaii, and beyond Hawaii, the shores of North America.</p>"
+      "html": "<p>By the time the two aviators reached Lae, they had flown some twenty-two thousand miles together. They had crossed the Atlantic, crossed Africa, and flown over much of southern Asia. Beyond Howland lay Hawaii, and beyond Hawaii, the shores of North America.</p>"
     },
     {
       "html": "<p>While in New Guinea, Earhart wrote that “somewhere beyond the horizon lies California.”<sup><a href=\"#note-70\" id=\"cite-70-1\" aria-label=\"Note 70\">70</a></sup></p>"
     },
     {
-      "html": "<p>For nearly ninety years, people have crossed that same horizon in search of her and Noonan. They have come with ships and airplanes, with trowels and cameras, with instruments that can see into the darkest ocean. They have found things they never expected to find and learned things they never set out to learn.</p>"
-    },
-    {
-      "html": "<p>That’s what fills our exhibition. The bookcase, the label, the rocks, the measurements of bones that can't be found. Walk to the middle of the last room and you reach the empty space where the collection began, the space around which every other exhibit was arranged.</p>"
+      "html": "<p>For nearly ninety years, people have crossed that same horizon in search of her and Noonan. They have come with ships and airplanes, with trowels and cameras, with instruments that can see into the darkest depths of the ocean. They have found things they never expected to find and learned things they never set out to learn. That’s what fills our exhibition. The bookcase, the label, the rocks, the vegetation from Taraia, measurements of bones that can't be found. Walk to the middle of the last room and you reach the empty space where the collection began, the space around which every other exhibit was arranged.</p>"
     },
     {
       "html": "<p>There was still a little of the world left for them to cross.</p>"
@@ -1619,5 +1571,31 @@
       "description": "A remarkable introduction to the archaeology of submerged aircraft. Through the investigation of a fighter aircraft lost during the Second World War, the authors demonstrate how archaeological excavation, engineering analysis, and historical documentation can help reconstruct the circumstances of an aircraft's destruction. Particularly recommended for readers curious about what archaeologists might learn if Earhart's Electra were eventually discovered.",
       "url": "https://doi.org/10.1007/s11457-025-09485-z"
     }
-  ]
+  ],
+  "question": {
+    "title": "Could a mysterious object discovered from space finally explain Amelia Earhart's disappearance?",
+    "subtitle": "An unusual shape in the shallows of a remote Pacific island caught the attention of researchers. Discover what archaeologists found when they went to investigate."
+  },
+  "discovery_topics": [
+    "Maritime archaeology",
+    "Underwater archaeology",
+    "Historical archaeology",
+    "Forensic anthropology",
+    "Aviation archaeology",
+    "Pacific"
+  ],
+  "showcase": {
+    "images": {
+      "desktop": "INV002NOV2026-feat-image-desktop.jpg",
+      "narrow": "INV002NOV2026-feat-image-narrow.jpg",
+      "mobile": "INV002NOV2026-feat-image-mobile.jpg"
+    },
+    "caption": "Nikumaroro, a remote coral atoll in the central Pacific Ocean, photographed by the Landsat 8 satellite on July 28, 2014.",
+    "source": "Stevens, Joshua. “Nikumaroro Atoll.” NASA Earth Observatory. Satellite imagery acquired July 28, 2014, using the Operational Land Imager (OLI) aboard Landsat 8, with data provided by the U.S. Geological Survey.",
+    "url": "https://science.nasa.gov/earth/earth-observatory/nikumaroro-atoll-91889/",
+    "rights": "Public domain in the United States (PD-NASA). Reproduction and adaptation permitted. Use must not imply NASA’s endorsement of Mnemosyne.",
+    "credit": "NASA Earth Observatory / Joshua Stevens / USGS — Public Domain",
+    "alt": "Satellite view of Nikumaroro, showing a narrow ring of densely vegetated coral land enclosing a turquoise lagoon, surrounded by an immense expanse of deep-blue Pacific Ocean.",
+    "composition_note": "The surrounding ocean has been digitally extended for this presentation."
+  }
 }

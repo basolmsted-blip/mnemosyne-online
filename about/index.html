@@ -1,11 +1,13 @@
 <!doctype html><html lang="en-US"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>About | Mnemosyne Archaeology</title><link rel="stylesheet" href="../assets/css/homepage.css"><link rel="stylesheet" href="../assets/about/about.css"><link rel="icon" href="../favicon.svg?v=2" type="image/svg+xml" sizes="any">
-<link rel="icon" href="../favicon-dark.svg" type="image/svg+xml" sizes="any" media="(prefers-color-scheme: dark)"></head><body><header class="gallery-header">
-  <a class="gallery-logo" id="home" href="../" aria-label="Mnemosyne home"><img src="../assets/images/homepage/mnemosyne-logo-dark.webp" width="1491" height="1241" alt=""></a>
-  <nav class="desktop-nav" aria-label="Main navigation" data-navigation><a href="/">Home</a><a href="/monthly-collections/">Monthly Collections</a><a href="/kids/">Kids</a><a href="/articles/">Articles</a><a href="/chats/">Chats</a><a href="/about/" aria-current="page">About</a></nav>
-  
-  <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-navigation">MENU <span class="hamburger" aria-hidden="true"><i></i><i></i><i></i></span></button>
-</header>
-<div class="mobile-menu" id="mobile-navigation" inert><nav aria-label="Mobile navigation" data-navigation><a href="/">Home</a><a href="/monthly-collections/">Monthly Collections</a><a href="/kids/">Kids</a><a href="/articles/">Articles</a><a href="/chats/">Chats</a><a href="/about/" aria-current="page">About</a></nav></div>
+<link rel="icon" href="../favicon-dark.svg" type="image/svg+xml" sizes="any" media="(prefers-color-scheme: dark)"><link rel="stylesheet" href="../assets/publishing/site-footer.css"><link rel="stylesheet" href="../assets/css/interface.css"><script defer src="../assets/css/site-navigation.js"></script></head><body><header class="mast gallery-header"><div class="article-bar">
+      <a class="back" href="../index.html"><span aria-hidden="true">←</span> Back</a>
+      <a class="brand" href="../index.html"><img alt="Mnemosyne home" src="../assets/publishing/wordmark.png"></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-navigation">MENU <span class="hamburger" aria-hidden="true"><i></i><i></i><i></i></span></button>
+    </div>
+    <div class="gallery-header institutional-mobile">
+      <a class="gallery-logo" href="../index.html" aria-label="Mnemosyne home"><img src="../assets/images/homepage/mnemosyne-logo-dark.webp" width="1491" height="1241" alt=""></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-navigation">MENU <span class="hamburger" aria-hidden="true"><i></i><i></i><i></i></span></button>
+    </div><div class="mobile-menu" id="mobile-navigation" inert><nav aria-label="Site navigation" data-navigation><a href="../index.html">Home</a><a href="../explore/index.html">Explore</a><a href="../articles/index.html">Articles</a><a href="../about/index.html">About</a></nav></div></header>
 <main id="main-content"><span id="gallery-status" role="status" class="sr-only"></span><section class="about-hero"><picture><source media="(max-width:1000px) and (max-aspect-ratio:3/4)" srcset="../assets/about/narrow-crop-scene.jpg"><source media="(max-width:1000px)" srcset="../assets/about/wide-scene.jpg"><img src="../assets/about/wide.jpg" alt="Two visitors looking across the hillside toward Stonehenge"></picture><div class="hero-copy"><h1>Welcome to<br>Mnemosyne</h1><a class="learn" href="#about-start">Learn About Us <span aria-hidden="true">↓</span></a></div></section><div class="hill-extension" aria-hidden="true"><canvas></canvas></div><h2 id="about-start">About</h2><div class="tabs" aria-label="About sections"><a href="#mission">Our Mission</a><a href="#ethics">Ethics</a><a href="#author">The Author</a><a href="#collaboration">Collaboration</a></div><article id="mission"><h3>Our Mission</h3><p>There has never been a better time to be curious about the human past.</p><p>From your kitchen table, you can wander through an excavation on the other side of the world, read research as it’s published, zoom in on an object made thousands of years ago, and sometimes even write to the person who dug it up. What once took specialist libraries, academic connections, and plane tickets now takes a search bar and a little curiosity.</p><p>But there’s a catch.</p><p>The same speed that brings us closer also carries misinformation further. A careful “may suggest” becomes “proves.” A lively scholarly debate becomes a tidy headline. Speculation gets dressed up as fact, and the uncertainty, often the most interesting part, quietly slips away. Even well-meaning coverage can lose the context that gives a discovery its meaning.</p><p>Archaeology is especially prone to this, and it’s easy to see why. It deals in lost civilizations, ancient puzzles, human origins, and the lives of people we’ll never meet. These stories don’t need embellishing. They’re already extraordinary.</p><p>Mnemosyne exists because we believe archaeology can be entertaining, accessible, and honest all at once, without flattening the past into something simpler than it was.</p><p>We want to share the thrill of discovery with as many people as we can, while staying faithful to the evidence. Good storytelling and accuracy aren’t rivals. You don’t have to oversimplify to be understood. And “we don’t know yet” isn’t something to hide. It’s where the real investigation begins.</p><h4>What's in a Name?</h4>
 <p>Now, I know what you're wondering. <em>Mnemosyne?</em> How on earth do you even pronounce that?</p>
 <p>Mnemosyne (pronounced <em>nih-MOZ-uh-nee</em>) is the ancient Greek goddess of memory and, rather fittingly, the mother of the nine Muses. In Greek mythology, she embodies the power of remembrance, while her daughters preside over poetry, history, music, and the arts. It's a rather appropriate name for a publication devoted to preserving, investigating, and telling the stories of the past.</p>
@@ -25,16 +27,24 @@ const $=selector=>document.querySelector(selector);
 const mobile=matchMedia('(max-width:1000px)');
 const isMobileDevice = Boolean(navigator.userAgentData?.mobile || /Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1));
 document.body.classList.toggle('is-mobile-device', isMobileDevice);
-const menuButton = $('.menu-toggle'), menu = $('.mobile-menu');
-
-function setMenu(open) { menuButton.setAttribute('aria-expanded', String(open)); menu.classList.toggle('is-open', open); menu.inert = !open; }
-menuButton.addEventListener('click', () => setMenu(menuButton.getAttribute('aria-expanded') !== 'true'));
-document.addEventListener('keydown', e => { if (e.key === 'Escape') {  if (menuButton.getAttribute('aria-expanded') === 'true') { setMenu(false); menuButton.focus(); } } });
+const menuButtons = [...document.querySelectorAll('.mast .menu-toggle')], menu = $('.mobile-menu');
+function setMenu(open) {
+  for (const button of menuButtons) button.setAttribute('aria-expanded', String(open));
+  menu.classList.toggle('is-open', open);
+  menu.inert = !open;
+}
+for (const button of menuButtons) button.addEventListener('click', () => setMenu(menu.inert));
+document.addEventListener('keydown', event => {
+  if (event.key !== 'Escape') return;
+  if (!menu.inert) {
+    setMenu(false);
+    menuButtons.find(button => button.getClientRects().length)?.focus();
+  }
+});
 
 mobile.addEventListener('change',()=>{setMenu(false)});
 document.querySelectorAll('[data-navigation] button').forEach(b=>b.onclick=()=>$('#gallery-status').textContent=b.textContent+' is coming soon.');
 document.querySelector('form').onsubmit=e=>{e.preventDefault();const f=new FormData(e.target);location.href='mailto:bas.olmsted@gmail.com?subject=MNEMOSYNE%20INQUIRY&body='+encodeURIComponent(f.get('message')+'\n\n'+f.get('name')+'\n'+f.get('email'))};
-if(location.protocol==='file:')document.querySelector('#home').href='OPEN-PREVIEW.html';
 
 // Continue from the exact row where the responsive hero crop ends.
 const hillImage = document.querySelector('.about-hero picture img');
@@ -65,4 +75,4 @@ function extendHill() {
 hillImage.addEventListener('load', extendHill);
 new ResizeObserver(extendHill).observe(hillImage);
 extendHill();
-</script></body></html>
+</script><footer class="site-footer"><a href="../index.html"><img src="../assets/publishing/wordmark.png" alt="Mnemosyne home"></a><nav aria-label="Footer"><a href="../about/index.html#mission">Our goals</a><a href="../about/index.html#ethics">Ethical standards</a><a href="../about/index.html#author">About the author</a><a href="../about/index.html#collaboration">Contact</a></nav><small>© 2026 Mnemosyne. All rights reserved.</small></footer></body></html>

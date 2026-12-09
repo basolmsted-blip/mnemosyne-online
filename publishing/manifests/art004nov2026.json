@@ -789,5 +789,19 @@
     }
   ],
   "closing_section_rules": true,
-  "title_acute_i": true
+  "title_acute_i": true,
+  "audio": {
+    "available": true,
+    "filename": "ART004NOV2026-audio.mp3"
+  },
+  "question": {
+    "title": "Can we hear a religious ceremony from 3,000 years ago?",
+    "subtitle": "Deep beneath an ancient Peruvian temple, archaeologists are discovering what its surviving instruments and stone passages can tell us about the sounds of the past."
+  },
+  "discovery_topics": [
+    "South America",
+    "Archaeoacoustics",
+    "Religion",
+    "Archaeology of the Americas"
+  ]
 }

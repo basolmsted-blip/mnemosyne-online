@@ -1,5 +1,6 @@
 """Shared renderers for Mnemosyne's manifest-driven static publications."""
 
+import json
 from html import escape
 import re
 
@@ -10,14 +11,16 @@ def menu_button():
             'aria-hidden="true"><i></i><i></i><i></i></span></button>')
 
 
-def institutional_navigation(homepage, prefix):
-    """Reuse the homepage's emblem, menu button and configured destinations."""
-    header = re.search(r'<header class="gallery-header">(.*?)</header>', homepage, re.S)[1]
-    logo = re.search(r'<a class="gallery-logo".*?</a>', header, re.S)[0]
-    logo = logo.replace('href="/"', f'href="{prefix}index.html"')
-    logo = logo.replace('src="assets/', f'src="{prefix}assets/')
-    button = re.search(r'<button class="menu-toggle".*?</button>', header, re.S)[0]
-    return f'<div class="gallery-header institutional-mobile">{logo}{button}</div>'
+def header_bar(prefix, back_target='index.html'):
+    return f"""<div class="article-bar">
+      <a class="back" href="{prefix}{back_target}"><span aria-hidden="true">←</span> Back</a>
+      <a class="brand" href="{prefix}index.html"><img alt="Mnemosyne home" src="{prefix}assets/publishing/wordmark.png"></a>
+      {menu_button()}
+    </div>
+    <div class="gallery-header institutional-mobile">
+      <a class="gallery-logo" href="{prefix}index.html" aria-label="Mnemosyne home"><img src="{prefix}assets/images/homepage/mnemosyne-logo-dark.webp" width="1491" height="1241" alt=""></a>
+      {menu_button()}
+    </div>"""
 
 
 def navigation_links(destinations, prefix):
@@ -31,37 +34,25 @@ def navigation_links(destinations, prefix):
     return ''.join(links)
 
 
-def shell(title, body, prefix, homepage, destinations, *, article=None, discovery=False):
+def shell(title, body, prefix, homepage, destinations, *, article=None, discovery=False, home_back=False):
     nav = navigation_links(destinations, prefix)
     assets = prefix + 'assets/publishing/'
-    images = prefix + 'assets/images/homepage/'
-    mobile = institutional_navigation(homepage, prefix)
-    if article:
-        nav += f'<a class="desktop-menu-only" href="{prefix}explore/index.html">Explore</a>'
-        bar = f'''<div class="article-bar">
-          <a class="back" href="{prefix}articles/index.html"><span aria-hidden="true">←</span> Back</a>
-          <a class="brand" href="{prefix}index.html"><img alt="Mnemosyne" src="{assets}logo.png"></a>
-          {menu_button()}
-        </div>{mobile}'''
-        kind = 'article-page'
-        accent = article['accent']
-        description = f'<meta name="description" content="{escape(article["description"])}">'
-    else:
-        bar = f'''<div class="listing-desktop gallery-header">
-          <a class="gallery-logo" href="{prefix}index.html" aria-label="Mnemosyne home"><img src="{images}mnemosyne-logo-dark.webp" width="1491" height="1241" alt=""></a>
-          <nav class="desktop-nav" aria-label="Main navigation" data-navigation>{nav}</nav>
-          
-        </div>{mobile}'''
-        kind = 'listing-page'
-        accent = '#444039'
-        description = ''
+    back_target = 'articles/index.html' if article and not home_back else 'index.html'
+    bar = header_bar(prefix, back_target)
+    kind = 'article-page' if article else 'listing-page'
+    accent = article['accent'] if article else '#444039'
+    description = f'<meta name="description" content="{escape(article["description"])}">' if article else ''
+    if body.startswith('<div class="reader"'):
+        reader_end = body.index('</div>') + len('</div>')
+        bar += body[:reader_end]
+        body = body[reader_end:]
     panel = f'<div class="mobile-menu" id="mobile-navigation" inert><nav aria-label="Site navigation" data-navigation>{nav}</nav></div>'
     banner_styles = (
-        f'<link rel="stylesheet" href="{assets}catalogue.css?v=5">'
+        f'<link rel="stylesheet" href="{assets}catalogue.css?v=6">'
         if discovery or (article and article.get('related')) else ''
     )
     discovery_style = f'<link rel="stylesheet" href="{assets}articles.css?v=latest4">' if discovery and title == 'Articles' else ''
-    discovery_script = f'<script defer src="{assets}catalogue.js?v=4"></script>' if discovery else ''
+    discovery_script = f'<script defer src="{assets}publication-search.js"></script><script defer src="{assets}catalogue.js?v=6"></script>' if discovery else ''
     return f'''<!doctype html>
 <html lang="en-US"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
@@ -69,7 +60,7 @@ def shell(title, body, prefix, homepage, destinations, *, article=None, discover
 <link rel="stylesheet" href="{prefix}assets/css/homepage.css">
 <link rel="stylesheet" href="{assets}publishing.css?v=4">{banner_styles}{discovery_style}
 
-<script defer src="{assets}publishing.js?v=3"></script>{discovery_script}<link rel="icon" href="{prefix}favicon.svg?v=2" type="image/svg+xml" sizes="any">
+<script defer src="{assets}publishing.js?v=4"></script>{discovery_script}<link rel="icon" href="{prefix}favicon.svg?v=2" type="image/svg+xml" sizes="any">
 <link rel="icon" href="{prefix}favicon-dark.svg" type="image/svg+xml" sizes="any" media="(prefers-color-scheme: dark)"></head>
 <body class="{kind}" style="--accent:{escape(accent)}"><header class="mast">{bar}
 {panel}</header>
@@ -80,6 +71,14 @@ def shell(title, body, prefix, homepage, destinations, *, article=None, discover
 def publication_classification(meta):
     label = meta.get('discipline') if meta['type'].lower() == 'chat' else None
     return f'<span class="classification">{escape(label or meta["type"])}</span>'
+
+
+def publication_index_attributes(meta):
+    words = ' '.join([meta.get(key, '') for key in (
+        'title', 'subtitle', 'description', 'author', 'type', 'discipline')] + meta.get('tags', []))
+    topics = json.dumps(meta.get('discovery_topics', meta.get('tags', [])))
+    return (f' data-topics="{escape(topics)}" data-publication-type="{escape(meta["type"].casefold())}"'
+            f' data-catalogue-keywords="{escape(words)}"')
 
 
 def banner(meta, kind, prefix, *, heading='h2', indexed=False, show_chevron=False):
@@ -95,11 +94,7 @@ def banner(meta, kind, prefix, *, heading='h2', indexed=False, show_chevron=Fals
     if meta.get('institution'):
         logo = f'<img src="{escape(base + meta["institution_logo"])}" alt="">' if meta.get('institution_logo') else ''
         institution = f'<span class="publication-institution">{logo}{escape(meta["institution"])}</span>'
-    search = ''
-    if indexed:
-        words = ' '.join([meta.get(k, '') for k in (
-            'title', 'subtitle', 'description', 'author', 'type', 'discipline')] + meta.get('tags', []))
-        search = f' data-publication-type="{escape(meta["type"].casefold())}" data-catalogue-keywords="{escape(words)}"'
+    search = publication_index_attributes(meta) if indexed else ""
     details = ''
     if indexed and meta.get('description') and meta['id'] != 'ESS002NOV2026':
         details = f'<p class="publication-description">{escape(meta["description"])}</p>'
@@ -136,12 +131,14 @@ def catalogue(manifests):
     accents = {'Article': '#592727', 'Investigation': '#4d6393', 'Quick Read': '#719d73'}
     manifests = [dict(meta, accent=accents.get(meta['type'], meta['accent'])) for meta in manifests]
     cards = ''.join(banner(meta, 'A', '../', heading='h3', indexed=True) for meta in manifests)
+    lead = next((meta for meta in manifests if meta['type'] == 'Investigation'), None)
+    latest_items = ([lead] + [meta for meta in manifests if meta is not lead] if lead else manifests)[:4]
     slides = ''.join(
-        f'<li>{banner(meta, "C", "../", heading="h3", show_chevron=True)}</li>' for meta in manifests[:4])
+        f'<li>{banner(meta, "C", "../", heading="h3", show_chevron=True)}</li>' for meta in latest_items)
     dots = ''.join(
         f'<li><button type="button" aria-label="{index + 1} of {min(4, len(manifests))}: {escape(meta["title"])}"'
         f'{" aria-current=true" if index == 0 else ""}></button></li>'
-        for index, meta in enumerate(manifests[:4])) if len(manifests) > 1 else ''
+        for index, meta in enumerate(latest_items)) if len(manifests) > 1 else ''
     pagination = ''
     if dots:
         def step(direction, label, path, disabled=''):
@@ -156,7 +153,7 @@ def catalogue(manifests):
     empty = '<p>No published articles yet.</p>' if not manifests else ''
     latest = f'''<section id="latest" aria-labelledby="latest-heading">
     <h2 id="latest-heading" class="catalogue-section-heading">Latest</h2>
-    <ol class="latest-track" data-count="{min(4, len(manifests))}">{slides}</ol>
+    <ol class="latest-track" data-lead-investigation="{str(bool(lead)).lower()}" data-count="{min(4, len(manifests))}">{slides}</ol>
     {pagination}</section>''' if slides else ''
     return f'''<div class="catalog catalogue journal" data-catalogue>
     <header class="journal-heading"><h1>Articles</h1></header>
@@ -292,7 +289,7 @@ def references(notes):
         actions = f'<div class="reference-actions">{links}{copy}{ret}</div>' if links or ret else ''
         entries.append(f'''<li id="note-{number}" tabindex="-1"><span class="reference-number" aria-hidden="true">{number}</span>
 <div class="reference-content"><div class="reference-citation">{visible.strip()}</div>{extra}{actions}</div></li>''')
-    return closing_section('References', f'<ol role="list">{"".join(entries)}</ol>', 'article-references')
+    return f'<details id="article-references" class="closing-section article-references"><summary><h2>References</h2></summary><ol role="list">{"".join(entries)}</ol></details>'
 
 
 def publication(meta, by_id, prefix):

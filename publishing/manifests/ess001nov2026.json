@@ -535,5 +535,12 @@
       ]
     }
   ],
-  "published_at": "2026-12-07T16:45:22+00:00"
+  "published_at": "2026-12-07T16:45:22+00:00",
+  "discovery_topics": [
+    "Ancient Rome",
+    "Religion",
+    "Magic",
+    "Classical Archaeology",
+    "Europe"
+  ]
 }

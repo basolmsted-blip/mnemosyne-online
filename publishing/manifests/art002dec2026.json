@@ -1187,5 +1187,10 @@
     }
   ],
   "hero": "ART002DEC2026-thumbnail.png",
-  "published_at": "2026-12-07T16:45:22+00:00"
+  "published_at": "2026-12-07T16:45:22+00:00",
+  "discovery_topics": [
+    "Africa",
+    "African Archaeology",
+    "Ethnography"
+  ]
 }

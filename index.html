@@ -2,7 +2,7 @@
 <html lang="en-US">
 <head>
 <meta charset="utf-8">
-<base href="/">
+<base href="./">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mnemosyne — Archaeology</title><meta name="description" content="Explore archaeology, objects, and the human past.">
 <script>
@@ -12,9 +12,12 @@ const AIC = 'Art Institute of Chicago';
 const CMA = 'Cleveland Museum of Art';
 const MET = 'The Metropolitan Museum of Art';
 const rockefeller = 'The Michael C. Rockefeller Memorial Collection, Bequest of Nelson A. Rockefeller, 1979';
-const release = {"navigation": [{"label": "Home", "href": "/", "ready": true}, {"label": "Monthly Collections", "href": "/monthly-collections/", "ready": true}, {"label": "Kids", "href": "/kids/", "ready": true}, {"label": "Articles", "href": "/articles/", "ready": true}, {"label": "Chats", "href": "/chats/", "ready": true}, {"label": "About", "href": "/about/", "ready": true}], "explore": {"ready": true, "href": "/explore/"}};
-const navigation = release.navigation.map(item => ({label:item.label, href:item.ready ? item.href : null}));
-const exploreDestination = release.explore.ready ? release.explore.href : null;
+const release = {"navigation": [{"label": "Home", "href": "/", "ready": true}, {"label": "Explore", "href": "/explore/", "ready": true}, {"label": "Articles", "href": "/articles/", "ready": true}, {"label": "About", "href": "/about/", "ready": true}], "explore": {"ready": true, "href": "/explore/"}};
+const previewHref = href => location.protocol === 'file:' && href?.startsWith('/')
+  ? './' + href.slice(1) + (href.endsWith('/') ? 'index.html' : '')
+  : href;
+const navigation = release.navigation.map(item => ({label:item.label, href:item.ready ? previewHref(item.href) : null}));
+const exploreDestination = release.explore.ready ? previewHref(release.explore.href) : null;
 const imageAudit = {"1": {"width": 2631, "height": 2494, "bytes": 5821047, "transparent": true, "bounds": [0.172178, 0.157177, 0.648803, 0.689254]}, "2": {"width": 1906, "height": 2497, "bytes": 3117068, "transparent": true, "bounds": [0.256034, 0.196235, 0.497901, 0.669203]}, "3": {"width": 1778, "height": 2253, "bytes": 3036844, "transparent": true, "bounds": [0.151856, 0.1336, 0.685602, 0.731469]}, "4": {"width": 2075, "height": 2559, "bytes": 2492225, "transparent": true, "bounds": [0.344578, 0.164908, 0.316627, 0.650254]}, "5": {"width": 1459, "height": 2381, "bytes": 3440441, "transparent": true, "bounds": [0.220014, 0.128517, 0.548321, 0.747165]}, "6": {"width": 2847, "height": 2863, "bytes": 4604625, "transparent": true, "bounds": [0.303477, 0.235417, 0.384967, 0.60007]}, "7": {"width": 1606, "height": 2009, "bytes": 2595081, "transparent": true, "bounds": [0.282067, 0.069189, 0.465131, 0.868591]}, "8": {"width": 3634, "height": 2303, "bytes": 9780076, "transparent": true, "bounds": [0.098514, 0.212766, 0.787837, 0.584021]}, "9": {"width": 1400, "height": 2375, "bytes": 1999015, "transparent": true, "bounds": [0.302143, 0.109053, 0.38, 0.784842]}, "10": {"width": 2159, "height": 2325, "bytes": 8795596, "transparent": true, "bounds": [0.088467, 0.084731, 0.834646, 0.750968]}};
 Object.assign(imageAudit, {"11": {"width": 2000, "height": 2000, "bounds": [0.289, 0.1535, 0.41, 0.6815]}, "12": {"width": 1656, "height": 2000, "bounds": [0.094807, 0.158, 0.809783, 0.6235]}, "13": {"width": 1500, "height": 2000, "bounds": [0.216667, 0.1435, 0.51, 0.7335]}, "14": {"width": 1784, "height": 2000, "bounds": [0.202915, 0.211, 0.57343, 0.5715]}, "15": {"width": 2000, "height": 1601, "bounds": [0.1835, 0.09619, 0.6335, 0.793879]}});
 const records = [
@@ -91,16 +94,18 @@ document.head.append(firstImage);
 <link rel="stylesheet" href="assets/css/catalogue-card.css?v=0e6102aafc">
 <link rel="preload" href="assets/images/homepage/mnemosyne-typography.webp" as="image">
 <link rel="icon" href="favicon.svg?v=2" type="image/svg+xml" sizes="any">
-<link rel="icon" href="favicon-dark.svg" type="image/svg+xml" sizes="any" media="(prefers-color-scheme: dark)"></head>
+<link rel="icon" href="favicon-dark.svg" type="image/svg+xml" sizes="any" media="(prefers-color-scheme: dark)"><link rel="stylesheet" href="assets/publishing/site-footer.css"><link rel="stylesheet" href="assets/css/interface.css"><script defer src="assets/css/site-navigation.js"></script></head>
 <body class="gallery-home">
 <a class="skip-link" href="#main-content">Skip to the object</a>
-<header class="gallery-header">
-  <a class="gallery-logo" href="/" aria-label="Mnemosyne home"><img src="assets/images/homepage/mnemosyne-logo-dark.webp" width="1491" height="1241" alt=""></a>
-  <nav class="desktop-nav" aria-label="Main navigation" data-navigation></nav>
-  
-  <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-navigation">MENU <span class="hamburger" aria-hidden="true"><i></i><i></i><i></i></span></button>
-</header>
-<div class="mobile-menu" id="mobile-navigation" inert><nav aria-label="Mobile navigation" data-navigation></nav></div>
+<header class="mast gallery-header"><div class="article-bar">
+      <a class="back" href="index.html"><span aria-hidden="true">←</span> Back</a>
+      <a class="brand" href="index.html"><img alt="Mnemosyne home" src="assets/publishing/wordmark.png"></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-navigation">MENU <span class="hamburger" aria-hidden="true"><i></i><i></i><i></i></span></button>
+    </div>
+    <div class="gallery-header institutional-mobile">
+      <a class="gallery-logo" href="index.html" aria-label="Mnemosyne home"><img src="assets/images/homepage/mnemosyne-logo-dark.webp" width="1491" height="1241" alt=""></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-navigation">MENU <span class="hamburger" aria-hidden="true"><i></i><i></i><i></i></span></button>
+    </div><div class="mobile-menu" id="mobile-navigation" inert><nav aria-label="Site navigation" data-navigation></nav></div></header>
 <main id="main-content" tabindex="-1">
   <section class="gallery-hero" aria-label="An object from the collection">
     <div class="wordmark-band wordmark-band--upper" aria-hidden="true"><div class="wordmark-track"><img src="assets/images/homepage/mnemosyne-typography.webp" alt=""><img src="assets/images/homepage/mnemosyne-typography.webp" alt=""></div></div>
@@ -252,12 +257,22 @@ for (const nav of document.querySelectorAll('[data-navigation]')) {
     nav.append(control);
   }
 }
-$('.gallery-logo').addEventListener('click', e => e.preventDefault());
-const menuButton = $('.menu-toggle'), menu = $('.mobile-menu');
 
-function setMenu(open) { menuButton.setAttribute('aria-expanded', String(open)); menu.classList.toggle('is-open', open); menu.inert = !open; }
-menuButton.addEventListener('click', () => setMenu(menuButton.getAttribute('aria-expanded') !== 'true'));
-document.addEventListener('keydown', e => { if (e.key === 'Escape') { hideNote(); if (menuButton.getAttribute('aria-expanded') === 'true') { setMenu(false); menuButton.focus(); } } });
+const menuButtons = [...document.querySelectorAll('.mast .menu-toggle')], menu = $('.mobile-menu');
+function setMenu(open) {
+  for (const button of menuButtons) button.setAttribute('aria-expanded', String(open));
+  menu.classList.toggle('is-open', open);
+  menu.inert = !open;
+}
+for (const button of menuButtons) button.addEventListener('click', () => setMenu(menu.inert));
+document.addEventListener('keydown', event => {
+  if (event.key !== 'Escape') return;
+  hideNote();
+  if (!menu.inert) {
+    setMenu(false);
+    menuButtons.find(button => button.getClientRects().length)?.focus();
+  }
+});
 $('.explore-button').addEventListener('click', () => { if (exploreDestination) location.assign(exploreDestination); else placeholder('Begin exploring'); });
 if (exploreDestination) $('.explore-button').removeAttribute('aria-disabled');
 function populate() {
@@ -406,5 +421,5 @@ select();
 
 })();
 </script>
-</body>
+<footer class="site-footer"><a href="index.html"><img src="assets/publishing/wordmark.png" alt="Mnemosyne home"></a><nav aria-label="Footer"><a href="about/index.html#mission">Our goals</a><a href="about/index.html#ethics">Ethical standards</a><a href="about/index.html#author">About the author</a><a href="about/index.html#collaboration">Contact</a></nav><small>© 2026 Mnemosyne. All rights reserved.</small></footer></body>
 </html>

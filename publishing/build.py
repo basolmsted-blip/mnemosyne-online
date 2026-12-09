@@ -6,6 +6,7 @@ import re
 
 from datetime import datetime
 
+import discovery
 from components import banner, catalogue, publication, shell
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -26,6 +27,7 @@ def publication_order(meta):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--proofs', action='store_true', help='generate local banner specimens')
+    parser.add_argument('--discovery-only', action='store_true', help='Refresh discovery surfaces without regenerating archived articles')
     args = parser.parse_args()
     homepage = (ROOT / 'index.html').read_text(encoding='utf-8')
     destinations = json.loads(re.search(r'const release = (\{.*?\});', homepage)[1])['navigation']
@@ -36,7 +38,7 @@ def main():
         raise ValueError('Provide distinct editorial order values for identical publication timestamps or undated records')
     manifests.sort(key=publication_order)
     by_id = {meta['id']: meta for meta in manifests}
-    for meta in manifests:
+    for meta in ([] if args.discovery_only else manifests):
         path = ROOT / meta['path'] / 'index.html'
         prefix = '../' * len(path.parent.relative_to(ROOT).parts)
         path.parent.mkdir(parents=True, exist_ok=True)
@@ -45,6 +47,8 @@ def main():
 
     listing = shell('Articles', catalogue(manifests), '../', homepage, destinations, discovery=True)
     (ROOT / 'articles/index.html').write_text(listing, encoding='utf-8')
+
+    discovery.build(manifests, homepage, destinations)
 
     if args.proofs and manifests:
         proofs = ''.join(f'<section class="catalog banner-proof"><h2>Type {kind}</h2>'

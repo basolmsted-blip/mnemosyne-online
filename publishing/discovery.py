@@ -1,0 +1,90 @@
+"""Render the curated discovery page from published manifests in release order."""
+import json
+from html import escape as h
+from pathlib import Path
+from components import banner, publication_index_attributes, shell
+ROOT = Path(__file__).resolve().parent.parent
+
+def featured(m, index):
+    photo=m['showcase']
+    path='../'+m['path']
+    images={k:h(path+v) for k,v in photo['images'].items()}
+    density_source = photo.get('mobile_high_density')
+    density_srcset = f''' srcset="{images['mobile']} 834w, {h(path+density_source)} 1585w" sizes="100vw"''' if density_source else ''
+    return f'''<section class="feature" aria-label="{h(m['title'])}" {('hidden inert' if index else '')}>
+<picture><source media="(min-width:1200px)" srcset="{images['desktop']}"><source media="(min-width:700px)" srcset="{images['narrow']}"><img src="{images['mobile']}"{density_srcset} alt="{h(photo['alt'])}" {'loading="lazy"' if index else 'fetchpriority="high"'}></picture>
+<div class="feature-copy"><span>Investigation</span><h2>{h(m['title'])}</h2><em>{h(m['subtitle'])}</em><p>{h(m['description'])}</p><a href="{h(path)}index.html">Read the investigation <span class="inline-arrow" aria-hidden="true">→</span></a></div>
+<button type="button" class="info-button" aria-label="Photograph information" aria-haspopup="dialog" aria-controls="caption-{index}"><span aria-hidden="true">i</span></button>
+<dialog class="photo-caption" id="caption-{index}" aria-label="Photograph information"><button type="button" class="caption-close" aria-label="Close photograph information" autofocus>×</button><p class="caption-text">{h(photo['caption'])}</p><div class="photo-sources"><p class="source">Source: {h(photo['source'])} <a href="{h(photo['url'])}">Original publication</a></p><p class="source">{h(photo['rights'])}</p><p class="source">{h(photo.get('composition_note', ''))}</p></div></dialog>
+</section>'''
+
+def question(m):
+    q=m['question'];base='../'+m['path']
+    return f'''<article class="question" style="--accent:{h(m['accent'])}"><img loading="lazy" src="{h(base+m['thumbnail'])}" alt=""><div><h2>{h(q['title'])}</h2><p>{h(q['subtitle'])}</p><a href="{h(base)}index.html">Read <em>{h(m['title'])}</em> <svg class="question-arrow" viewBox="0 0 22 12" aria-hidden="true"><path d="M1 6h18m-5-4 5 4-5 4"/></svg></a></div></article>''' 
+
+def discovery_card(meta, *, result=False):
+    attributes = publication_index_attributes(meta) if result else ''
+    desktop = banner(meta, 'A', '../', heading='h3')
+    mobile = banner(meta, 'C', '../', heading='h3', show_chevron=True)
+    return (f'<div class="discovery-card"{attributes}>'
+            f'<div class="desktop-card">{desktop}</div>'
+            f'<div class="mobile-card">{mobile}</div></div>')
+
+
+def build(manifests, homepage, destinations):
+    config=json.loads((ROOT/'publishing/discovery.json').read_text())
+    def select(key,kind=None,limit=None):
+        ids=config[key];result=[m for m in manifests if m['id'] in ids and (not kind or m['type']==kind)]
+        if len(result)!=len(ids) or limit and len(result)>limit:raise ValueError('Invalid discovery selection: '+key)
+        by_id = {m['id']:m for m in result}
+        return [by_id[id] for id in ids]
+    features=select('featuredInvestigations','Investigation',3)
+    features=[dict(meta,showcase=dict(meta['showcase'],mobile_high_density=config.get('featuredMedia',{}).get(meta['id']))) for meta in features]
+    questions=select('questionBanners',limit=3)
+    quick=select('quickReads','Quick Read')
+    content=''
+    if features:
+        controls=''
+        if len(features)>1:
+            bars=''.join(f'<button class="progress" aria-label="Show investigation {i+1}"><i></i></button>' for i in range(len(features)))
+            controls=f'<div class="slide-controls"><button data-step="-1" aria-label="Previous investigation"><span class="inline-arrow" aria-hidden="true">‹</span></button>{bars}<button data-step="1" aria-label="Next investigation"><span class="inline-arrow" aria-hidden="true">›</span></button><button data-pause>Pause</button></div>'
+        credits=''.join(f'<span {("hidden" if i else "")}>{h(m["showcase"]["credit"])}</span>' for i,m in enumerate(features))
+        content='<div class="showcase">'+''.join(featured(m,i) for i,m in enumerate(features))+controls+'</div><aside class="attribution">'+credits+'</aside>'
+    content+='<h1 class="explore-title">EXPLORE</h1><div class="questions">'+''.join(map(question,questions))+'</div>'
+    rows = [discovery_card(meta, result=True) for meta in manifests]
+    available={t.casefold() for m in manifests for t in m.get('discovery_topics', m.get('tags', []))}
+    topic_buttons=''.join(f'<button type="button" data-topic="{h(t)}" aria-pressed="false">{h(t)}</button>' for t in sorted(config['suggestedTopics'], key=str.casefold) if t.casefold() in available)
+    content+='''<section class="discovery-search"><h2>What are you curious about?</h2><p><em>A place, a people, a belief, an idea...</em></p><div class="searchbox"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></svg><input data-catalogue-search type="search" aria-label="Search the human past" placeholder="Search the human past..."><button type="button" data-search-clear aria-label="Clear search" hidden>×</button></div>'''
+    if topic_buttons:content+='<div id="topic-picker"><p class="topic-prompt"><strong>Not sure where to begin?</strong><em>Select one or more topics</em></p><div class="filters">'+topic_buttons+'</div></div>'
+    content+='<div id="results" hidden><div class="results-head"><span role="status"></span><button data-clear>Clear</button></div><div class="result-list journal">'+''.join(rows)+'</div><a data-all hidden><span data-all-label></span> <span class="inline-arrow" aria-hidden="true">→</span></a></div></section>'
+    if rows:
+        content += """
+<div class="surprise">
+  <p class="surprise-prompt"><strong>Still unsure?</strong></p>
+  <button type="button" id="surprise" aria-controls="surprise-result" aria-expanded="false">
+    <img src="shuffle.png" alt="" width="959" height="725">
+    Surprise me!
+  </button>
+  <p class="sr-only" role="status" id="surprise-status"></p>
+  <div id="surprise-result" class="journal" hidden></div>
+</div>"""
+    if quick:content+='<section class="quick"><header><h2>A LITTLE TIME TRAVEL</h2><p>Don’t have much time? There’s always room for a little curiosity.</p></header><div class="quick-list journal">'+''.join(discovery_card(m) for m in quick)+'<a href="../articles/index.html?type=quick-read#all-articles">Explore our Quick Reads <span class="inline-arrow" aria-hidden="true">→</span></a></div></section>'
+    page=shell('Begin Exploring',content,'../',homepage,destinations,article={'accent':'#4d6393','description':'Discover the human past with Mnemosyne.'}, home_back=True)
+    page=page.replace('class="article-page"','class="article-page discovery"').replace('</head>','<link rel="stylesheet" href="../assets/publishing/catalogue.css"><link rel="stylesheet" href="../assets/publishing/articles.css"><link rel="stylesheet" href="discovery.css"><script defer src="../assets/publishing/publication-search.js"></script><script defer src="discovery.js"></script></head>')
+    (ROOT/'explore/index.html').write_text(page)
+    add_footer(config['copyright'])
+
+def add_footer(copyright):
+    import re
+    pages=[ROOT/'index.html',*ROOT.glob('*/index.html'),*ROOT.glob('articles/*/index.html')]
+    for page in pages:
+        prefix='../'*len(page.parent.relative_to(ROOT).parts)
+        links=''.join(f'<a href="{prefix}about/index.html#{anchor}">{label}</a>' for anchor,label in [('mission','Our goals'),('ethics','Ethical standards'),('author','About the author'),('collaboration','Contact')])
+        footer=f'<footer class="site-footer"><a href="{prefix}index.html"><img src="{prefix}assets/publishing/wordmark.png" alt="Mnemosyne home"></a><nav aria-label="Footer">{links}</nav><small>{h(copyright)}</small></footer>'
+        data=re.sub(r'<footer class="site-footer">.*?</footer>','',page.read_text(),flags=re.S)
+        if 'site-footer.css' not in data:data=data.replace('</head>',f'<link rel="stylesheet" href="{prefix}assets/publishing/site-footer.css"></head>')
+        if 'assets/css/interface.css' not in data:
+            data=data.replace('</head>',f'<link rel="stylesheet" href="{prefix}assets/css/interface.css"></head>')
+        if 'assets/css/site-navigation.js' not in data:
+            data=data.replace('</head>',f'<script defer src="{prefix}assets/css/site-navigation.js"></script></head>')
+        page.write_text(data.replace('</body>',footer+'</body>'))
