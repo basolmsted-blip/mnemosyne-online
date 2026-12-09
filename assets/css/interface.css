@@ -162,6 +162,15 @@ body > .mast .reader {
   background:transparent;
   font-family:var(--literary);
 }
+@media (max-width:1000px) {
+  .article-page main:has(> .reader) {position:relative}
+  .article-page main > .reader {
+    top:0;
+    color:var(--ink);
+    font-family:var(--literary);
+  }
+  .article-page:has(.mast .mobile-menu.is-open) main > .reader {visibility:hidden}
+}
 body > .mast:has(.mobile-menu.is-open) .reader {visibility:hidden}
 
 .article-references > summary {

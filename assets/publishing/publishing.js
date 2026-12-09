@@ -28,6 +28,17 @@ if (search) search.oninput = () => {
   for (const card of cards) card.hidden = !words.every(word => card.dataset.search.toLocaleLowerCase().includes(word));
   one('[role=status]').hidden = cards.some(card => !card.hidden);
 };
+const reader = one('.mast .reader');
+if (reader) {
+  const header = reader.parentElement;
+  const article = one('.article-page main');
+  function placeReader() {
+    const destination = mobileNavigation.matches ? article : header;
+    if (reader.parentElement !== destination) destination.prepend(reader);
+  }
+  placeReader();
+  mobileNavigation.addEventListener('change', placeReader);
+}
 for (const button of many('[data-size]')) button.onclick = () => {
   document.body.classList.toggle('large', button.dataset.size === 'large');
   for (const control of many('[data-size]')) control.disabled = control === button;
