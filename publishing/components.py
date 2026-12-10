@@ -247,7 +247,10 @@ def further_reading(readings):
     for reading in readings:
         author = ' · '.join(escape(reading[key]) for key in ('author', 'year') if reading.get(key))
         link = original_publication(reading['url']) if reading.get('url') else ''
-        entries.append(f'''<li><h3>{escape(reading["title"])}</h3>
+        title = escape(reading['title'])
+        if reading.get('title_italic'):
+            title = f'<em>{title}</em>'
+        entries.append(f'''<li><h3>{title}</h3>
 <p class="reading-author">{author}</p><p class="reading-type">{escape(reading.get("type", ""))}</p>
 <p class="reading-recommendation">{reading["description"]}</p>{link}</li>''')
     return closing_section('Further Reading', f'<ul>{"".join(entries)}</ul>', 'further-reading')
