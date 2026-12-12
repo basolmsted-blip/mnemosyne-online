@@ -7,12 +7,13 @@
   const list = catalogue.querySelector('#all-articles');
   const rows = [...list.querySelectorAll('[data-catalogue-keywords]')];
   const status = list.querySelector('[role=status]');
-  const track = catalogue.querySelector('.latest-secondary-track') || catalogue.querySelector('.latest-track');
+  const secondaryTrack = catalogue.querySelector('.latest-secondary-track');
+  const track = secondaryTrack || catalogue.querySelector('.latest-track');
   const slides = track ? [...track.children] : [];
   const controls = catalogue.querySelector('.latest-controls');
   const dots = [...catalogue.querySelectorAll('.latest-pagination button')];
   const steps = [...catalogue.querySelectorAll('[data-step]')];
-  const mobile = matchMedia('(width < 700px)');
+  const carousel = matchMedia(secondaryTrack ? '(width < 1200px)' : '(width < 700px)');
   const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
   const key = 'mnemosyne.latest.article';
   let selected = 0;
@@ -24,13 +25,13 @@
   const type = (params.get('type') || '').replace(/-/g, ' ');
   if ([...filter.options].some(option => option.value === type)) filter.value = type;
   function syncView() {
-    const terms = query.value.trim().split(/\s+/).filter(Boolean);
+    const searching = query.value.trim() || filter.value || topics.length;
     let matches = 0;
     for (const row of rows) {
       row.hidden = (filter.value && row.dataset.publicationType !== filter.value) || !publicationMatches(row, query.value, topics);
       if (!row.hidden) matches++;
     }
-    status.textContent = matches ? '' : terms.length ? 'No publications match your search.' : filter.value ? 'No publications of this type yet.' : '';
+    status.textContent = searching ? `${matches} ${matches === 1 ? 'result' : 'results'}` : '';
   }
 
   function select(index, remember) {
@@ -43,7 +44,7 @@
       if (position === index) dot.setAttribute('aria-current', 'true');
       else dot.removeAttribute('aria-current');
     });
-    slides.forEach((slide, position) => { slide.inert = mobile.matches && position !== index; });
+    slides.forEach((slide, position) => { slide.inert = carousel.matches && position !== index; });
     if (remember && slides[index]) {
       try { sessionStorage.setItem(key, slides[index].querySelector('a').getAttribute('href')); } catch {}
     }
@@ -70,8 +71,8 @@
   }
 
   function restoreView() {
-    if (controls) controls.hidden = !mobile.matches;
-    if (mobile.matches) requestAnimationFrame(() => showSlide(selected));
+    if (controls) controls.hidden = !carousel.matches;
+    if (carousel.matches) requestAnimationFrame(() => showSlide(selected));
     else select(selected, false);
   }
 
@@ -97,7 +98,7 @@
   });
   filterRows();
   track?.addEventListener('scroll', () => {
-    if (!mobile.matches) return;
+    if (!carousel.matches) return;
     cancelAnimationFrame(frame);
     frame = requestAnimationFrame(syncPagination);
   }, {passive: true});
@@ -116,7 +117,7 @@
   }
 
   window.addEventListener('pageshow', restoreView);
-  mobile.addEventListener('change', restoreView);
+  carousel.addEventListener('change', restoreView);
   restoreView();
 })();
 

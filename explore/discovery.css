@@ -174,8 +174,7 @@ html:has(.photo-caption[open]) {overflow:hidden}
 }
 .discovery #surprise:hover {background:#384e7b}
 @media(width < 700px) {
-  .desktop-card {display:none}
-  .mobile-card {display:block}
+  .result-list .publication-byline {display:flex}
   .discovery-card + .discovery-card {margin-top:1rem}
 }
 

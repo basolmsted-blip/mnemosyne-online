@@ -4,6 +4,7 @@ function publicationMatches(row, query, topics = []) {
     const tags = JSON.parse(row.dataset.topics || '[]').map(normalize);
     return topics.every(topic => tags.includes(normalize(topic)));
   }
-  const words = normalize(row.dataset.catalogueKeywords);
-  return normalize(query).trim().split(/\s+/).every(term => words.includes(term));
+  const tokenize = text => normalize(text).match(/[\p{L}\p{N}]+/gu) || [];
+  const words = tokenize(row.dataset.catalogueKeywords);
+  return tokenize(query).every(term => words.some(word => word.startsWith(term)));
 }

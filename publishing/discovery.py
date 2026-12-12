@@ -70,7 +70,7 @@ def build(manifests, homepage, destinations):
 </div>"""
     if quick:content+='<section class="quick"><header><h2>A LITTLE TIME TRAVEL</h2><p>Don’t have much time? There’s always room for a little curiosity.</p></header><div class="quick-list journal">'+''.join(discovery_card(m) for m in quick)+'<a href="../articles/index.html?type=quick-read#all-articles">Explore our Quick Reads <span class="inline-arrow" aria-hidden="true">→</span></a></div></section>'
     page=shell('Begin Exploring',content,'../',homepage,destinations,article={'accent':'#4d6393','description':'Discover the human past with Mnemosyne.'}, home_back=True)
-    page=page.replace('class="article-page"','class="article-page discovery"').replace('</head>','<link rel="stylesheet" href="../assets/publishing/catalogue.css"><link rel="stylesheet" href="../assets/publishing/articles.css"><link rel="stylesheet" href="discovery.css"><script defer src="../assets/publishing/publication-search.js"></script><script defer src="discovery.js"></script></head>')
+    page=page.replace('class="article-page"','class="article-page discovery"').replace('</head>','<link rel="stylesheet" href="../assets/publishing/catalogue.css"><link rel="stylesheet" href="../assets/publishing/articles.css"><link rel="stylesheet" href="discovery.css"><script defer src="../assets/publishing/publication-search.js?v=2"></script><script defer src="discovery.js"></script></head>')
     (ROOT/'explore/index.html').write_text(page)
     add_footer(config['copyright'])
 

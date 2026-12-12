@@ -13,7 +13,7 @@ def menu_button():
 
 def header_bar(prefix, back_target='index.html'):
     return f"""<div class="article-bar">
-      <a class="back" href="{prefix}{back_target}"><span aria-hidden="true">←</span> Back</a>
+      <a class="back" href="{prefix}{back_target}" aria-label="Back"><span class="back-chevron" aria-hidden="true"></span></a>
       <a class="brand" href="{prefix}index.html"><img alt="Mnemosyne home" src="{prefix}assets/publishing/wordmark.png"></a>
       {menu_button()}
     </div>
@@ -44,11 +44,11 @@ def shell(title, body, prefix, homepage, destinations, *, article=None, discover
     description = f'<meta name="description" content="{escape(article["description"])}">' if article else ''
     panel = f'<div class="mobile-menu" id="mobile-navigation" inert><nav aria-label="Site navigation" data-navigation>{nav}</nav></div>'
     banner_styles = (
-        f'<link rel="stylesheet" href="{assets}catalogue.css?v=6">'
+        f'<link rel="stylesheet" href="{assets}catalogue.css?v=11">'
         if discovery or (article and article.get('related')) else ''
     )
-    discovery_style = f'<link rel="stylesheet" href="{assets}articles.css?v=latest4">' if discovery and title == 'Articles' else ''
-    discovery_script = f'<script defer src="{assets}publication-search.js"></script><script defer src="{assets}catalogue.js?v=6"></script>' if discovery else ''
+    discovery_style = f'<link rel="stylesheet" href="{assets}articles.css?v=latest15">' if discovery and title == 'Articles' else ''
+    discovery_script = f'<script defer src="{assets}publication-search.js?v=2"></script><script defer src="{assets}catalogue.js?v=9"></script>' if discovery else ''
     return f'''<!doctype html>
 <html lang="en-US"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
@@ -57,7 +57,7 @@ def shell(title, body, prefix, homepage, destinations, *, article=None, discover
 <link rel="stylesheet" href="{assets}publishing.css?v=4">{banner_styles}{discovery_style}
 
 <script defer src="{assets}publishing.js?v=5"></script>{discovery_script}<link rel="icon" href="{prefix}favicon.svg?v=2" type="image/svg+xml" sizes="any">
-<link rel="icon" href="{prefix}favicon-dark.svg" type="image/svg+xml" sizes="any" media="(prefers-color-scheme: dark)"></head>
+<link rel="icon" href="{prefix}favicon-dark.svg" type="image/svg+xml" sizes="any" media="(prefers-color-scheme: dark)"><link rel="stylesheet" href="{prefix}assets/css/interface.css?v=5"></head>
 <body class="{kind}" style="--accent:{escape(accent)}"><header class="mast">{bar}
 {panel}</header>
 <main>{body}</main></body></html>
@@ -129,12 +129,20 @@ def catalogue(manifests):
     cards = ''.join(banner(meta, 'A', '../', heading='h3', indexed=True) for meta in manifests)
     lead = next((meta for meta in manifests if meta['type'] == 'Investigation'), None)
     latest_items = ([lead] + [meta for meta in manifests if meta is not lead] if lead else manifests)[:4]
-    slides = ''.join(
-        f'<li>{banner(meta, "C", "../", heading="h3", show_chevron=True)}</li>' for meta in latest_items)
+    def latest_card(meta):
+        return f'<li>{banner(meta, "C", "../", heading="h3", show_chevron=True)}</li>'
+
+    secondary = latest_items[1:] if lead else latest_items
+    slides = ''.join(latest_card(meta) for meta in secondary)
+    if lead:
+        if slides:
+            slides = (f'<li class="latest-secondary"><ul class="latest-secondary-track" '
+                      f'aria-label="More latest publications">{slides}</ul></li>')
+        slides = latest_card(lead) + slides
     dots = ''.join(
-        f'<li><button type="button" aria-label="{index + 1} of {min(4, len(manifests))}: {escape(meta["title"])}"'
+        f'<li><button type="button" aria-label="{escape(meta["title"])}"'
         f'{" aria-current=true" if index == 0 else ""}></button></li>'
-        for index, meta in enumerate(latest_items)) if len(manifests) > 1 else ''
+        for index, meta in enumerate(secondary)) if len(secondary) > 1 else ''
     pagination = ''
     if dots:
         def step(direction, label, path, disabled=''):
@@ -164,8 +172,8 @@ def catalogue(manifests):
         </select></label>
         <label>Sort by<select data-sort><option value="latest">Latest</option><option value="oldest">Oldest</option></select></label>
       </form>
-      <div class="catalogue-rows">{cards}</div>{empty}
       <p class="catalogue-empty" role="status"></p>
+      <div class="catalogue-rows">{cards}</div>{empty}
       <button type="button" data-clear hidden>Clear search</button>
     </section></div>'''
 
