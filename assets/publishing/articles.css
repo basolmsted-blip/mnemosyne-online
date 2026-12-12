@@ -49,6 +49,7 @@ main:has(.journal) { container-type: inline-size; }
   border-top: 1px solid var(--banner-rule);
 }
 .journal section + section { margin-top: clamp(2rem, 5vw, 4rem); }
+.journal #latest li { list-style: none; }
 .journal .latest-track { list-style: none; padding: 0; margin: 0; border-block: 1px solid var(--banner-rule); }
 .journal .latest-track .publication-banner { max-width: none; width: 100%; border: 0; }
 .journal :is(#latest, .mobile-card) .publication-link {
@@ -74,11 +75,13 @@ main:has(.journal) { container-type: inline-size; }
 .journal-tools input, .journal-tools select { width: 100%; max-width: none; margin-top: .2rem; padding: .45rem .7rem; border: 1px solid var(--rule); border-radius: 0; background: transparent; color: inherit; font: inherit; height: 2.6rem; }
 .journal [hidden] { display: none !important; }
 .journal [data-clear] { text-decoration: underline; text-underline-offset: .2em; }
-.journal .publication-description { line-height: 1.4; margin: .8em 0 0; }
+.journal .publication-description { font-size: .9375em; line-height: 1.4; margin: .8em 0 0; }
 @media (min-width: 700px) {
   .journal .latest-track { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 0 clamp(1.5rem,4vw,3.5rem); overflow: visible; }
-  .journal .latest-track > li { min-width: 0; padding-block: 1.25rem; }
-  .journal .latest-track > li:nth-child(n+3) { border-top: 1px solid var(--banner-rule); }
+  .journal .latest-secondary,
+  .journal .latest-secondary-track { display: contents; }
+  .journal :is(.latest-track, .latest-secondary-track) > li:not(.latest-secondary) { min-width: 0; padding-block: 1.25rem; }
+  .journal .latest-secondary-track > li:nth-child(n+2) { border-top: 1px solid var(--banner-rule); }
   .journal .latest-track[data-count="1"] { grid-template-columns: 1fr; }
   .journal .latest-track[data-count="1"] .publication-link { grid-template-columns: 45% minmax(0, 1fr) auto; gap: 1.5rem; }
   .journal #latest .latest-track[data-count="1"] .publication-art { grid-column: auto; }
@@ -105,7 +108,7 @@ main:has(.journal) { container-type: inline-size; }
   .journal #latest .latest-track[data-count="4"][data-lead-investigation="true"] .publication-copy { padding: 0; min-width: 0; }
   .journal #latest .latest-track[data-count="4"][data-lead-investigation="true"] .publication-title { margin-top: .2em; }
   .journal #latest .latest-track[data-count="4"][data-lead-investigation="true"] .publication-subtitle { margin-top: .3em; }
-  .journal #latest .latest-track[data-count="4"][data-lead-investigation="true"] > li ~ li {
+  .journal #latest .latest-track[data-count="4"][data-lead-investigation="true"] .latest-secondary-track > li {
     margin-left: clamp(20px, 2vw, 32px);
     padding-block: 23px;
     --vertical-title: var(--row-title);
@@ -113,14 +116,14 @@ main:has(.journal) { container-type: inline-size; }
     --vertical-byline: var(--row-byline);
     --vertical-classification: var(--row-classification);
   }
-  .journal #latest .latest-track[data-count="4"][data-lead-investigation="true"] > li ~ li .publication-link {
+  .journal #latest .latest-track[data-count="4"][data-lead-investigation="true"] .latest-secondary-track > li .publication-link {
     grid-template-columns: minmax(0, 1fr) clamp(124px, 10.25vw, 148px) auto;
     align-items: center;
     padding: 0;
     column-gap: 16px;
   }
-  .journal #latest .latest-track[data-count="4"][data-lead-investigation="true"] > li ~ li .publication-art { grid-column: 2; grid-row: 1; }
-  .journal #latest .latest-track[data-count="4"][data-lead-investigation="true"] > li ~ li .publication-art img { width: 100%; height: auto; max-height: 148px; }
+  .journal #latest .latest-track[data-count="4"][data-lead-investigation="true"] .latest-secondary-track > li .publication-art { grid-column: 2; grid-row: 1; }
+  .journal #latest .latest-track[data-count="4"][data-lead-investigation="true"] .latest-secondary-track > li .publication-art img { width: 100%; height: auto; max-height: 148px; }
 }
 @media (width < 700px) {
   .journal :is(.latest-track, .mobile-card) .publication-art img { height: clamp(11rem,52vw,16rem); }
@@ -157,4 +160,119 @@ main:has(.journal) { container-type: inline-size; }
 
 @media (min-width: 1001px) and (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
   .journal-heading { background-image: url("../images/articles/pottery-rocking.svg"); }
+}
+
+@media (width < 700px) {
+  .journal .journal-heading {
+    position: relative;
+    isolation: isolate;
+    aspect-ratio: auto;
+    height: clamp(10rem, 53cqw, 19rem);
+    background: none;
+    align-content: end;
+    justify-items: end;
+    padding: 0 clamp(1.75rem, 8cqw, 3.5rem) .2rem 0;
+    margin-bottom: .3rem;
+  }
+  .journal-heading::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: url("../images/articles/pottery-banner.png") 32% top / 288% auto no-repeat;
+  }
+  .journal .journal-heading h1 { font-size: clamp(2.65rem, 14.6cqw, 5.7rem); }
+  .journal-heading::after { content: none; }
+  .journal #latest-heading { margin-bottom: .25em; }
+
+  .journal .latest-track { display: block; overflow: visible; }
+  .journal .latest-secondary { list-style: none; border-top: 1px solid var(--banner-rule); }
+  .journal .latest-secondary-track {
+    display: flex;
+    overflow-x: auto;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    scrollbar-width: none;
+    scroll-snap-type: x mandatory;
+    overscroll-behavior-inline: contain;
+  }
+  .journal .latest-secondary-track > li {
+    flex: 0 0 79%;
+    min-width: 0;
+    scroll-snap-align: start;
+  }
+  .journal .latest-secondary-track > li + li { border-inline-start: 1px solid var(--banner-rule); }
+  .journal .latest-secondary-track > li:last-child { scroll-snap-align: end; }
+
+  .journal #latest .publication-link { grid-template-columns: minmax(0,1fr); }
+  .journal #latest .publication-chevron { display: none; }
+  .journal .latest-track[data-lead-investigation="true"] > :first-child .publication-art img {
+    height: clamp(12rem, 70vw, 22rem);
+    max-height: none;
+  }
+  .journal .latest-secondary-track .publication-banner {
+    --banner-title: clamp(1.6rem, 8.4vw, 2.5rem);
+    --banner-subtitle: clamp(1rem, 3.9vw, 1.25rem);
+    --banner-byline: .9rem;
+  }
+  .journal #latest .latest-secondary-track .publication-link {
+    position: relative;
+    isolation: isolate;
+    padding: .8rem .55rem;
+  }
+  .journal #latest .latest-secondary-track .publication-art {
+    position: absolute;
+    inset: .25rem 0;
+    z-index: -1;
+    opacity: .17;
+    pointer-events: none;
+  }
+  .journal #latest .latest-secondary-track .publication-art img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    max-height: none;
+    object-fit: contain;
+  }
+  .journal #all-articles {
+    --row-title: clamp(1.85rem, 11vw, 3.6rem);
+    --row-subtitle: clamp(1rem, 4.25vw, 1.4rem);
+    --row-byline: clamp(.95rem, 4.4vw, 1.25rem);
+    --row-classification: clamp(1.4rem, 6vw, 1.8rem);
+  }
+}
+
+@media (width < 700px) {
+  .journal #latest .latest-track > li:first-child .publication-link {
+    padding: .7rem .35rem 1rem;
+    row-gap: .45rem;
+    --banner-title: clamp(1.8rem, 8.8vw, 2.7rem);
+    --banner-subtitle: clamp(1.1rem, 4.65vw, 1.4rem);
+    --banner-byline: clamp(.95rem, 4.4vw, 1.2rem);
+  }
+
+  .journal .publication-byline::before { background-size: 4.5em 1px; margin-block: 1em .7em; }
+  .journal .publication-byline strong { color: #592727; }
+  .journal #all-articles .publication-copy { padding: 0 .35rem; }
+  .journal #all-articles .publication-title { margin-top: .52em; line-height: 1; }
+  .journal #all-articles .publication-subtitle { margin-top: .8em; }
+  .journal #all-articles .publication-art { inset: 8% 4% 10% 0; }
+  .journal #all-articles .publication-art img { width: 100%; }
+  .journal #all-articles .publication-link { padding-block: 5vw 9vw; }
+}
+
+@media (550px <= width <= 1000px) {
+  .journal .journal-heading {
+    aspect-ratio: auto;
+    height: clamp(12rem, 34cqw, 18rem);
+    align-content: end;
+    justify-items: center;
+    padding: 0 0 .9rem;
+    background: url("../images/articles/pottery-banner.png") center top / 155% auto no-repeat;
+  }
+  .journal .journal-heading::before { content: none; }
+  .journal .journal-heading::after { content: none; }
+  .journal .journal-heading h1 { font-size: clamp(3rem, 8.7cqw, 5rem); }
 }

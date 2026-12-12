@@ -220,14 +220,43 @@
     --banner-classification: 1.0625rem;
     --banner-byline: .9rem;
   }
-  .publication-banner:not(.publication-banner--C) .publication-link {
+  .publication-banner--B .publication-link {
     grid-template-columns: 26% minmax(0, 1fr) .85rem;
     padding-block: .65rem;
   }
-  .publication-banner:not(.publication-banner--C) .publication-art { padding-inline: .15rem .35rem; }
+  .publication-banner--B .publication-art { padding-inline: .15rem .35rem; }
   .publication-banner:not(.publication-banner--C) .publication-copy { padding-inline: .35rem .3rem; }
   .publication-banner:not(.publication-banner--C) .publication-byline::before { background-size: 2.25em 1px; }
 }
 @media (max-width: 360px) {
   .publication-banner--C { --vertical-title: 2.2rem; }
+}
+
+@media (width < 768px) {
+  .publication-banner--A .publication-link {
+    display: block;
+    padding-block: clamp(1.25rem, 5vw, 2rem);
+    position: relative;
+    isolation: isolate;
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .publication-banner--A .publication-art {
+    position: absolute;
+    inset: .25rem 0;
+    z-index: -1;
+    padding: 0;
+    pointer-events: none;
+    opacity: .17;
+  }
+  .publication-banner--A .publication-art img {
+    position: absolute;
+    inset: 0 0 0 auto;
+    width: 86%;
+    height: 100%;
+    max-width: none;
+    max-height: none;
+    object-fit: contain;
+    object-position: right center;
+  }
+  .publication-banner--A .publication-chevron { display: none; }
 }

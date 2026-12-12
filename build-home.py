@@ -2,7 +2,7 @@
 from pathlib import Path
 root = Path(__file__).resolve().parent
 page = (root/'explore/index.html').read_text().replace('../','').replace('"shuffle.png"','"explore/shuffle.png"').replace('"discovery.', '"explore/discovery.')
-page = page.replace('Begin Exploring | Mnemosyne','Mnemosyne').replace('assets/css/site-navigation.js','assets/css/landing.js?v=3').replace('</head>','<link rel="stylesheet" href="assets/css/landing.css?v=3"></head>')
+page = page.replace('Begin Exploring | Mnemosyne','Mnemosyne').replace('assets/css/site-navigation.js','assets/css/landing.js?v=3').replace('</head>','<link rel="stylesheet" href="assets/css/landing.css?v=4"></head>')
 page = page.replace('class="article-page discovery"', 'id="home" class="article-page discovery at-home"')
 page = page.replace('href="index.html"', 'href="#home"').replace('href="explore/index.html"', 'href="#explore"')
 page = page.replace('mnemosyne-logo-dark.webp','mnemosyne-logo-dark.png')

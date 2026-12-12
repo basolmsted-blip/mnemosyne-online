@@ -7,7 +7,7 @@
   const list = catalogue.querySelector('#all-articles');
   const rows = [...list.querySelectorAll('[data-catalogue-keywords]')];
   const status = list.querySelector('[role=status]');
-  const track = catalogue.querySelector('.latest-track');
+  const track = catalogue.querySelector('.latest-secondary-track') || catalogue.querySelector('.latest-track');
   const slides = track ? [...track.children] : [];
   const controls = catalogue.querySelector('.latest-controls');
   const dots = [...catalogue.querySelectorAll('.latest-pagination button')];
@@ -58,6 +58,10 @@
 
   function syncPagination() {
     if (!track.clientWidth || slides.length < 2) return;
+    if (track.scrollLeft >= track.scrollWidth - track.clientWidth - 1) {
+      select(slides.length - 1, true);
+      return;
+    }
     const left = track.getBoundingClientRect().left;
     const nearest = slides.reduce((best, slide, index) =>
       Math.abs(slide.getBoundingClientRect().left - left) <
