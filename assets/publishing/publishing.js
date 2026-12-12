@@ -2,6 +2,12 @@ const one = (selector, root = document) => root.querySelector(selector);
 const many = (selector, root = document) => [...root.querySelectorAll(selector)];
 const menu = one('#mobile-navigation');
 const toggles = many('.mast .menu-toggle');
+document.addEventListener('dragstart', event => {
+  if (event.target.closest('.publication-link, .questions .question img')) {
+    event.preventDefault();
+  }
+});
+
 const mobileNavigation = matchMedia('(max-width: 1000px)');
 
 function showMenu(open) {

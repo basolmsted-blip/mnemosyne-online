@@ -137,6 +137,15 @@ body > .mast .article-bar {
   border-radius:.42rem;
   text-decoration:none;
 }
+.mast .article-bar .back .back-chevron {
+  width:.52em;
+  height:.52em;
+  flex:none;
+  font-size:1em;
+  border-left:var(--mast-stroke) solid currentColor;
+  border-bottom:var(--mast-stroke) solid currentColor;
+  transform:rotate(45deg);
+}
 .mast .article-bar .menu-toggle {justify-self:end}
 .mast .article-bar .hamburger {width:clamp(.85rem,2.5vw,1.65rem);gap:7px}
 .mast :is(.back,.menu-toggle) {
@@ -260,3 +269,11 @@ body > .mast .institutional-mobile {display:none}
 }
 
 .article-page .entrance h1, .publication-title, .feature-copy h2 {font-weight:700}
+
+/* Keep the link clickable while suppressing native image actions on its artwork. */
+:is(.publication-art, .questions .question) img {
+  pointer-events:none;
+  -webkit-user-drag:none;
+  -webkit-touch-callout:none;
+  user-select:none;
+}

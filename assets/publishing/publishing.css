@@ -14,7 +14,7 @@
 @font-face {
   font-family: Sunday;
   src: url(fonts/sunday.otf) format('opentype');
-  font-display: swap;
+  font-display: block;
 }
 @font-face {
   font-family: 'Harlow Solid';

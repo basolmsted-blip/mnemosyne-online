@@ -1,425 +1,180 @@
 <!doctype html>
-<html lang="en-US">
-<head>
-<meta charset="utf-8">
-<base href="./">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mnemosyne — Archaeology</title><meta name="description" content="Explore archaeology, objects, and the human past.">
-<script>
-/* Add objects here; the renderer, history, labels and credits are data-driven.
-   Metadata checked 2026-11-09. Null fields are deliberately not guessed. */
-const AIC = 'Art Institute of Chicago';
-const CMA = 'Cleveland Museum of Art';
-const MET = 'The Metropolitan Museum of Art';
-const rockefeller = 'The Michael C. Rockefeller Memorial Collection, Bequest of Nelson A. Rockefeller, 1979';
-const release = {"navigation": [{"label": "Home", "href": "/", "ready": true}, {"label": "Explore", "href": "/explore/", "ready": true}, {"label": "Articles", "href": "/articles/", "ready": true}, {"label": "About", "href": "/about/", "ready": true}], "explore": {"ready": true, "href": "/explore/"}};
-const previewHref = href => location.protocol === 'file:' && href?.startsWith('/')
-  ? './' + href.slice(1) + (href.endsWith('/') ? 'index.html' : '')
-  : href;
-const navigation = release.navigation.map(item => ({label:item.label, href:item.ready ? previewHref(item.href) : null}));
-const exploreDestination = release.explore.ready ? previewHref(release.explore.href) : null;
-const imageAudit = {"1": {"width": 2631, "height": 2494, "bytes": 5821047, "transparent": true, "bounds": [0.172178, 0.157177, 0.648803, 0.689254]}, "2": {"width": 1906, "height": 2497, "bytes": 3117068, "transparent": true, "bounds": [0.256034, 0.196235, 0.497901, 0.669203]}, "3": {"width": 1778, "height": 2253, "bytes": 3036844, "transparent": true, "bounds": [0.151856, 0.1336, 0.685602, 0.731469]}, "4": {"width": 2075, "height": 2559, "bytes": 2492225, "transparent": true, "bounds": [0.344578, 0.164908, 0.316627, 0.650254]}, "5": {"width": 1459, "height": 2381, "bytes": 3440441, "transparent": true, "bounds": [0.220014, 0.128517, 0.548321, 0.747165]}, "6": {"width": 2847, "height": 2863, "bytes": 4604625, "transparent": true, "bounds": [0.303477, 0.235417, 0.384967, 0.60007]}, "7": {"width": 1606, "height": 2009, "bytes": 2595081, "transparent": true, "bounds": [0.282067, 0.069189, 0.465131, 0.868591]}, "8": {"width": 3634, "height": 2303, "bytes": 9780076, "transparent": true, "bounds": [0.098514, 0.212766, 0.787837, 0.584021]}, "9": {"width": 1400, "height": 2375, "bytes": 1999015, "transparent": true, "bounds": [0.302143, 0.109053, 0.38, 0.784842]}, "10": {"width": 2159, "height": 2325, "bytes": 8795596, "transparent": true, "bounds": [0.088467, 0.084731, 0.834646, 0.750968]}};
-Object.assign(imageAudit, {"11": {"width": 2000, "height": 2000, "bounds": [0.289, 0.1535, 0.41, 0.6815]}, "12": {"width": 1656, "height": 2000, "bounds": [0.094807, 0.158, 0.809783, 0.6235]}, "13": {"width": 1500, "height": 2000, "bounds": [0.216667, 0.1435, 0.51, 0.7335]}, "14": {"width": 1784, "height": 2000, "bounds": [0.202915, 0.211, 0.57343, 0.5715]}, "15": {"width": 2000, "height": 1601, "bounds": [0.1835, 0.09619, 0.6335, 0.793879]}});
-const records = [
-  {id:'charger',file:1,title:'Charger',maker:'Talavera de la Reina Potteries',culture:'Spain',date:'1600–1699',material:'Tin-glazed earthenware',dimensions:'5.8 × 26.7 × 26.7 cm',museum:AIC,accession:'1895.152',
-    source:'https://www.artic.edu/artworks/1605/charger',credit:'Gift of Mrs. F. H. Gardner through the Antiquarian Society',rights:'Public domain',rightsVerified:false,rightsBasis:'owner-supplied',
-    note:"A charger is a large, shallow serving dish. On this tin-glazed example from Talavera, a painted dog fills the center and branches decorate the broad rim.",scale:1.12,
-    metadataNote:'Metadata and public-domain designation supplied by project owner.'},
-  {id:'horned-male',file:2,desktopScale:1.1,mobileScale:1.07,dimensions:'41.5 × 24.9 × 24.7 cm',title:'“Horned” Male',culture:'West Mexico · Colima, Comala style',date:'100 BCE–300 CE',material:'Earthenware with colored slips, black burial deposits',museum:CMA,accession:'1991.20',
-    source:'https://www.clevelandart.org/art/1991.20',credit:'Fiftieth anniversary gift of the Womens Council in honor of the Museum’s Seventy-fifth anniversary',rights:'CC0',rightsVerified:true,
-    note:"This seated earthenware figure from western Mexico rests both hands on its legs. The pointed object strapped to its forehead may represent the tip of a conch shell.",scale:1},
-  {id:'bodhisattva',file:3,desktopScale:1.1,mobileScale:1.07,dimensions:'61 × 43.2 × 32.3 cm',title:'Seated Bodhisattva',culture:'Japan · Nara period',date:'8th century',material:'Wood core, dry lacquer, traces of gold leaf',museum:AIC,accession:'1962.356',
-    source:'https://www.artic.edu/artworks/111380/seated-bodhisattva',credit:'Kate S. Buckingham Endowment',rights:'Public domain',rightsVerified:true,
-    verificationSource:'https://api.artic.edu/api/v1/artworks/111380',
-    note:"A Buddhist bodhisattva sits facing forward and raises both hands in a gesture of reassurance. The sculptor built up the figure in lacquer over a wooden core, and traces of gold leaf survive.",scale:1},
-  {id:'userkaf',file:4,desktopScale:1.18,mobileScale:1.04,overlapMenu:true,dimensions:'Overall: 6.5 × 7.2 cm; face: 4.8 × 4.8 cm',title:'Head of King Userkaf',culture:'Egypt · Old Kingdom, Dynasty 5',date:'c. 2454–2447 BCE',material:'Painted limestone',museum:CMA,accession:'1979.2',
-    source:'https://www.clevelandart.org/art/1979.2',credit:'Leonard C. Hanna Jr. Fund',rights:'CC0',rightsVerified:true,
-    note:"This limestone head portrays the Egyptian king Userkaf in a tall crown and false beard. Traces of paint survive on the stone. The head may once have formed part of a larger group.",scale:.96},
-  {id:'tekoteko',file:5,desktopScale:1.18,mobileScale:1.04,overlapMenu:true,maker:'Māori artist',dimensions:'66 × 28.6 × 8.3 cm',title:'Tekoteko (gable figure)',culture:'Māori · Te Arawa, Aotearoa New Zealand',date:'1820s',material:'Wood, paint',museum:MET,accession:'1979.206.1437',
-    source:'https://www.metmuseum.org/art/collection/search/313626',credit:rockefeller,rights:'Public domain',rightsVerified:true,
-    note:"This carved Māori figure once adorned the gable of a building. It represents an ancestor, and traces of the original paint survive on the wood.",scale:1.03},
-  {id:'sacrificer',file:6,dimensions:'10.8 × 7 × 7.5 cm',title:'Sacrificer Container',culture:'Central Andes · Wari style',date:'770–890 CE (radiocarbon date, 95% probability)',material:'Wood and cinnabar',museum:CMA,accession:'2007.193',
-    source:'https://www.clevelandart.org/art/2007.193',credit:'John L. Severance Fund',rights:'CC0',rightsVerified:true,
-    note:"A feline-headed figure crouches over a person held in its lap. An opening in the top of the headdress makes the carving a vessel, and traces of red cinnabar remain in the recesses.",scale:.98},
-  {id:'nikare',file:7,desktopScale:1.1,mobileScale:1.07,dimensions:'57 × 22.5 × 32.5 cm',title:'Nikare with his Wife and Daughter',culture:'Egypt · Old Kingdom, Dynasty 5',date:'c. 2420–2389 BCE or later',material:'Limestone, paint',museum:MET,accession:'52.19',
-    source:'https://www.metmuseum.org/art/collection/search/543901',credit:'Rogers Fund, 1952',rights:'Public domain',rightsVerified:true,
-    note:"Three figures share a single stone block. The Egyptian official Nikare sits with his wife, Khuennub, and their daughter, Khuennebti.",scale:1},
-  {id:'attendants',file:8,desktopScale:1.42,mobileScale:1.22,dimensions:'24.1 × 53.5 cm',title:'Attendants in a Procession',culture:'Egypt · New Kingdom, Amarna Period',date:'c. 1347–1330 BCE',material:'Limestone, paint',museum:MET,accession:'1985.328.13',
-    source:'https://www.metmuseum.org/art/collection/search/544060',credit:'Gift of Norbert Schimmel, 1985',rights:'Public domain',rightsVerified:true,
-    note:"This fragment of painted limestone relief shows attendants walking in a procession. The curving lines below the figures may be reins from a royal chariot.",scale:1},
-  {id:'gwandusu',file:9,noteMaterial:'Wood, applied organic materials',desktopScale:1.18,mobileScale:1.04,overlapMenu:true,maker:'Bamana numu (blacksmith)',dimensions:'122.6 × 32.4 × 33.7 cm',title:'Gwandusu',culture:'Bamana peoples · Bougouni region, Mali',date:'15th–17th century',material:'Wood (Cordyla africana or Lonchocarpus), applied organic materials',museum:MET,accession:'1979.206.121',
-    source:'https://www.metmuseum.org/art/collection/search/312336',credit:rockefeller,rights:'Public domain',rightsVerified:true,
-    note:"A Bamana blacksmith carved this seated mother and child in wood. The woman wears a hat hung with amulets and carries a knife strapped to her arm. Figures like this were displayed in ceremonies associated with motherhood and fertility.",scale:1.03},
-  {id:'triptych',file:10,dimensions:'67 × 74 cm',rightsBasis:'secondary-record',metadataNote:'Museum page/API unavailable; metadata and CC0 image designation corroborated through the linked Commons record. Confirm against museum record before publication.',title:'Triptych Icon',culture:'Ethiopia',date:'1682–1706',material:'Tempera on linen, mounted on wood and bound with cord',museum:AIC,accession:'2006.11',
-    source:'https://www.artic.edu/artworks/185651/triptych',credit:'Director’s Fund',rights:'CC0 (museum image reproduced on Wikimedia Commons)',rightsVerified:true,
-    verificationSource:'https://commons.wikimedia.org/wiki/File:2006.11_-_Triptych_Icon.jpg',
-    note:"Three wooden panels carry Christian devotional paintings on linen. The Virgin and Child appear in the center, flanked by sacred figures on the folding wings.",scale:1.06},
-  {"id": "campanian-amphora", "file": 11, "title": "Terracotta neck-amphora (jar)", "culture": "South Italy · Campanian Greek", "date": "5th century BCE", "material": "Black-figure terracotta", "museum": "The Metropolitan Museum of Art", "accession": "06.1021.43", "source": "https://www.metmuseum.org/art/collection/search/247215", "credit": "Rogers Fund, 1906", "note": "This narrow-necked jar has two handles and figures painted in black against the clay. One side shows a seated figure beside a burning altar, and the other shows a reclining satyr.", "rights": "Public domain", "rightsVerified": true, "scale": 1},
-  {"id": "nishapur-bowl", "file": 12, "title": "Bowl with Inscription, “Sovereignty is God’s”", "culture": "Iran · Excavated at Nishapur", "date": "Late 9th–early 10th century", "material": "Earthenware with white slip, black slip decoration, and transparent glaze", "museum": "The Metropolitan Museum of Art", "accession": "38.40.118", "source": "https://www.metmuseum.org/art/collection/search/449330", "credit": "Rogers Fund, 1938", "note": "Black Arabic lettering curves around the pale interior of this glazed bowl from Nishapur. The inscription reads ‘Sovereignty is God’s’, with the tall letters pointing toward the center.", "rights": "Public domain", "rightsVerified": true, "scale": 1},
-  {"id": "greek-ivory", "file": 13, "title": "Ivory decorative plaque", "culture": "Greek · Archaic period", "date": "Second half of the 7th century BCE", "material": "Ivory", "museum": "The Metropolitan Museum of Art", "accession": "17.190.73", "source": "https://www.metmuseum.org/art/collection/search/249186", "credit": "Gift of J. Pierpont Morgan, 1917", "note": "Two women stand side by side on this small carved ivory plaque. The Met identifies them as the daughters of King Proitos, who refused to recognize Dionysos as a god.", "rights": "Public domain", "rightsVerified": true, "scale": 1},
-  {"id": "magdeburg-plaque", "file": 14, "title": "Plaque with Christ Receiving Magdeburg Cathedral from Emperor Otto I", "culture": "Ottonian · Probably made in Milan", "date": "c. 962–968", "material": "Elephant ivory", "museum": "The Metropolitan Museum of Art", "accession": "41.100.157", "source": "https://www.metmuseum.org/art/collection/search/467730", "credit": "Gift of George Blumenthal, 1941", "note": "This openwork ivory relief shows Emperor Otto I presenting a model of Magdeburg Cathedral to Christ. The carver cut openings through the checkerboard background.", "rights": "Public domain", "rightsVerified": true, "scale": 1},
-  {"id": "veracruz-disk", "file": 15, "title": "Disk", "culture": "Mexico · Classic Veracruz", "date": "600–900 CE", "material": "Slate and cinnabar", "museum": "The Metropolitan Museum of Art", "accession": "00.5.991", "source": "https://www.metmuseum.org/art/collection/search/307734", "credit": "Museum Purchase, 1900", "note": "This carved slate disk shows a young man in profile within a border of scrolls. It has a hole near the top and may once have served as the backing for a mirror.", "rights": "Public domain", "rightsVerified": true, "scale": 1}
-];
-const artifacts = records.map(record => ({
-  maker: null, dimensions: null, desktopScale: 1, mobileScale: 1, annotationSide: 'auto',
-  rightsBasis: record.rightsVerified ? 'museum-record' : 'review-required',
-  position: {x:'0px',y:'0px'},
-  requiredAttribution: '',
-  imageCredit: record.museum,
-  image: new URL(`../images/homepage/homepage-item-${record.file}.webp`, new URL('assets/js/homepage.js', document.baseURI).href).href,
-  ...record,
-  intrinsic: imageAudit[record.file],
-  bounds: imageAudit[record.file].bounds,
-}));
+<html lang="en-US"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Mnemosyne</title><meta name="description" content="Discover the human past with Mnemosyne.">
+<link rel="stylesheet" href="assets/css/homepage.css">
+<link rel="preload" href="assets/publishing/fonts/sunday.otf" as="font" type="font/otf" crossorigin>
+<link rel="stylesheet" href="assets/publishing/publishing.css?v=5">
 
-function chooseArtifact(records, history = [], random = Math.random) {
-  if (!records.length) throw new Error('No homepage artifacts registered');
-  const valid = new Set(records.map(item => item.id));
-  const recent = Array.isArray(history) ? history.filter(id => valid.has(id)).slice(-(Math.min(2, records.length - 1))) : [];
-  const candidates = records.filter(item => !recent.includes(item.id));
-  return candidates[Math.min(candidates.length - 1, Math.floor(random() * candidates.length))] || records[0];
-}
-function readHistory(storage) {
-  try { const value = JSON.parse(storage.getItem('mnemosyne.home.recent') || '[]'); return Array.isArray(value) ? value.filter(id => typeof id === 'string').slice(-2) : []; } catch { return []; }
-}
-
-let upcomingArtifact = chooseArtifact(artifacts, readHistorySafe());
-function readHistorySafe() { try { return readHistory(localStorage); } catch { return []; } }
-const firstImage = document.createElement('link');
-firstImage.rel = 'preload'; firstImage.as = 'image'; firstImage.fetchPriority = 'high';
-firstImage.href = upcomingArtifact.image;
-document.head.append(firstImage);
-</script>
-<link rel="stylesheet" href="assets/css/homepage.css?v=dfaaef977d">
-<link rel="stylesheet" href="assets/css/catalogue-card.css?v=0e6102aafc">
-<link rel="preload" href="assets/images/homepage/mnemosyne-typography.webp" as="image">
-<link rel="icon" href="favicon.svg?v=2" type="image/svg+xml" sizes="any">
-<link rel="icon" href="favicon-dark.svg" type="image/svg+xml" sizes="any" media="(prefers-color-scheme: dark)"><link rel="stylesheet" href="assets/publishing/site-footer.css"><link rel="stylesheet" href="assets/css/interface.css?v=3"><script defer src="assets/css/site-navigation.js"></script></head>
-<body class="gallery-home">
-<a class="skip-link" href="#main-content">Skip to the object</a>
-<header class="mast gallery-header"><div class="article-bar">
-      <a class="back" href="index.html"><span aria-hidden="true">←</span> Back</a>
-      <a class="brand" href="index.html"><img alt="Mnemosyne home" src="assets/publishing/wordmark.png"></a>
+<script defer src="assets/publishing/publishing.js?v=5"></script><link rel="icon" href="favicon.svg?v=2" type="image/svg+xml" sizes="any">
+<link rel="icon" href="favicon-dark.svg" type="image/svg+xml" sizes="any" media="(prefers-color-scheme: dark)"><link rel="stylesheet" href="assets/publishing/catalogue.css"><link rel="stylesheet" href="assets/publishing/articles.css"><link rel="stylesheet" href="explore/discovery.css"><script defer src="assets/publishing/publication-search.js"></script><script defer src="explore/discovery.js"></script><link rel="stylesheet" href="assets/publishing/site-footer.css?v=2"><link rel="stylesheet" href="assets/css/interface.css?v=4"><script defer src="assets/css/landing.js?v=3"></script><link rel="stylesheet" href="assets/css/landing.css?v=3"></head>
+<body id="home" class="article-page discovery at-home" style="--accent:#4d6393"><header class="mast"><div class="article-bar">
+<a class="home-icon" href="#home"><img src="assets/images/homepage/mnemosyne-logo-dark.png" alt="Mnemosyne home"></a>
+      <a class="back" href="#home"><span class="back-chevron" aria-hidden="true"></span> Back</a>
+      <a class="brand" href="#home"><span class="wordmark"><img src="assets/images/homepage/mnemosyne-official-logo.png" alt="Mnemosyne"></span></a>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-navigation">MENU <span class="hamburger" aria-hidden="true"><i></i><i></i><i></i></span></button>
     </div>
     <div class="gallery-header institutional-mobile">
-      <a class="gallery-logo" href="index.html" aria-label="Mnemosyne home"><img src="assets/images/homepage/mnemosyne-logo-dark.webp" width="1491" height="1241" alt=""></a>
+      <a class="gallery-logo" href="#home" aria-label="Mnemosyne home"><img src="assets/images/homepage/mnemosyne-logo-dark.png" width="1491" height="1241" alt=""></a>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-navigation">MENU <span class="hamburger" aria-hidden="true"><i></i><i></i><i></i></span></button>
-    </div><div class="mobile-menu" id="mobile-navigation" inert><nav aria-label="Site navigation" data-navigation></nav></div></header>
-<main id="main-content" tabindex="-1">
-  <section class="gallery-hero" aria-label="An object from the collection">
-    <div class="wordmark-band wordmark-band--upper" aria-hidden="true"><div class="wordmark-track"><img src="assets/images/homepage/mnemosyne-typography.webp" alt=""><img src="assets/images/homepage/mnemosyne-typography.webp" alt=""></div></div>
-    <div class="wordmark-band wordmark-band--lower" aria-hidden="true"><div class="wordmark-track"><img src="assets/images/homepage/mnemosyne-typography.webp" alt=""><img src="assets/images/homepage/mnemosyne-typography.webp" alt=""></div></div>
-    <div class="artifact-stage">
-      <img class="artifact-image" alt="" fetchpriority="high" decoding="async">
-      <button class="artifact-target" type="button" aria-label="Discover this object"></button>
-      <h1 class="foreground-wordmark"><img src="assets/images/homepage/mnemosyne-typography.webp" width="4225" height="769" alt="Mnemosyne"></h1>
-      <aside class="curator-note" role="note" id="curator-note" hidden></aside>
     </div>
-    <button class="discover-button" type="button">Discover object</button>
-    <button class="new-item-button" type="button">View new item</button>
-    <button class="explore-button" type="button" >BEGIN EXPLORING <span class="chevron" aria-hidden="true"></span></button>
-  </section>
-  <footer class="gallery-credits"><p data-object-credit></p></footer>
-  <p class="sr-only" role="status" id="gallery-status"></p>
-  <noscript><p class="no-script">Enable JavaScript to discover the collection’s objects.</p></noscript>
-</main>
-<dialog class="object-dialog" aria-labelledby="object-title">
-  <button class="dialog-close" type="button" aria-label="Close object details" autofocus>×</button>
-  <p class="catalogue-heading">Mnemosyne · Object catalog</p>
-  <p class="object-culture"></p>
-  <h2 id="object-title"></h2>
-  <p class="object-metadata"></p>
-  <p class="object-annotation"></p>
-  <footer class="catalogue-footer"><div><p class="catalogue-label">Collection</p><p class="object-museum"></p><p class="object-accession"></p></div>
-  <a class="object-source" target="_blank" rel="noopener">Object details</a></footer>
-</dialog>
+<div class="mobile-menu" id="mobile-navigation" inert><nav aria-label="Site navigation" data-navigation><a href="#home">Home</a><a href="#explore">Explore</a><a href="articles/index.html">Articles</a><a href="about/index.html">About</a></nav></div></header>
+<section class="landing" aria-label="Mnemosyne">
+<div><span class="wordmark"><img src="assets/images/homepage/mnemosyne-official-logo.png" alt="Mnemosyne"></span>
+<a class="begin" href="#explore">Begin exploring <svg class="chevron" viewBox="0 0 36 20" aria-hidden="true"><path d="M1 1L18 18L35 1" stroke="currentColor" stroke-width="2" fill="none"/></svg></a>
+</div></section>
+<main id="explore" tabindex="-1"><div class="showcase"><section class="feature" aria-label="In the Absence of Amelia" >
+<picture><source media="(min-width:1200px)" srcset="articles/inv002nov2026/INV002NOV2026-feat-image-desktop.jpg"><source media="(min-width:700px)" srcset="articles/inv002nov2026/INV002NOV2026-feat-image-narrow.jpg"><img src="articles/inv002nov2026/INV002NOV2026-feat-image-mobile.jpg" srcset="articles/inv002nov2026/INV002NOV2026-feat-image-mobile.jpg 834w, articles/inv002nov2026/INV002NOV2026-feat-image-square.jpg 1585w" sizes="100vw" alt="Satellite view of Nikumaroro, showing a narrow ring of densely vegetated coral land enclosing a turquoise lagoon, surrounded by an immense expanse of deep-blue Pacific Ocean." fetchpriority="high"></picture>
+<div class="feature-copy"><span>Investigation</span><h2>In the Absence of Amelia</h2><em>Inside the ninety year search for the Electra</em><p>For nearly ninety years, researchers have searched the Pacific for Amelia Earhart and Fred Noonan. From forgotten human remains to the depths of the ocean, we investigate what they have discovered, what they have ruled out, and what remains unknown.</p><a href="articles/inv002nov2026/index.html">Read the investigation <span class="inline-arrow" aria-hidden="true">→</span></a></div>
+<button type="button" class="info-button" aria-label="Photograph information" aria-haspopup="dialog" aria-controls="caption-0"><span aria-hidden="true">i</span></button>
+<dialog class="photo-caption" id="caption-0" aria-label="Photograph information"><button type="button" class="caption-close" aria-label="Close photograph information" autofocus>×</button><p class="caption-text">Nikumaroro, a remote coral atoll in the central Pacific Ocean, photographed by the Landsat 8 satellite on July 28, 2014.</p><div class="photo-sources"><p class="source">Source: Stevens, Joshua. “Nikumaroro Atoll.” NASA Earth Observatory. Satellite imagery acquired July 28, 2014, using the Operational Land Imager (OLI) aboard Landsat 8, with data provided by the U.S. Geological Survey. <a href="https://science.nasa.gov/earth/earth-observatory/nikumaroro-atoll-91889/">Original publication</a></p><p class="source">Public domain in the United States (PD-NASA). Reproduction and adaptation permitted. Use must not imply NASA’s endorsement of Mnemosyne.</p><p class="source">The surrounding ocean has been digitally extended for this presentation.</p></div></dialog>
+</section></div><aside class="attribution"><span >NASA Earth Observatory / Joshua Stevens / USGS — Public Domain</span></aside><h1 class="explore-title">EXPLORE</h1><div class="questions"><article class="question" style="--accent:#4d6393"><img loading="lazy" src="articles/inv002nov2026/INV002NOV2026-thumbnail.png" alt=""><div><h2>Could a mysterious object discovered from space finally explain Amelia Earhart&#x27;s disappearance?</h2><p>An unusual shape in the shallows of a remote Pacific island caught the attention of researchers. Discover what archaeologists found when they went to investigate.</p><a href="articles/inv002nov2026/index.html">Read <em>In the Absence of Amelia</em> <svg class="question-arrow" viewBox="0 0 22 12" aria-hidden="true"><path d="M1 6h18m-5-4 5 4-5 4"/></svg></a></div></article><article class="question" style="--accent:#824444"><img loading="lazy" src="articles/art004nov2026/ART004NOV2026-thumbnail.png" alt=""><div><h2>Can we hear a religious ceremony from 3,000 years ago?</h2><p>Deep beneath an ancient Peruvian temple, archaeologists are discovering what its surviving instruments and stone passages can tell us about the sounds of the past.</p><a href="articles/art004nov2026/index.html">Read <em>The Songs of Chavín</em> <svg class="question-arrow" viewBox="0 0 22 12" aria-hidden="true"><path d="M1 6h18m-5-4 5 4-5 4"/></svg></a></div></article><article class="question" style="--accent:#824444"><img loading="lazy" src="articles/ess002nov2026/thumbnail.png" alt=""><div><h2>Did humans drive California&#x27;s pygmy mammoths to extinction?</h2><p>Around 13,000 years ago, humans and pygmy mammoths may have shared an island off California&#x27;s coast. What does the archaeological evidence reveal about their disappearance?</p><a href="articles/ess002nov2026/index.html">Read <em>The Last Crossing</em> <svg class="question-arrow" viewBox="0 0 22 12" aria-hidden="true"><path d="M1 6h18m-5-4 5 4-5 4"/></svg></a></div></article></div><section class="discovery-search"><h2>What are you curious about?</h2><p><em>A place, a people, a belief, an idea...</em></p><div class="searchbox"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></svg><input data-catalogue-search type="search" aria-label="Search the human past" placeholder="Search the human past..."><button type="button" data-search-clear aria-label="Clear search" hidden>×</button></div><div id="topic-picker"><p class="topic-prompt"><strong>Not sure where to begin?</strong><em>Select one or more topics</em></p><div class="filters"><button type="button" data-topic="Africa" aria-pressed="false">Africa</button><button type="button" data-topic="African Archaeology" aria-pressed="false">African Archaeology</button><button type="button" data-topic="Ancient Rome" aria-pressed="false">Ancient Rome</button><button type="button" data-topic="Archaeoacoustics" aria-pressed="false">Archaeoacoustics</button><button type="button" data-topic="Archaeology of the Americas" aria-pressed="false">Archaeology of the Americas</button><button type="button" data-topic="Aviation archaeology" aria-pressed="false">Aviation archaeology</button><button type="button" data-topic="Classical Archaeology" aria-pressed="false">Classical Archaeology</button><button type="button" data-topic="Ethnography" aria-pressed="false">Ethnography</button><button type="button" data-topic="Europe" aria-pressed="false">Europe</button><button type="button" data-topic="Forensic anthropology" aria-pressed="false">Forensic anthropology</button><button type="button" data-topic="Historical archaeology" aria-pressed="false">Historical archaeology</button><button type="button" data-topic="Ice Age" aria-pressed="false">Ice Age</button><button type="button" data-topic="Magic" aria-pressed="false">Magic</button><button type="button" data-topic="Maritime archaeology" aria-pressed="false">Maritime archaeology</button><button type="button" data-topic="Medieval Archaeology" aria-pressed="false">Medieval Archaeology</button><button type="button" data-topic="Middle Ages" aria-pressed="false">Middle Ages</button><button type="button" data-topic="North America" aria-pressed="false">North America</button><button type="button" data-topic="Pacific" aria-pressed="false">Pacific</button><button type="button" data-topic="Peopling of the Americas" aria-pressed="false">Peopling of the Americas</button><button type="button" data-topic="Religion" aria-pressed="false">Religion</button><button type="button" data-topic="South America" aria-pressed="false">South America</button><button type="button" data-topic="Underwater archaeology" aria-pressed="false">Underwater archaeology</button><button type="button" data-topic="Zooarchaeology" aria-pressed="false">Zooarchaeology</button></div></div><div id="results" hidden><div class="results-head"><span role="status"></span><button data-clear>Clear</button></div><div class="result-list journal"><div class="discovery-card" data-topics="[&quot;Maritime archaeology&quot;, &quot;Underwater archaeology&quot;, &quot;Historical archaeology&quot;, &quot;Forensic anthropology&quot;, &quot;Aviation archaeology&quot;, &quot;Pacific&quot;]" data-publication-type="investigation" data-catalogue-keywords="In the Absence of Amelia Inside the ninety year search for the Electra For nearly ninety years, researchers have searched the Pacific for Amelia Earhart and Fred Noonan. From forgotten human remains to the depths of the ocean, we investigate what they have discovered, what they have ruled out, and what remains unknown. Sebastian Olmsted Investigation  Amelia Earhart Aviation Forensic anthropology Bioarchaeology Pacific Exploration Mystery Fred Noonan Lockheed Electra Disappearance(s) Maritime archaeology Underwater archaeology Kiribati New Guinea Fiji Technology Oceanography Ocean(s) 20th (twentieth) century Deep sea exploration Taraia Nikumaroro United States Navy Rescue Salvage"><div class="desktop-card"><article class="publication-banner publication-banner--A" style="--accent:#4d6393">
+<a class="publication-link" href="articles/inv002nov2026/index.html">
+  <span class="publication-art"><img src="articles/inv002nov2026/INV002NOV2026-thumbnail.png" alt="" width="887" height="962"></span>
+  <div class="publication-copy">
+    <span class="classification">Investigation</span>
+    <h3 class="publication-title">In the Absence of Amelia</h3>
+    <p class="publication-subtitle">Inside the ninety year search for the Electra</p><p class="publication-byline"><strong>Sebastian Olmsted</strong>
+      <span aria-hidden="true">·</span><span>December 2026</span></p>
 
+  </div><svg class="publication-chevron" viewBox="0 0 16 24" aria-hidden="true"><path d="m4 3 8 9-8 9"/></svg>
+</a></article></div><div class="mobile-card"><article class="publication-banner publication-banner--C" style="--accent:#4d6393">
+<a class="publication-link" href="articles/inv002nov2026/index.html">
+  <span class="publication-art"><img src="articles/inv002nov2026/INV002NOV2026-thumbnail.png" alt="" width="887" height="962"></span>
+  <div class="publication-copy">
+    <span class="classification">Investigation</span>
+    <h3 class="publication-title">In the Absence of Amelia</h3>
+    <p class="publication-subtitle">Inside the ninety year search for the Electra</p><p class="publication-byline"><strong>Sebastian Olmsted</strong>
+      <span aria-hidden="true">·</span><span>December 2026</span></p>
 
+  </div><svg class="publication-chevron" viewBox="0 0 16 24" aria-hidden="true"><path d="m4 3 8 9-8 9"/></svg>
+</a></article></div></div><div class="discovery-card" data-topics="[&quot;Africa&quot;, &quot;African Archaeology&quot;, &quot;Ethnography&quot;]" data-publication-type="article" data-catalogue-keywords="As the Wind Nyikang and the kingdom of the Shilluk  Sebastian Olmsted Article  Shilluk Nyikang Africa Kingship Sudan South Sudan Nile Sacred kingship Anthropology Ceremony"><div class="desktop-card"><article class="publication-banner publication-banner--A" style="--accent:#592727">
+<a class="publication-link" href="articles/art002dec2026/index.html">
+  <span class="publication-art"><img src="articles/art002dec2026/ART002DEC2026-thumbnail.png" alt="" width="873" height="847"></span>
+  <div class="publication-copy">
+    <span class="classification">Article</span>
+    <h3 class="publication-title">As the Wind</h3>
+    <p class="publication-subtitle">Nyikang and the kingdom of the Shilluk</p><p class="publication-byline"><strong>Sebastian Olmsted</strong>
+      <span aria-hidden="true">·</span><span>December 2026</span></p>
 
-<script>
-(()=>{
-// Same filtered, pressure-modulated noise synthesis as exhibition-player.js.
-// Isolated here so the homepage does not initialize exhibition navigation/audio.
-function installNotes(wall,playWriting,stopWriting){
-  const note=document.createElement('aside');note.className='exhibition-note';note.hidden=true;note.id='exhibition-object-note';note.setAttribute('role','note');
-  wall.append(note);
-  const links=[...wall.querySelectorAll('.artifact')];
-  const reduced=matchMedia('(prefers-reduced-motion: reduce)');
-  const heading=wall.querySelector('h1');
-  const defaultHeading=heading.textContent;
-  let selected=null;
-  const navigation=document.createElement('div');navigation.className='exhibition-navigate';navigation.hidden=true;wall.append(navigation);
-  const silhouettes=new Map();
-  function pixels(link){
-    if(silhouettes.has(link))return silhouettes.get(link);
-    const image=link.querySelector('.artifact__image');
-    if(!image.complete||!image.naturalWidth)return [];
-    const canvas=document.createElement('canvas');canvas.width=96;canvas.height=96;
-    const ctx=canvas.getContext('2d',{willReadFrequently:true});ctx.drawImage(image,0,0,96,96);
-    const data=ctx.getImageData(0,0,96,96).data,points=[];
-    for(let y=0;y<96;y+=2)for(let x=0;x<96;x+=2)if(data[(y*96+x)*4+3]>60)points.push({x:(x+.5)/96,y:(y+.5)/96});
-    silhouettes.set(link,points);return points;
-  }
-  function visiblePoints(link){
-    const box=link.getBoundingClientRect(),image=link.querySelector('.artifact__image');
-    const scale=Math.min(link.clientWidth/image.naturalWidth,link.clientHeight/image.naturalHeight);
-    const angle=(parseFloat(getComputedStyle(link).getPropertyValue('--object-tilt'))||0)*Math.PI/180;
-    const iw=image.naturalWidth*scale,ih=image.naturalHeight*scale;
-    const cx=box.left+box.width/2,cy=box.top+box.height/2;
-    return pixels(link).map(p=>{const x=(p.x-.5)*iw,y=(p.y-.5)*ih;return {x:cx+x*Math.cos(angle)-y*Math.sin(angle),y:cy+x*Math.sin(angle)+y*Math.cos(angle)};}).filter(p=>p.x>=0&&p.x<=innerWidth&&p.y>=0&&p.y<=innerHeight);
-  }
-  function position(){
-    if(!selected)return;
-    const compact=innerWidth<1024,points=visiblePoints(selected);
-    if(!points.length)return;
-    const r={left:Math.min(...points.map(p=>p.x)),right:Math.max(...points.map(p=>p.x)),top:Math.min(...points.map(p=>p.y)),bottom:Math.max(...points.map(p=>p.y))};
-    const cx=(r.left+r.right)/2,cy=(r.top+r.bottom)/2;
-    const pad=22,w=Math.min(compact?235:250,innerWidth*.43);
-    note.style.width=`${w}px`;
-    const h=note.offsetHeight,title=heading.getBoundingClientRect();
-    const allPoints=links.flatMap(visiblePoints);
-    const preferredRight=compact?cx<innerWidth/2:cx>innerWidth*.65;
-    const targetY=compact?cy-h/2:title.top+(title.height-h)/2;
-    const ranges=compact?[[pad,Math.max(pad,innerWidth-w-pad)]]:[[pad,Math.max(pad,title.left-w-16)],[Math.min(innerWidth-w-pad,title.right+16),innerWidth-w-pad]];
-    let best;
-    for(const [lo,hi] of ranges)for(let x=lo;x<=hi+1;x+=12)for(let y=78;y<=innerHeight-h-35;y+=10){
-      const hits=allPoints.filter(p=>p.x>x-14&&p.x<x+w+14&&p.y>y-14&&p.y<y+h+14).length;
-      const headingOverlap=x<title.right+12&&x+w>title.left-12&&y<title.bottom+12&&y+h>title.top-12;
-      const sidePenalty=(x>innerWidth/2)!==preferredRight?40:0;
-      const score=hits*100000+(headingOverlap?1000000:0)+Math.abs(y-targetY)+sidePenalty+Math.abs(x-(preferredRight?innerWidth-w-innerWidth*.065:innerWidth*.065))*.3;
-      if(!best||score<best.score)best={x,y,score,hits};
-    }
-    if(best){note.style.left=`${best.x}px`;note.style.top=`${best.y}px`;note.dataset.objectOverlap=String(best.hits);}
-    // Match the visible silhouette, rather than the transparent rectangular image padding.
-    const nw=navigation.offsetWidth,nh=navigation.offsetHeight,gap=9;
-    let nx,ny;
-    if(cx<innerWidth*.28){ny=cy-nh/2;const band=points.filter(p=>Math.abs(p.y-cy)<25);nx=Math.max(...(band.length?band:points).map(p=>p.x))+gap;}
-    else if(cx>innerWidth*.72){ny=cy-nh/2;const band=points.filter(p=>Math.abs(p.y-cy)<25);nx=Math.min(...(band.length?band:points).map(p=>p.x))-nw-gap;}
-    else if(cy<innerHeight*.5){nx=cx-nw/2;ny=r.bottom+gap;}
-    else{nx=cx-nw/2;ny=r.top-nh-gap;}
-    if(compact){nx=cx-nw/2;ny=r.top-nh-gap;}
-    if(!compact&&selected.classList.contains('artifact--articles'))nx-=110;
-    navigation.style.left=`${Math.max(16,Math.min(innerWidth-nw-16,nx))}px`;
-    navigation.style.top=`${Math.max(65,Math.min(innerHeight-nh-35,ny))}px`;
-  }
-  function hide(){selected?.removeAttribute('aria-describedby');selected=null;note.hidden=true;navigation.hidden=true;heading.textContent=defaultHeading;stopWriting();}
-  function reveal(link){
-    if(selected===link)return;
-    hide();selected=link;heading.textContent=link.getAttribute('aria-label').toUpperCase();note.replaceChildren();
-    navigation.textContent=`Navigate to ${link.dataset.destination}`;navigation.hidden=false;
-    const count=writeNote(note,[link.dataset.title,link.dataset.date,link.dataset.origin]);
-    note.style.setProperty('--note-tilt',links.indexOf(link)%2?'3deg':'-4deg');
-    note.hidden=false;link.setAttribute('aria-describedby',note.id);position();
-    if(!reduced.matches)playWriting(count*.014+.13);
-  }
-  links.forEach(link=>{
-    link.addEventListener('pointerenter',e=>{if(e.pointerType!=='touch')reveal(link);});
-    link.addEventListener('pointerleave',()=>{if(document.activeElement!==link)hide();});
-    link.addEventListener('focus',()=>reveal(link));link.addEventListener('blur',hide);
-    link.addEventListener('click',hide);
-  });
-  window.addEventListener('resize',position);window.addEventListener('scroll',position,{passive:true});
-  wall.querySelector('[data-credits]').addEventListener('click',hide);
-  document.addEventListener('keydown',e=>{if(e.key==='Escape')hide();});
-  document.fonts.ready.then(position);
-  links.forEach(link=>link.querySelector('.artifact__image').addEventListener('load',position));
-  document.addEventListener('visibilitychange',()=>{if(document.hidden)hide();});
-}
+  </div><svg class="publication-chevron" viewBox="0 0 16 24" aria-hidden="true"><path d="m4 3 8 9-8 9"/></svg>
+</a></article></div><div class="mobile-card"><article class="publication-banner publication-banner--C" style="--accent:#592727">
+<a class="publication-link" href="articles/art002dec2026/index.html">
+  <span class="publication-art"><img src="articles/art002dec2026/ART002DEC2026-thumbnail.png" alt="" width="873" height="847"></span>
+  <div class="publication-copy">
+    <span class="classification">Article</span>
+    <h3 class="publication-title">As the Wind</h3>
+    <p class="publication-subtitle">Nyikang and the kingdom of the Shilluk</p><p class="publication-byline"><strong>Sebastian Olmsted</strong>
+      <span aria-hidden="true">·</span><span>December 2026</span></p>
 
-function writeNote(note,lines){
-    let count=0;
-    for(const text of lines){
-      const p=document.createElement('p');const accessible=document.createElement('span');accessible.className='note-accessible';accessible.textContent=text;p.append(accessible);
-      for(const word of text.split(' ')){
-        const span=document.createElement('span');span.className='word';span.setAttribute('aria-hidden','true');
-        const ink=document.createElement('span');ink.className='ink';ink.textContent=word;ink.style.setProperty('--ink-delay',`${count*14}ms`);ink.style.animationDuration=`${Math.max(100,Array.from(word).length*14)}ms`;count+=Array.from(word).length;span.append(ink);
-        p.append(span,document.createTextNode(' '));
-      }
-      note.append(p);
-    }
-  return count;
-}
+  </div><svg class="publication-chevron" viewBox="0 0 16 24" aria-hidden="true"><path d="m4 3 8 9-8 9"/></svg>
+</a></article></div></div><div class="discovery-card" data-topics="[&quot;Ancient Rome&quot;, &quot;Religion&quot;, &quot;Magic&quot;, &quot;Classical Archaeology&quot;, &quot;Europe&quot;]" data-publication-type="article" data-catalogue-keywords="A Letter to the Gods The forgotten voices preserved in Roman curse tablets  Sebastian Olmsted Article  Ancient Rome Curse tablets Bath England Romans Roman religion Sulis Minerva Curses Magic United Kingdom Europe Roman Britain Great Britain Carthage Aquae Sulis Classical archaeology Latin"><div class="desktop-card"><article class="publication-banner publication-banner--A" style="--accent:#592727">
+<a class="publication-link" href="articles/ess001nov2026/index.html">
+  <span class="publication-art"><img src="articles/ess001nov2026/ESS001NOV2026-thumbnail-revised.png" alt="" width="1300" height="1044"></span>
+  <div class="publication-copy">
+    <span class="classification">Article</span>
+    <h3 class="publication-title">A Letter to the Gods</h3>
+    <p class="publication-subtitle">The forgotten voices preserved in Roman curse tablets</p><p class="publication-byline"><strong>Sebastian Olmsted</strong>
+      <span aria-hidden="true">·</span><span>December 2026</span></p>
 
-const $ = selector => document.querySelector(selector);
-const mobile = matchMedia('(max-width:1000px)'), reduced = matchMedia('(prefers-reduced-motion:reduce)');
-const stage = $('.artifact-stage'), target = $('.artifact-target'), image = $('.artifact-image'), note = $('.curator-note'), dialog = $('.object-dialog'), status = $('#gallery-status');
-const isMobileDevice = Boolean(navigator.userAgentData?.mobile || /Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1));
-document.body.classList.toggle('is-mobile-device', isMobileDevice);
-let selected, memoryHistory = [], opener, noteVisible = false, loadVersion = 0;
-let storage; try { storage = localStorage; } catch {}
-function placeholder(label) { status.textContent = `${label} is coming soon.`; }
-for (const nav of document.querySelectorAll('[data-navigation]')) {
-  for (const item of navigation) {
-    const control = document.createElement(item.href ? 'a' : 'button'); control.textContent = item.label;
-    if (item.href) control.href = item.href;
-    else { control.type = 'button'; control.setAttribute('aria-disabled', 'true'); control.title = 'Coming soon'; control.addEventListener('click', () => placeholder(item.label)); }
-    nav.append(control);
-  }
-}
+  </div><svg class="publication-chevron" viewBox="0 0 16 24" aria-hidden="true"><path d="m4 3 8 9-8 9"/></svg>
+</a></article></div><div class="mobile-card"><article class="publication-banner publication-banner--C" style="--accent:#592727">
+<a class="publication-link" href="articles/ess001nov2026/index.html">
+  <span class="publication-art"><img src="articles/ess001nov2026/ESS001NOV2026-thumbnail-revised.png" alt="" width="1300" height="1044"></span>
+  <div class="publication-copy">
+    <span class="classification">Article</span>
+    <h3 class="publication-title">A Letter to the Gods</h3>
+    <p class="publication-subtitle">The forgotten voices preserved in Roman curse tablets</p><p class="publication-byline"><strong>Sebastian Olmsted</strong>
+      <span aria-hidden="true">·</span><span>December 2026</span></p>
 
-const menuButtons = [...document.querySelectorAll('.mast .menu-toggle')], menu = $('.mobile-menu');
-function setMenu(open) {
-  for (const button of menuButtons) button.setAttribute('aria-expanded', String(open));
-  menu.classList.toggle('is-open', open);
-  menu.inert = !open;
-}
-for (const button of menuButtons) button.addEventListener('click', () => setMenu(menu.inert));
-document.addEventListener('keydown', event => {
-  if (event.key !== 'Escape') return;
-  hideNote();
-  if (!menu.inert) {
-    setMenu(false);
-    menuButtons.find(button => button.getClientRects().length)?.focus();
-  }
-});
-$('.explore-button').addEventListener('click', () => { if (exploreDestination) location.assign(exploreDestination); else placeholder('Begin exploring'); });
-if (exploreDestination) $('.explore-button').removeAttribute('aria-disabled');
-function populate() {
-  $('#object-title').textContent = selected.title;
-  $('.object-culture').textContent = [selected.maker, selected.culture].filter(Boolean).join(' · ');
-  $('.object-metadata').textContent = [selected.date, selected.material].filter(Boolean).join(' · ');
-  $('.object-museum').textContent = selected.museum;
-  $('.object-accession').textContent = selected.accession ? 'Accession no. ' + selected.accession : '';
-  $('.object-annotation').textContent = selected.note;
-  $('.object-source').href = selected.source;
-  const credit = $('[data-object-credit]'); credit.replaceChildren(); const link = document.createElement('a'); link.href = selected.source; link.target = '_blank'; link.rel = 'noopener'; link.textContent = `${selected.title} · ${selected.museum}`; credit.append(link, document.createElement('br'), document.createTextNode(`${selected.credit || ''} · ${selected.rights}`));
-}
-function select() {
-  hideNote();
-  const history = storage ? readHistory(storage) : memoryHistory;
-  selected = upcomingArtifact && !history.includes(upcomingArtifact.id) ? upcomingArtifact : chooseArtifact(artifacts, history); upcomingArtifact = null; memoryHistory = [...history, selected.id].slice(-2);
-  try { storage?.setItem('mnemosyne.home.recent', JSON.stringify(memoryHistory)); } catch { storage = undefined; }
-  document.body.dataset.artifact = selected.id;
-  image.classList.remove('is-loaded'); image.alt = selected.title; image.width = selected.intrinsic?.width || 2000; image.height = selected.intrinsic?.height || 2400;
-  target.setAttribute('aria-label', `Discover ${selected.title}`); populate();
-  const version = ++loadVersion;
-  image.onload = () => { if (version !== loadVersion) return; layout(); image.classList.add('is-loaded'); };
-  image.onerror = () => { status.textContent = 'This object image could not load. Its details remain available.'; };
-  image.src = selected.image;
-  image.decode().then(() => {
-    if (version !== loadVersion || navigator.connection?.saveData || /2g/.test(navigator.connection?.effectiveType || '')) return;
-    upcomingArtifact = chooseArtifact(artifacts, memoryHistory);
-    const nextImage = new Image();
-    nextImage.fetchPriority = 'low';
-    nextImage.src = upcomingArtifact.image;
-  }).catch(() => {});
-  if (image.complete && image.naturalWidth) { layout(); image.classList.add('is-loaded'); }
-}
-function layout() {
-  if (!selected || !image.naturalWidth) return;
-  const bounds = selected.bounds || [0,0,1,1], [bx,by,bw,bh] = bounds;
-  const naturalW = image.naturalWidth, naturalH = image.naturalHeight;
-  const availableW = Math.min(stage.clientWidth * (mobile.matches ? .9 : .45), mobile.matches ? 620 : 660);
-  const availableH = stage.clientHeight * (mobile.matches ? .87 : .94);
-  const scale = mobile.matches ? selected.mobileScale || 1 : selected.desktopScale || 1;
-  const ratio = Math.min(.5, mobile.matches ? stage.clientWidth * .99 / (naturalW * bw) : Infinity, Math.min(availableW / (naturalW * bw), availableH / (naturalH * bh)) * scale);
-  const width = naturalW * ratio, height = naturalH * ratio;
-  target.style.width = `${width}px`; target.style.height = `${height}px`;
-  // Transparent source margins must not capture pointer input around the controls.
-  const hitPadding = 6;
-  target.style.clipPath = `inset(${Math.max(0, by * height - hitPadding)}px ${Math.max(0, (1-bx-bw) * width - hitPadding)}px ${Math.max(0, (1-by-bh) * height - hitPadding)}px ${Math.max(0, bx * width - hitPadding)}px)`;
-  target.style.left = `${(stage.clientWidth - naturalW * bw * ratio) / 2 - bx * width}px`;
-  const centeredTop = (stage.clientHeight - naturalH * bh * ratio) / 2 - by * height;
-  // Anchor the visible silhouette, excluding transparent PNG padding, four pixels over the rule.
-  const top = selected.overlapMenu && !mobile.matches
-    ? $('.gallery-header').getBoundingClientRect().bottom - stage.getBoundingClientRect().top - 4 - by * height
-    : centeredTop;
-  target.style.top = `${top}px`;
-  // The image paints independently: clipping the empty hit target never clips its shadow.
-  for (const property of ['width', 'height', 'left', 'top']) image.style[property] = target.style[property];
-  for (const element of [target, image]) {
-    element.style.setProperty('--object-x', selected.position?.x || '0px');
-    element.style.setProperty('--object-y', selected.position?.y || '0px');
-  }
-  if (!mobile.matches) {
-    const hero = $('.gallery-hero'), band = $('.wordmark-band--lower');
-    $('.new-item-button').style.top = `${Math.min(hero.clientHeight - 62, band.offsetTop + band.clientHeight * .825748 + 14)}px`;
-  } else $('.new-item-button').style.removeProperty('top');
-  if (noteVisible) positionNote();
-}
-function positionNote() {
-  const picture = image.getBoundingClientRect(), stageBox = stage.getBoundingClientRect();
-  const [bx, by, bw, bh] = selected.bounds || [0, 0, 1, 1];
-  const object = {
-    left: picture.left + bx * picture.width,
-    right: picture.left + (bx + bw) * picture.width,
-    top: picture.top + by * picture.height,
-    bottom: picture.top + (by + bh) * picture.height,
-  };
-  const title = $('.foreground-wordmark').getBoundingClientRect();
-  const obstacles = [
-    {box: object, gap: 24}, {box: title, gap: 12},
-    ...['.gallery-header', '.gallery-credits', '.explore-button', '.new-item-button']
-      .map(selector => ({box: $(selector).getBoundingClientRect(), gap: 12})),
-  ];
-  const minY = Math.max(stageBox.top, 0) + 12;
-  const maxY = Math.min(stageBox.bottom, innerHeight) - 12;
-  const maxX = document.documentElement.clientWidth - 12;
-  let best;
+  </div><svg class="publication-chevron" viewBox="0 0 16 24" aria-hidden="true"><path d="m4 3 8 9-8 9"/></svg>
+</a></article></div></div><div class="discovery-card" data-topics="[&quot;Middle Ages&quot;, &quot;Medieval Archaeology&quot;, &quot;Europe&quot;, &quot;Religion&quot;]" data-publication-type="quick read" data-catalogue-keywords="The Incomplete Tower Looking anew at Ireland’s medieval round towers  Sebastian Olmsted Quick Read  Ireland Medieval Europe Round towers Tower Ecclesiastical architecture Rattoo Monastery(ies) Defensive architecture Middle Ages tenth (10th) century British Isles Bells"><div class="desktop-card"><article class="publication-banner publication-banner--A" style="--accent:#719d73">
+<a class="publication-link" href="articles/qr01dec2026/index.html">
+  <span class="publication-art"><img src="articles/qr01dec2026/QR01DEC2026-thumbnail.png" alt="" width="635" height="571"></span>
+  <div class="publication-copy">
+    <span class="classification">Quick Read</span>
+    <h3 class="publication-title">The Incomplete Tower</h3>
+    <p class="publication-subtitle">Looking anew at Ireland’s medieval round towers</p><p class="publication-byline"><strong>Sebastian Olmsted</strong>
+      <span aria-hidden="true">·</span><span>December 2026</span></p>
 
-  for (const size of [23, 21, 19]) for (const right of [true, false]) {
-    const width = Math.min(380, right ? maxX - object.right - 32 : object.left - 44);
-    if (width < 140) continue;
-    const x = right ? object.right + 32 : object.left - width - 32;
-    Object.assign(note.style, {
-      width: `${width}px`, fontSize: `${size}px`,
-      left: `${x - stageBox.left}px`, top: '0px',
-    });
-    if (note.scrollWidth > note.clientWidth + 1) continue;
-    // Measure the rotated note and check its painted bounds before showing it.
-    const measured = note.getBoundingClientRect();
-    if (measured.left < 12 || measured.right > maxX || measured.height > maxY - minY) continue;
-    const preferred = title.top - measured.height - 12;
-    const positions = [preferred, minY, maxY - measured.height];
-    for (const {box, gap} of obstacles) {
-      positions.push(box.top - gap - measured.height, box.bottom + gap);
-    }
-    for (const slot of positions) {
-      const y = Math.min(maxY - measured.height, Math.max(minY, slot));
-      if (obstacles.some(({box, gap}) =>
-        measured.left < box.right + gap && measured.right > box.left - gap &&
-        y < box.bottom + gap && y + measured.height > box.top - gap
-      )) continue;
-      const score = (23 - size) * 30 + Math.abs(y - preferred);
-      if (!best || score < best.score) best = {left: note.style.left, top: y - measured.top, width, size, score};
-    }
-  }
+  </div><svg class="publication-chevron" viewBox="0 0 16 24" aria-hidden="true"><path d="m4 3 8 9-8 9"/></svg>
+</a></article></div><div class="mobile-card"><article class="publication-banner publication-banner--C" style="--accent:#719d73">
+<a class="publication-link" href="articles/qr01dec2026/index.html">
+  <span class="publication-art"><img src="articles/qr01dec2026/QR01DEC2026-thumbnail.png" alt="" width="635" height="571"></span>
+  <div class="publication-copy">
+    <span class="classification">Quick Read</span>
+    <h3 class="publication-title">The Incomplete Tower</h3>
+    <p class="publication-subtitle">Looking anew at Ireland’s medieval round towers</p><p class="publication-byline"><strong>Sebastian Olmsted</strong>
+      <span aria-hidden="true">·</span><span>December 2026</span></p>
 
-  if (!best) {
-    hideNote();
-    return;
-  }
-  Object.assign(note.style, {
-    width: `${best.width}px`, fontSize: `${best.size}px`,
-    left: best.left, top: `${best.top}px`,
-  });
-}
-function showNote() {
-  if (mobile.matches || noteVisible || !image.naturalWidth) return;
-  noteVisible = true; note.replaceChildren(); const count = writeNote(note, [selected.title, selected.culture, [selected.date, selected.noteMaterial || selected.material].filter(Boolean).join(' · '), [selected.museum, selected.accession].filter(Boolean).join(' · ')]); note.hidden = false;
-  target.setAttribute('aria-describedby', 'curator-note'); positionNote();
-}
-function hideNote() { noteVisible = false; note.hidden = true; target.removeAttribute('aria-describedby'); }
-function openDetails(event) { hideNote(); opener = event.currentTarget; if (!dialog.open) dialog.showModal(); }
-$('.new-item-button').addEventListener('click', () => { select(); status.textContent = `Now showing ${selected.title}. ${selected.culture || ''}`; });
-$('.discover-button').addEventListener('click', openDetails); target.addEventListener('click', openDetails);
-$('.dialog-close').addEventListener('click', () => dialog.close());
-dialog.addEventListener('click', e => { if (e.target === dialog) { const r = dialog.getBoundingClientRect(); if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) dialog.close(); } });
-dialog.addEventListener('close', () => { if (opener?.getClientRects().length) opener.focus(); else target.focus(); });
-target.addEventListener('pointerenter', e => { if (e.pointerType !== 'touch') showNote(); }); target.addEventListener('pointerleave', () => { if (document.activeElement !== target) hideNote(); });
-target.addEventListener('focus', showNote); target.addEventListener('blur', hideNote);
-new ResizeObserver(layout).observe(stage);
-window.addEventListener('resize', () => { if (noteVisible) positionNote(); });
-window.addEventListener('scroll', () => { if (noteVisible) positionNote(); }, { passive: true });
-mobile.addEventListener('change', () => { hideNote(); setMenu(false);  layout(); });
-document.fonts.ready.then(layout);
-window.addEventListener('pagehide', hideNote);
-window.addEventListener('pageshow', event => { if (event.persisted) { if (dialog.open) dialog.close(); select(); } });
-document.addEventListener('visibilitychange', () => { if (document.hidden) hideNote(); });
-select();
+  </div><svg class="publication-chevron" viewBox="0 0 16 24" aria-hidden="true"><path d="m4 3 8 9-8 9"/></svg>
+</a></article></div></div><div class="discovery-card" data-topics="[&quot;South America&quot;, &quot;Archaeoacoustics&quot;, &quot;Religion&quot;, &quot;Archaeology of the Americas&quot;]" data-publication-type="article" data-catalogue-keywords="The Songs of Chavín Can We Reconstruct the Sounds of an Ancient Peruvian Ceremony?  Sebastian Olmsted Article  Chavin de Huantar Ancient Peru Archaeoacoustics Americas South America Andes Peru Music Songs Ceremonies"><div class="desktop-card"><article class="publication-banner publication-banner--A" style="--accent:#824444">
+<a class="publication-link" href="articles/art004nov2026/index.html">
+  <span class="publication-art"><img src="articles/art004nov2026/ART004NOV2026-thumbnail.png" alt="" width="1095" height="1000"></span>
+  <div class="publication-copy">
+    <span class="classification">Article</span>
+    <h3 class="publication-title">The Songs of Chavín</h3>
+    <p class="publication-subtitle">Can We Reconstruct the Sounds of an Ancient Peruvian Ceremony?</p><p class="publication-byline"><strong>Sebastian Olmsted</strong>
+      <span aria-hidden="true">·</span><span>December 2026</span></p>
 
-})();
-</script>
-<footer class="site-footer"><a href="index.html"><img src="assets/publishing/wordmark.png" alt="Mnemosyne home"></a><nav aria-label="Footer"><a href="about/index.html#mission">Our goals</a><a href="about/index.html#ethics">Ethical standards</a><a href="about/index.html#author">About the author</a><a href="about/index.html#collaboration">Contact</a></nav><small>© 2026 Mnemosyne. All rights reserved.</small></footer></body>
-</html>
+  </div><svg class="publication-chevron" viewBox="0 0 16 24" aria-hidden="true"><path d="m4 3 8 9-8 9"/></svg>
+</a></article></div><div class="mobile-card"><article class="publication-banner publication-banner--C" style="--accent:#824444">
+<a class="publication-link" href="articles/art004nov2026/index.html">
+  <span class="publication-art"><img src="articles/art004nov2026/ART004NOV2026-thumbnail.png" alt="" width="1095" height="1000"></span>
+  <div class="publication-copy">
+    <span class="classification">Article</span>
+    <h3 class="publication-title">The Songs of Chavín</h3>
+    <p class="publication-subtitle">Can We Reconstruct the Sounds of an Ancient Peruvian Ceremony?</p><p class="publication-byline"><strong>Sebastian Olmsted</strong>
+      <span aria-hidden="true">·</span><span>December 2026</span></p>
+
+  </div><svg class="publication-chevron" viewBox="0 0 16 24" aria-hidden="true"><path d="m4 3 8 9-8 9"/></svg>
+</a></article></div></div><div class="discovery-card" data-topics="[&quot;Zooarchaeology&quot;, &quot;Ice Age&quot;, &quot;Archaeology of the Americas&quot;, &quot;North America&quot;, &quot;Peopling of the Americas&quot;, &quot;Pacific&quot;]" data-publication-type="article" data-catalogue-keywords="The Last Crossing What Really Happened to the Channel Island’s Pygmy Mammoth? Long ago, pygmy mammoths roamed an island off the coast of California. Then, around 13,000 years ago, they disappeared. Did the arrival of humans seal their fate, or was their world already changing beyond their ability to survive? Following ancient bones, mysterious traces of fire, and a landscape swallowed by the sea, this investigation explores one of the enduring mysteries of Ice Age extinction. Sebastian Olmsted Article  North America Channel Islands Santa Rosae/Santarosae Mammoth/s California Zooarchaeology Glaciation Peopling of the Americas Americas United States Pygmy Island/insular dwarfism Extinction Pleistocene Megafauna Ice Age Pacific"><div class="desktop-card"><article class="publication-banner publication-banner--A" style="--accent:#824444">
+<a class="publication-link" href="articles/ess002nov2026/index.html">
+  <span class="publication-art"><img src="articles/ess002nov2026/thumbnail.png" alt="" width="761" height="644"></span>
+  <div class="publication-copy">
+    <span class="classification">Article</span>
+    <h3 class="publication-title">The Last Crossing</h3>
+    <p class="publication-subtitle">What Really Happened to the Channel Island’s Pygmy Mammoth?</p><p class="publication-byline"><strong>Sebastian Olmsted</strong>
+      <span aria-hidden="true">·</span><span>December 2026</span></p>
+
+  </div><svg class="publication-chevron" viewBox="0 0 16 24" aria-hidden="true"><path d="m4 3 8 9-8 9"/></svg>
+</a></article></div><div class="mobile-card"><article class="publication-banner publication-banner--C" style="--accent:#824444">
+<a class="publication-link" href="articles/ess002nov2026/index.html">
+  <span class="publication-art"><img src="articles/ess002nov2026/thumbnail.png" alt="" width="761" height="644"></span>
+  <div class="publication-copy">
+    <span class="classification">Article</span>
+    <h3 class="publication-title">The Last Crossing</h3>
+    <p class="publication-subtitle">What Really Happened to the Channel Island’s Pygmy Mammoth?</p><p class="publication-byline"><strong>Sebastian Olmsted</strong>
+      <span aria-hidden="true">·</span><span>December 2026</span></p>
+
+  </div><svg class="publication-chevron" viewBox="0 0 16 24" aria-hidden="true"><path d="m4 3 8 9-8 9"/></svg>
+</a></article></div></div></div><a data-all hidden><span data-all-label></span> <span class="inline-arrow" aria-hidden="true">→</span></a></div></section>
+<div class="surprise">
+  <p class="surprise-prompt"><strong>Still unsure?</strong></p>
+  <button type="button" id="surprise" aria-controls="surprise-result" aria-expanded="false">
+    <img src="explore/shuffle.png" alt="" width="959" height="725">
+    Surprise me!
+  </button>
+  <p class="sr-only" role="status" id="surprise-status"></p>
+  <div id="surprise-result" class="journal" hidden></div>
+</div><section class="quick"><header><h2>A LITTLE TIME TRAVEL</h2><p>Don’t have much time? There’s always room for a little curiosity.</p></header><div class="quick-list journal"><div class="discovery-card"><div class="desktop-card"><article class="publication-banner publication-banner--A" style="--accent:#719d73">
+<a class="publication-link" href="articles/qr01dec2026/index.html">
+  <span class="publication-art"><img src="articles/qr01dec2026/QR01DEC2026-thumbnail.png" alt="" width="635" height="571"></span>
+  <div class="publication-copy">
+    <span class="classification">Quick Read</span>
+    <h3 class="publication-title">The Incomplete Tower</h3>
+    <p class="publication-subtitle">Looking anew at Ireland’s medieval round towers</p><p class="publication-byline"><strong>Sebastian Olmsted</strong>
+      <span aria-hidden="true">·</span><span>December 2026</span></p>
+
+  </div><svg class="publication-chevron" viewBox="0 0 16 24" aria-hidden="true"><path d="m4 3 8 9-8 9"/></svg>
+</a></article></div><div class="mobile-card"><article class="publication-banner publication-banner--C" style="--accent:#719d73">
+<a class="publication-link" href="articles/qr01dec2026/index.html">
+  <span class="publication-art"><img src="articles/qr01dec2026/QR01DEC2026-thumbnail.png" alt="" width="635" height="571"></span>
+  <div class="publication-copy">
+    <span class="classification">Quick Read</span>
+    <h3 class="publication-title">The Incomplete Tower</h3>
+    <p class="publication-subtitle">Looking anew at Ireland’s medieval round towers</p><p class="publication-byline"><strong>Sebastian Olmsted</strong>
+      <span aria-hidden="true">·</span><span>December 2026</span></p>
+
+  </div><svg class="publication-chevron" viewBox="0 0 16 24" aria-hidden="true"><path d="m4 3 8 9-8 9"/></svg>
+</a></article></div></div><a href="articles/index.html?type=quick-read#all-articles">Explore our Quick Reads <span class="inline-arrow" aria-hidden="true">→</span></a></div></section></main><footer class="site-footer"><a href="#home"><img src="assets/publishing/wordmark.png" alt="Mnemosyne home"></a><nav aria-label="Footer"><a href="about/index.html#mission">Our goals</a><a href="about/index.html#ethics">Ethical standards</a><a href="about/index.html#author">About the author</a><a href="about/index.html#collaboration">Contact</a></nav><small>© 2026 Mnemosyne. All rights reserved.</small></footer></body></html>
