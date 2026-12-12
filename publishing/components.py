@@ -44,10 +44,10 @@ def shell(title, body, prefix, homepage, destinations, *, article=None, discover
     description = f'<meta name="description" content="{escape(article["description"])}">' if article else ''
     panel = f'<div class="mobile-menu" id="mobile-navigation" inert><nav aria-label="Site navigation" data-navigation>{nav}</nav></div>'
     banner_styles = (
-        f'<link rel="stylesheet" href="{assets}catalogue.css?v=11">'
+        f'<link rel="stylesheet" href="{assets}catalogue.css?v=12">'
         if discovery or (article and article.get('related')) else ''
     )
-    discovery_style = f'<link rel="stylesheet" href="{assets}articles.css?v=latest15">' if discovery and title == 'Articles' else ''
+    discovery_style = f'<link rel="stylesheet" href="{assets}articles.css?v=latest18">' if discovery and title == 'Articles' else ''
     discovery_script = f'<script defer src="{assets}publication-search.js?v=2"></script><script defer src="{assets}catalogue.js?v=9"></script>' if discovery else ''
     return f'''<!doctype html>
 <html lang="en-US"><head><meta charset="utf-8">
@@ -56,8 +56,8 @@ def shell(title, body, prefix, homepage, destinations, *, article=None, discover
 <link rel="stylesheet" href="{prefix}assets/css/homepage.css">
 <link rel="stylesheet" href="{assets}publishing.css?v=4">{banner_styles}{discovery_style}
 
-<script defer src="{assets}publishing.js?v=5"></script>{discovery_script}<link rel="icon" href="{prefix}favicon.svg?v=2" type="image/svg+xml" sizes="any">
-<link rel="icon" href="{prefix}favicon-dark.svg" type="image/svg+xml" sizes="any" media="(prefers-color-scheme: dark)"><link rel="stylesheet" href="{prefix}assets/css/interface.css?v=5"></head>
+<script defer src="{assets}publishing.js?v=7"></script>{discovery_script}<link rel="icon" href="{prefix}favicon.svg?v=2" type="image/svg+xml" sizes="any">
+<link rel="icon" href="{prefix}favicon-dark.svg" type="image/svg+xml" sizes="any" media="(prefers-color-scheme: dark)"><link rel="stylesheet" href="{prefix}assets/css/interface.css?v=6"><script defer src="{prefix}assets/css/site-navigation.js?v=2"></script></head>
 <body class="{kind}" style="--accent:{escape(accent)}"><header class="mast">{bar}
 {panel}</header>
 <main>{body}</main></body></html>
@@ -98,8 +98,8 @@ def banner(meta, kind, prefix, *, heading='h2', indexed=False, show_chevron=Fals
     if kind != 'C' or show_chevron:
         chevron = '<svg class="publication-chevron" viewBox="0 0 16 24" aria-hidden="true"><path d="m4 3 8 9-8 9"/></svg>'
     return f'''<article class="publication-banner publication-banner--{kind}" style="--accent:{escape(meta["accent"])}"{search}>
-<a class="publication-link" href="{url}">
-  <span class="publication-art"><img src="{thumbnail}" alt=""{dimensions}></span>
+<a class="publication-link" draggable="false" href="{url}">
+  <span class="publication-art"><img draggable="false" src="{thumbnail}" alt=""{dimensions}></span>
   <div class="publication-copy">
     {publication_classification(meta)}
     <{heading} class="publication-title">{title}</{heading}>

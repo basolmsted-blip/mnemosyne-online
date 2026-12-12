@@ -76,13 +76,54 @@ html:has(.photo-caption[open]) {overflow:hidden}
 .explore-title:after,.quick header:after{content:"";display:block;width:3.5rem;height:1px;background:#898478;margin:1rem auto}
 .questions,.quick-list{width:min(86%,70rem);margin:auto}
 .questions{border-top:1px solid #c4bdb0}
-.question{display:grid;grid-template-columns:minmax(0,27fr) minmax(0,73fr);align-items:center;gap:clamp(1.5rem,4vw,3.25rem);border-block-end:1px solid #c4bdb0;padding:clamp(1.4rem,2.7vw,2.4rem) 2%}
-.question:nth-child(even){grid-template-columns:minmax(0,73fr) minmax(0,27fr)}.question:nth-child(even) img{grid-column:2;grid-row:1}
-.question img{width:100%;height:clamp(10rem,16vw,15rem);object-fit:contain}
+.question {
+  position: relative;
+  isolation: isolate;
+  /* Let artwork cross the ends of the rules, but never enter the next row. */
+  overflow: visible clip;
+  border-bottom: 1px solid #c4bdb0;
+  padding: clamp(1.4rem, 2.7vw, 2.4rem) 2%;
+}
+.question > div {
+  /* Hold the two-column layout through 760px, then widen the text as space tightens. */
+  width: clamp(70%, calc(70% + (760px - 100vw) * .4), 100%);
+}
+.question img {
+  position: absolute;
+  inset: 6% -4% auto auto;
+  width: auto;
+  z-index: -1;
+  height: 125%;
+  max-width: 104%;
+  object-fit: contain;
+  object-position: right top;
+  opacity: .17;
+}
+/* Alternate the artwork on wide screens and keep it on the right in split-screen layouts. */
+@media (width > 1000px) {
+  .question:nth-child(odd) > div { margin-left: auto; }
+  .question:nth-child(odd) img {
+    inset: auto auto 6% -6%;
+    object-position: left bottom;
+  }
+}
+@media (width < 700px) {
+  .question img { opacity: .15; }
+}
 .question h2{font:700 clamp(2rem,3.2vw,2.625rem)/1.08 var(--literary);margin:0}
 .discovery-search h2{font:400 clamp(1.75rem,3.3vw,2.6rem)/1.15 var(--signature);margin:0}
 .question p,.discovery-search>p,.quick header p{font:italic clamp(1.18rem,1.55vw,1.5rem)/1.32 var(--literary);margin:.65em 0}
 .question a,.quick-list>a,[data-all]{font:bold 1.16rem var(--literary);color:var(--accent);text-decoration:none}
+.question a {
+  position: static;
+  -webkit-user-drag: none;
+  -webkit-touch-callout: none;
+}
+.question a::after {
+  content: "";
+  position: absolute;
+  inset: 0 -4% 0 -6%;
+}
 .question a:before{content:"";display:block;width:2.8rem;border-top:1px solid #bab4a8;margin:1.2rem 0 .8rem}
 .discovery-search,.surprise{text-align:center;width:min(88%,54rem);margin:clamp(2.4rem,5vw,4.25rem) auto}
 .filters{display:flex;flex-wrap:wrap;justify-content:center;gap:.35rem 1rem}
@@ -90,7 +131,7 @@ html:has(.photo-caption[open]) {overflow:hidden}
 #results{margin:1.5rem auto;text-align:left;animation:reveal .3s}.results-head{display:flex;justify-content:space-between;align-items:center}
 .quick header{text-align:center;background:#e2e8dd;color:#426247;padding:2.8rem 1.2rem 2rem}.quick h2{font:clamp(1.6rem,3vw,2.4rem) var(--signature);margin:0}.quick header p{color:#596d54}.quick header:after{background:#899b80}.quick-list{padding:1.2rem 0 2.3rem}.quick-list>a{display:block;text-align:center;margin:.9rem auto 0;color:#426247}
 @media(max-width:1199px){.feature-copy{max-width:47vw}.feature-copy h2{font-size:clamp(2.5rem,4.6vw,3.25rem)}}
-@media(max-width:699px){.feature{align-items:end;min-height:max(39rem,calc(100svh - var(--discovery-header, var(--nav)) - 2.5rem));padding:16rem 7% 2.2rem;background:#141a34}.feature picture{height:49%;overflow:hidden}.feature picture img{object-position:50% 74%}.feature:after{background:linear-gradient(0deg,#141a34 50%,transparent 68%)}.feature-copy{max-width:100%}.feature-copy h2{font-size:clamp(2rem,9vw,2.5rem)}.feature-copy em{font-size:1.35rem}.feature-copy p{font-size:1.1rem}.question,.question:nth-child(even){display:flex;flex-direction:column;gap:1.5rem;align-items:stretch}.question img{height:11rem}.question h2{font-size:clamp(1.75rem,7vw,2.125rem)}.explore-title{font-size:2.8rem}}
+@media(max-width:699px){.feature{align-items:end;min-height:max(39rem,calc(100svh - var(--discovery-header, var(--nav)) - 2.5rem));padding:16rem 7% 2.2rem;background:#141a34}.feature picture{height:49%;overflow:hidden}.feature picture img{object-position:50% 74%}.feature:after{background:linear-gradient(0deg,#141a34 50%,transparent 68%)}.feature-copy{max-width:100%}.feature-copy h2{font-size:clamp(2rem,9vw,2.5rem)}.feature-copy em{font-size:1.35rem}.feature-copy p{font-size:1.1rem}.question h2{font-size:clamp(1.75rem,7vw,2.125rem)}.explore-title{font-size:2.8rem}}
 @media(prefers-reduced-motion:reduce){.discovery *{animation-duration:0s!important}}
 
 .slide-controls{z-index:4}.site-footer>a{display:inline-block}.discovery :is(.feature,.question,.discovery-search,.surprise) :focus-visible{outline:2px solid currentColor;outline-offset:4px}

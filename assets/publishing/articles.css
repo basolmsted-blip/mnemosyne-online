@@ -230,7 +230,7 @@ main:has(.journal) { container-type: inline-size; }
     position: absolute;
     inset: .25rem 0;
     z-index: -1;
-    opacity: .17;
+    opacity: .15;
     pointer-events: none;
   }
   .journal #latest .latest-secondary-track .publication-art img {
@@ -317,7 +317,7 @@ main:has(.journal) { container-type: inline-size; }
     overscroll-behavior-inline: contain;
   }
   .journal .latest-secondary-track > li {
-    flex: 0 0 var(--latest-card-width, 79%);
+    flex: 0 0 var(--latest-card-width, 85%);
     min-width: 0;
     scroll-snap-align: start;
   }

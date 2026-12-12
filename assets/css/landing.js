@@ -1,5 +1,4 @@
 const explorePanel = document.getElementById('explore');
-const masthead = document.querySelector('.mast');
 const landing = document.querySelector('.landing');
 const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
 const scrollDuration = 900;
@@ -76,6 +75,3 @@ window.addEventListener('resize', () => {
 window.addEventListener('pageshow', updateLandingHeader);
 new ResizeObserver(updateLandingHeader).observe(landing);
 updateLandingHeader();
-masthead.addEventListener('click', event => {
-  if (event.target.closest('a[href^="#"]')) showMenu(false);
-});

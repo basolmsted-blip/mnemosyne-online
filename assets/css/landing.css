@@ -17,7 +17,9 @@ body .mast .brand .wordmark img,.landing .wordmark img {
   position:sticky;top:var(--discovery-header,var(--nav));
   height:calc(100svh - var(--discovery-header,var(--nav)));
   display:grid;place-items:center;
-  background:#faf9f7 url(../images/homepage/homepage-media-v.1.webp) center 48% / cover no-repeat;
+  background:
+    linear-gradient(rgb(255 255 255 / 12%), rgb(255 255 255 / 12%)),
+    #faf9f7 url(../images/homepage/homepage-media-v.1.webp) center 48% / cover no-repeat;
 }
 .landing > div {width:min(90vw,max(45vw,76svh));transform:translateY(-6%)}
 .begin {

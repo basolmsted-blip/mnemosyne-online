@@ -20,7 +20,7 @@ def featured(m, index):
 
 def question(m):
     q=m['question'];base='../'+m['path']
-    return f'''<article class="question" style="--accent:{h(m['accent'])}"><img loading="lazy" src="{h(base+m['thumbnail'])}" alt=""><div><h2>{h(q['title'])}</h2><p>{h(q['subtitle'])}</p><a href="{h(base)}index.html">Read <em>{h(m['title'])}</em> <svg class="question-arrow" viewBox="0 0 22 12" aria-hidden="true"><path d="M1 6h18m-5-4 5 4-5 4"/></svg></a></div></article>''' 
+    return f'''<article class="question" style="--accent:{h(m['accent'])}"><img draggable="false" loading="lazy" src="{h(base+m['thumbnail'])}" alt=""><div><h2>{h(q['title'])}</h2><p>{h(q['subtitle'])}</p><a href="{h(base)}index.html" draggable="false">Read <em>{h(m['title'])}</em> <svg class="question-arrow" viewBox="0 0 22 12" aria-hidden="true"><path d="M1 6h18m-5-4 5 4-5 4"/></svg></a></div></article>'''
 
 def discovery_card(meta, *, result=False):
     attributes = publication_index_attributes(meta) if result else ''
@@ -40,7 +40,7 @@ def build(manifests, homepage, destinations):
         return [by_id[id] for id in ids]
     features=select('featuredInvestigations','Investigation',3)
     features=[dict(meta,showcase=dict(meta['showcase'],mobile_high_density=config.get('featuredMedia',{}).get(meta['id']))) for meta in features]
-    questions=select('questionBanners',limit=3)
+    questions=select('questionBanners')
     quick=select('quickReads','Quick Read')
     content=''
     if features:
@@ -70,7 +70,7 @@ def build(manifests, homepage, destinations):
 </div>"""
     if quick:content+='<section class="quick"><header><h2>A LITTLE TIME TRAVEL</h2><p>Don’t have much time? There’s always room for a little curiosity.</p></header><div class="quick-list journal">'+''.join(discovery_card(m) for m in quick)+'<a href="../articles/index.html?type=quick-read#all-articles">Explore our Quick Reads <span class="inline-arrow" aria-hidden="true">→</span></a></div></section>'
     page=shell('Begin Exploring',content,'../',homepage,destinations,article={'accent':'#4d6393','description':'Discover the human past with Mnemosyne.'}, home_back=True)
-    page=page.replace('class="article-page"','class="article-page discovery"').replace('</head>','<link rel="stylesheet" href="../assets/publishing/catalogue.css"><link rel="stylesheet" href="../assets/publishing/articles.css"><link rel="stylesheet" href="discovery.css"><script defer src="../assets/publishing/publication-search.js?v=2"></script><script defer src="discovery.js"></script></head>')
+    page=page.replace('class="article-page"','class="article-page discovery"').replace('</head>','<link rel="stylesheet" href="../assets/publishing/catalogue.css?v=12"><link rel="stylesheet" href="../assets/publishing/articles.css?v=latest18"><link rel="stylesheet" href="discovery.css?v=9"><script defer src="../assets/publishing/publication-search.js?v=2"></script><script defer src="discovery.js"></script></head>')
     (ROOT/'explore/index.html').write_text(page)
     add_footer(config['copyright'])
 
@@ -84,7 +84,7 @@ def add_footer(copyright):
         data=re.sub(r'<footer class="site-footer">.*?</footer>','',page.read_text(),flags=re.S)
         if 'site-footer.css' not in data:data=data.replace('</head>',f'<link rel="stylesheet" href="{prefix}assets/publishing/site-footer.css"></head>')
         if 'assets/css/interface.css' not in data:
-            data=data.replace('</head>',f'<link rel="stylesheet" href="{prefix}assets/css/interface.css?v=3"></head>')
+            data=data.replace('</head>',f'<link rel="stylesheet" href="{prefix}assets/css/interface.css?v=6"></head>')
         if 'assets/css/site-navigation.js' not in data:
-            data=data.replace('</head>',f'<script defer src="{prefix}assets/css/site-navigation.js"></script></head>')
+            data=data.replace('</head>',f'<script defer src="{prefix}assets/css/site-navigation.js?v=2"></script></head>')
         page.write_text(data.replace('</body>',footer+'</body>'))

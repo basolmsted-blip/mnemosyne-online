@@ -1,5 +1,5 @@
 <!doctype html><html lang="en-US"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>About | Mnemosyne Archaeology</title><link rel="stylesheet" href="../assets/css/homepage.css"><link rel="stylesheet" href="../assets/about/about.css"><link rel="icon" href="../favicon.svg?v=2" type="image/svg+xml" sizes="any">
-<link rel="icon" href="../favicon-dark.svg" type="image/svg+xml" sizes="any" media="(prefers-color-scheme: dark)"><link rel="stylesheet" href="../assets/publishing/site-footer.css?v=2"><link rel="stylesheet" href="../assets/css/interface.css?v=5"><script defer src="../assets/css/site-navigation.js"></script></head><body><header class="mast gallery-header"><div class="article-bar">
+<link rel="icon" href="../favicon-dark.svg" type="image/svg+xml" sizes="any" media="(prefers-color-scheme: dark)"><link rel="stylesheet" href="../assets/publishing/site-footer.css?v=2"><link rel="stylesheet" href="../assets/css/interface.css?v=6"><script defer src="../assets/css/site-navigation.js?v=2"></script></head><body><header class="mast gallery-header"><div class="article-bar">
       <a class="back" href="../index.html" aria-label="Back"><span class="back-chevron" aria-hidden="true"></span></a>
       <a class="brand" href="../index.html"><img alt="Mnemosyne home" src="../assets/publishing/wordmark.png"></a>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-navigation">MENU <span class="hamburger" aria-hidden="true"><i></i><i></i><i></i></span></button>
@@ -24,25 +24,8 @@ document.querySelector('#credit-author').onclick=e=>{e.preventDefault();show('#a
 document.querySelector('.learn').onclick=e=>{e.preventDefault();document.querySelector('#about-start').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth',block:'start'})};
 onpopstate=()=>show(location.hash);show(location.hash);
 const $=selector=>document.querySelector(selector);
-const mobile=matchMedia('(max-width:1000px)');
 const isMobileDevice = Boolean(navigator.userAgentData?.mobile || /Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1));
 document.body.classList.toggle('is-mobile-device', isMobileDevice);
-const menuButtons = [...document.querySelectorAll('.mast .menu-toggle')], menu = $('.mobile-menu');
-function setMenu(open) {
-  for (const button of menuButtons) button.setAttribute('aria-expanded', String(open));
-  menu.classList.toggle('is-open', open);
-  menu.inert = !open;
-}
-for (const button of menuButtons) button.addEventListener('click', () => setMenu(menu.inert));
-document.addEventListener('keydown', event => {
-  if (event.key !== 'Escape') return;
-  if (!menu.inert) {
-    setMenu(false);
-    menuButtons.find(button => button.getClientRects().length)?.focus();
-  }
-});
-
-mobile.addEventListener('change',()=>{setMenu(false)});
 document.querySelectorAll('[data-navigation] button').forEach(b=>b.onclick=()=>$('#gallery-status').textContent=b.textContent+' is coming soon.');
 document.querySelector('form').onsubmit=e=>{e.preventDefault();const f=new FormData(e.target);location.href='mailto:bas.olmsted@gmail.com?subject=MNEMOSYNE%20INQUIRY&body='+encodeURIComponent(f.get('message')+'\n\n'+f.get('name')+'\n'+f.get('email'))};
 

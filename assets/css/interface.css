@@ -165,11 +165,23 @@ body > .mast > .mobile-menu {
   position:absolute;
   inset:100% 0 auto;
   grid-template-rows:0fr;
+  transition:grid-template-rows .28s ease;
+  color:#272722;
   background:#faf9f7;
   border-radius:0 0 var(--ui-radius) var(--ui-radius);
 }
-body > .mast > .mobile-menu.is-open {grid-template-rows:1fr}
+body > .mast > .mobile-menu.is-open {
+  grid-template-rows:1fr;
+  border-bottom:1px solid var(--rule, #d8d3c8);
+}
+@media (max-width:1000px) {
+  body > .mast > .mobile-menu.is-open {border-bottom-color:#ddd}
+}
+@media (prefers-reduced-motion:reduce) {
+  body > .mast > .mobile-menu {transition:none}
+}
 body > .mast > .mobile-menu nav {
+  max-height:calc(100dvh - var(--nav, var(--header-height, 72px)) - env(safe-area-inset-top, 0px));
   display:flex;
   flex-direction:column;
   align-items:center;
@@ -178,7 +190,9 @@ body > .mast > .mobile-menu nav {
   overflow:hidden;
 }
 body > .mast > .mobile-menu.is-open nav {overflow:auto}
-body > .mast > .mobile-menu nav > a {color:inherit}
+body > .mast > .mobile-menu nav > a {color:inherit;font-size:20px}
+body > .mast > .mobile-menu nav > :first-child {margin-top:15px}
+body > .mast > .mobile-menu nav > :last-child {margin-bottom:15px}
 body > .mast .reader {
   top:100%;
   margin-top:.85rem;

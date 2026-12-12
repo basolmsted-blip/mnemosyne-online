@@ -189,6 +189,10 @@
   .publication-banner--C { --vertical-title: 2.2rem; }
 }
 
+@media (width < 700px) {
+  .publication-banner--A { --mobile-art-opacity: .15; }
+}
+
 @media (width < 768px) {
   .publication-banner--A .publication-link {
     display: block;
@@ -203,7 +207,7 @@
     z-index: -1;
     padding: 0;
     pointer-events: none;
-    opacity: .17;
+    opacity: var(--mobile-art-opacity, .17);
   }
   .publication-banner--A .publication-art img {
     position: absolute;
@@ -264,4 +268,9 @@
     border-radius: 50%;
   }
   .latest-pagination button[aria-current]::before { background: var(--ink); border-color: var(--ink); }
+}
+
+.publication-link, .question img {
+  -webkit-user-drag: none;
+  -webkit-touch-callout: none;
 }
