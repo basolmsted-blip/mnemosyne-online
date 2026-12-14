@@ -1,7 +1,7 @@
 const explorePanel = document.getElementById('explore');
 const landing = document.querySelector('.landing');
 const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
-const scrollDuration = 900;
+const scrollDuration = 550;
 let landingScrollFrame = null;
 
 function stopLandingScroll() {
@@ -30,6 +30,7 @@ function animateLandingScroll(destination) {
 function updateLandingHeader() {
   const headerHeight = parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop);
   const home = explorePanel.getBoundingClientRect().top > headerHeight + 1;
+  if (home === document.body.classList.contains('at-home') && landing.inert === !home) return;
   document.body.classList.toggle('at-home', home);
   landing.inert = !home;
 }
