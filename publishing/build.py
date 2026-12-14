@@ -2,7 +2,6 @@
 from pathlib import Path
 import argparse
 import json
-import re
 
 from datetime import datetime
 
@@ -30,7 +29,7 @@ def main():
     parser.add_argument('--discovery-only', action='store_true', help='Refresh discovery surfaces without regenerating archived articles')
     args = parser.parse_args()
     homepage = (ROOT / 'index.html').read_text(encoding='utf-8')
-    destinations = json.loads(re.search(r'const release = (\{.*?\});', homepage)[1])['navigation']
+    destinations = json.loads((ROOT / 'publishing/discovery.json').read_text(encoding='utf-8'))['navigation']
     manifests = [json.loads(path.read_text(encoding='utf-8'))
                  for path in sorted((ROOT / 'publishing/manifests').glob('*.json'))]
     order = [publication_order(meta) for meta in manifests]

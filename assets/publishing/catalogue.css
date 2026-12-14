@@ -72,7 +72,7 @@
 .publication-copy { padding: .6rem clamp(.45rem, 1.6vw, 1.55rem) .6rem clamp(.4rem, 1.2vw, 1.1rem); }
 .publication-copy .classification { display: block; font-size: var(--banner-classification); line-height: 1.1; }
 .publication-title {
-  font: 400 var(--banner-title)/1.07 var(--literary);
+  font: 400 var(--banner-title)/1.12 var(--literary);
   color: var(--ink);
   margin: .4em 0 0;
   overflow-wrap: anywhere;

@@ -17,7 +17,7 @@ main:has(.journal) { container-type: inline-size; }
   width: 100cqw;
   margin-inline-start: calc((100% - 100cqw) / 2);
   aspect-ratio: 2357 / 722;
-  background: url("../images/articles/pottery-banner.png") center top / 100% auto no-repeat;
+  background: url("../images/articles/pottery-banner.webp") center top / 100% auto no-repeat;
   display: grid;
   grid-template-rows: 42% 34% 24%;
   justify-items: center;
@@ -26,7 +26,7 @@ main:has(.journal) { container-type: inline-size; }
 .journal .journal-heading h1 {
   grid-row: 2;
   align-self: center;
-  font-size: clamp(1.75rem, 6vw, 4.25rem);
+  font-size: clamp(4rem, 7.4vw, 6.5rem);
   line-height: 1;
   margin: 0;
 }
@@ -181,31 +181,23 @@ main:has(.journal) { container-type: inline-size; }
 }
 
 @media (min-width: 1001px) and (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
-  .journal-heading { background-image: url("../images/articles/pottery-rocking.svg"); }
+  .journal-heading { background-image: url("../images/articles/pottery-rocking.svg?v=2"); }
 }
 
 @media (width < 700px) {
   .journal .journal-heading {
-    position: relative;
-    isolation: isolate;
     aspect-ratio: auto;
-    height: clamp(10rem, 53cqw, 19rem);
-    background: none;
-    align-content: end;
-    justify-items: end;
-    padding: 0 clamp(1.75rem, 8cqw, 3.5rem) .2rem 0;
-    margin-bottom: .3rem;
-  }
-  .journal-heading::before {
-    content: '';
-    position: absolute;
-    inset: 0;
-    z-index: -1;
-    background: url("../images/articles/pottery-banner.png") 32% top / 288% auto no-repeat;
-    mask-image: linear-gradient(to bottom, #000 78%, transparent);
+    background: url("../images/articles/pottery-mobile.webp") center top / 100% auto no-repeat;
+    grid-template-rows: auto auto;
+    padding: 29cqw 0 0;
+    row-gap: 3cqw;
+    margin-bottom: 6cqw;
+    justify-items: center;
   }
   .journal .journal-heading h1 { font-size: clamp(2.65rem, 14.6cqw, 5.7rem); }
-  .journal-heading::after { content: none; }
+  .journal .journal-heading::after { width: 20cqw; }
+  .listing-page main { overflow-x: clip; }
+  .journal #all-articles .publication-description { display: none; }
   .journal #latest-heading { margin-bottom: .25em; }
 
   .journal .latest-track { display: block; overflow: visible; }
@@ -242,10 +234,10 @@ main:has(.journal) { container-type: inline-size; }
     object-fit: contain;
   }
   .journal #all-articles, .discovery .journal {
-    --row-title: clamp(1.85rem, 9.6vw, 3.15rem);
-    --row-subtitle: clamp(1rem, 4vw, 1.25rem);
-    --row-byline: clamp(.95rem, 4vw, 1.125rem);
-    --row-classification: clamp(1.4rem, 5.5vw, 1.65rem);
+    --row-title: clamp(1.15rem, 7.5cqi, 2.15rem);
+    --row-subtitle: clamp(.9rem, 3.4vw, 1.05rem);
+    --row-byline: clamp(.8rem, 3.25vw, .95rem);
+    --row-classification: clamp(1.1rem, 4.4vw, 1.35rem);
   }
 }
 
@@ -263,16 +255,14 @@ main:has(.journal) { container-type: inline-size; }
   .journal #all-articles .publication-copy { padding: 0 .35rem; }
   .journal #all-articles .publication-copy,
   .discovery .desktop-card .publication-copy { container-type: inline-size; }
-  .journal #all-articles .publication-title { font-size: clamp(1.25rem, 10cqi, 3rem); }
-  .discovery .desktop-card .publication-title { font-size: clamp(1.35rem, 10.6cqi, 3.15rem); }
-  .journal #all-articles .publication-title, .discovery .desktop-card .publication-title { margin-top: .4em; line-height: 1; }
+  .journal #all-articles .publication-title, .discovery .desktop-card .publication-title { margin-top: .4em; line-height: 1.06; }
   .journal #all-articles .publication-subtitle { margin-top: .6em; }
-  .journal #all-articles .publication-art { inset: 8% 4% 10% 0; }
+  .journal #all-articles .publication-art { inset: 8% -15vw 10% 0; }
   .journal #all-articles .publication-art img { width: 100%; }
   .journal #all-articles .publication-link { padding-block: 4vw 6vw; }
 }
 
-@media (550px <= width <= 1000px) {
+@media (700px <= width <= 1000px) {
   .journal .journal-heading {
     aspect-ratio: auto;
     height: clamp(12rem, 34cqw, 18rem);
@@ -288,7 +278,7 @@ main:has(.journal) { container-type: inline-size; }
     position: absolute;
     inset: 0;
     z-index: -1;
-    background: url("../images/articles/pottery-banner.png") center top / 155% auto no-repeat;
+    background: url("../images/articles/pottery-banner.webp") center top / 155% auto no-repeat;
     mask-image: linear-gradient(to bottom, #000 78%, transparent);
   }
   .journal .journal-heading::after { content: none; }

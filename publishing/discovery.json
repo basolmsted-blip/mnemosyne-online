@@ -4,8 +4,8 @@
   ],
   "questionBanners": [
     "INV002NOV2026",
-    "ART004NOV2026",
-    "ESS002NOV2026"
+    "ART001DEC2026",
+    "ART003DEC2026"
   ],
   "quickReads": [
     "QR01DEC2026"
@@ -34,10 +34,48 @@
     "Archaeoacoustics",
     "Underwater archaeology",
     "Historical archaeology",
-    "Aviation archaeology"
+    "Aviation archaeology",
+    "Human Evolution",
+    "Food and Subsistence",
+    "Paleoanthropology",
+    "Primatology",
+    "Experimental Archaeology",
+    "Ancient DNA",
+    "Australian Archaeology",
+    "Prehistory",
+    "Asia",
+    "Anthropology",
+    "Folklore",
+    "Mythology",
+    "History of Medicine",
+    "History of Exploration",
+    "Cultural History",
+    "Genetics"
   ],
   "copyright": "© 2026 Mnemosyne. All rights reserved.",
   "featuredMedia": {
     "INV002NOV2026": "INV002NOV2026-feat-image-square.jpg"
-  }
+  },
+  "navigation": [
+    {
+      "label": "Home",
+      "href": "/",
+      "ready": true
+    },
+    {
+      "label": "Explore",
+      "href": "explore/",
+      "ready": true
+    },
+    {
+      "label": "Articles",
+      "href": "articles/",
+      "ready": true
+    },
+    {
+      "label": "About",
+      "href": "about/",
+      "ready": true
+    }
+  ]
 }

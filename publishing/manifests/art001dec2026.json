@@ -1,0 +1,731 @@
+{
+  "id": "ART001DEC2026",
+  "title": "Of Mammoths and Termites",
+  "subtitle": "Rethinking the Ancestral Human Diet",
+  "author": "Sebastian Olmsted",
+  "date": "December 2026",
+  "collection": "December 2026 Collection",
+  "type": "Article",
+  "accent": "#592727",
+  "path": "articles/art001dec2026/",
+  "description": "When we imagine what our ancestors ate, insects rarely spring to mind. From scratched bones to ancient DNA, archaeologists are uncovering a surprisingly varied history of insect consumption and challenging the very idea of a definitive Paleo diet.",
+  "tags": [
+    "Insects",
+    "Entomophagy",
+    "Insectivory",
+    "Paleo Diet",
+    "Paleolithic Diet",
+    "Prehistoric Diet",
+    "Ancestral Diets",
+    "Human Evolution",
+    "Dietary Evolution",
+    "Food Archaeology",
+    "Zooarchaeology",
+    "Paleoanthropology",
+    "Primatology",
+    "Ethnography",
+    "Subsistence",
+    "Hunter-Gatherers",
+    "Chimpanzees",
+    "Hominins",
+    "Paranthropus",
+    "Neanderthals",
+    "Termites",
+    "Caterpillars",
+    "Beetles",
+    "Bogong Moths",
+    "Palm Grubs",
+    "Bone Tools",
+    "Tool Use",
+    "Experimental Archaeology",
+    "Use-Wear Analysis",
+    "Coprolites",
+    "Dental Calculus",
+    "Ancient DNA",
+    "Chitin",
+    "Archaeological Preservation",
+    "Taphonomy",
+    "Seasonality",
+    "Food Security",
+    "Swartkrans",
+    "Sterkfontein",
+    "Drimolen",
+    "Paisley Caves",
+    "Cloggs Cave",
+    "Goualougo Triangle",
+    "Goyet",
+    "Tatuyo",
+    "GunaiKurnai",
+    "Africa",
+    "South Africa",
+    "Republic of the Congo",
+    "Burkina Faso",
+    "Australia",
+    "North America",
+    "Oregon",
+    "United States",
+    "South America",
+    "Colombia",
+    "Amazonia",
+    "Europe",
+    "Belgium",
+    "Indigenous Food Traditions"
+  ],
+  "discovery_topics": [
+    "Human Evolution",
+    "Food and Subsistence",
+    "Paleoanthropology",
+    "Zooarchaeology",
+    "Primatology",
+    "Ethnography",
+    "Experimental Archaeology",
+    "Ancient DNA",
+    "African Archaeology",
+    "Archaeology of the Americas",
+    "Australian Archaeology",
+    "Prehistory"
+  ],
+  "thumbnail": "ART001DEC2026-thumbnail.webp",
+  "thumbnail_alt": "Black-and-white illustration of several termites scattered across a dinner plate, with a knife resting diagonally on a fork along its right side.",
+  "thumbnail_width": 968,
+  "thumbnail_height": 939,
+  "hero": "ART001DEC2026-thumbnail.webp",
+  "hero_alt": "Black-and-white illustration of several termites scattered across a dinner plate, with a knife resting diagonally on a fork along its right side.",
+  "editorial_order": -10,
+  "articles_link": true,
+  "closing_section_rules": true,
+  "question": {
+    "title": "How important were insects in our ancestors’ diets?",
+    "subtitle": "When we imagine what our ancestors ate, insects rarely spring to mind. From scratched bones to ancient DNA, archaeologists are uncovering a surprisingly varied history of insect consumption and challenging the very idea of a definitive Paleo diet."
+  },
+  "manuscript": [
+    {
+      "html": "<p class=\"opening-drop\">The stem needs a little work. One end is drawn between the teeth and its end split into a ragged fringe. Another bite teases the fibers apart until the tip resembles a miniature paintbrush with very bad hair. The brush is then passed through a loosely closed fist, gathering the strays into a point narrow enough to slip through a small opening.<sup><a id=\"cite-1-1\" href=\"#note-1\" aria-label=\"Note 1\">1</a></sup></p>"
+    },
+    {
+      "html": "<p>That fist belongs to a chimpanzee.</p>"
+    },
+    {
+      "html": "<p>In the forests of the Goualougo Triangle, in the Republic of the Congo, cameras posted at termite nests have caught chimps making these brushes, on average, in just under eight seconds.<sup><a id=\"cite-2-1\" href=\"#note-2\" aria-label=\"Note 2\">2</a></sup> The chimp threads the fibers into the nest, the termites bite the intruder, and out they come, still attached to their mistake. The fringe earns its keep. When researchers had humans try the same technique, brush-tipped stems yielded termites on roughly three attempts in four. Unmodified stems managed less than one in five.<sup><a id=\"cite-3-1\" href=\"#note-3\" aria-label=\"Note 3\">3</a></sup></p>"
+    },
+    {
+      "html": "<p>All this craft goes into catching something that doesn’t really seem worth the effort, at least not one at a time. But a nest can hold termites numbering from the hundreds to several million, and gram for gram, some insects rival vertebrate meat as a food source.<sup><a id=\"cite-4-1\" href=\"#note-4\" aria-label=\"Note 4\">4</a></sup> Chimpanzees are far from the only primates with a regular appetite for insects.<sup><a id=\"cite-5-1\" href=\"#note-5\" aria-label=\"Note 5\">5</a></sup></p>"
+    },
+    {
+      "html": "<p>It’s interesting, then, that when we imagine our own ancestors hunting for animal foods, we tend to picture the dramatic pursuit of large mammoths and other four-legged animals. Why not six legs? If insects offer worthwhile nutritional rewards to so many of our existing relatives, how much nourishment might our own ancestors have gotten from them?</p>"
+    },
+    {
+      "html": "<p>Large vertebrates, of course, have the scholarly advantage of leaving behind large bones. A butchered antelope can carry the cut marks of a stone blade for archaeologists to examine thousands of years later. The remains of a termite dinner extend no such courtesy, and a tool fashioned from a plant stem has poor prospects of preservation.</p>"
+    },
+    {
+      "html": "<p>In 2014, the primatologist William McGrew revisited what he called the “other faunivory,” drawing attention to how little consideration invertebrates had received in the study of human dietary evolution compared with plants and vertebrates.<sup><a id=\"cite-6-1\" href=\"#note-6\" aria-label=\"Note 6\">6</a></sup> Might some of the animals that fed our ancestors have received less attention solely because they’re harder to find?</p>"
+    },
+    {
+      "html": "<p>Well, ironically, some of the most convincing evidence of prehistoric termite harvesting comes from the bones of much larger animals. At Swartkrans, in South Africa, archaeologists have been examining a collection of bones with unusual scratches on their worn tips.<sup><a id=\"cite-7-1\" href=\"#note-7\" aria-label=\"Note 7\">7</a></sup></p>"
+    },
+    {
+      "movement": true
+    },
+    {
+      "html": "<p>They aren’t much to look at. Broken from larger bones and worn smooth toward one end, they fit a collection of implements also known from nearby Sterkfontein and Drimolen, dating to between one and two million years ago. Southern Africa was then home to early members of our genus, <em>Homo</em>, and to our more heavily built cousins, <em>Paranthropus</em>.<sup><a id=\"cite-8-1\" href=\"#note-8\" aria-label=\"Note 8\">8</a></sup> Who exactly used the tools remains uncertain.</p>"
+    },
+    {
+      "html": "<p>The obvious question was what somebody might have been doing with these bones. In earlier investigations, C. K. Brain and Pat Shipman had suggested that some were used to dig up underground plant foods.<sup><a id=\"cite-9-1\" href=\"#note-9\" aria-label=\"Note 9\">9</a></sup> A stout piece of bone, after all, makes for a perfectly good digging stick. But roots and tubers aren’t the only things worth digging for.</p>"
+    },
+    {
+      "html": "<p>For our chimp, the little brush has proven itself an efficient tool for extracting termites, provided there’s already an opening through which to insert it. Getting into a termite mound in the first place is a different problem. Some chimpanzees perforate or dig into mounds to gain access to the insects within.<sup><a id=\"cite-10-1\" href=\"#note-10\" aria-label=\"Note 10\">10</a></sup> Might a piece of bone have served a similar purpose?</p>"
+    },
+    {
+      "html": "<p>In a study published in 2001, archaeologists Lucinda Backwell and Francesco d&#x27;Errico put fresh bone to work, digging soil, unearthing bulbs and breaking into termite mounds.<sup><a id=\"cite-11-1\" href=\"#note-11\" aria-label=\"Note 11\">11</a></sup> If any one of these activities left scratches resembling those on the ancient bone fragments, they could offer some clue as to what they’d been used for.</p>"
+    },
+    {
+      "html": "<p>Bulb digging left marks crossing at various random angles. Termite mounds left marks running more consistently along the length of the bone, consistent with the act of repeatedly jabbing the implement into a mound to break into it. The ancient tools looked much more like the second group, though the widths of their scratches didn’t match as neatly.<sup><a id=\"cite-12-1\" href=\"#note-12\" aria-label=\"Note 12\">12</a></sup></p>"
+    },
+    {
+      "html": "<p>The chimpanzee&#x27;s frayed stem draws termites out. These bones may have broken in to reach them. If so, they record hominins deliberately seeking out insects more than a million years ago.</p>"
+    },
+    {
+      "html": "<p>There is, unfortunately, more than one way to scratch a bone. When the same researchers later used bone to remove the flesh from marula fruit, another potential suspect appeared. Microscopic wear on some Drimolen tools resembled the marks from both fruit processing and termite harvesting.<sup><a id=\"cite-13-1\" href=\"#note-13\" aria-label=\"Note 13\">13</a></sup> Further experiments showed how difficult it can be to identify specific tasks from use-wear alone.<sup><a id=\"cite-14-1\" href=\"#note-14\" aria-label=\"Note 14\">14</a></sup></p>"
+    },
+    {
+      "html": "<p>As if that weren’t frustrating enough, the termites themselves can sometimes leave behind deceptive scratch marks. In an experiment published in 2012, Backwell and her colleagues placed animal bones inside termite mounds in South Africa. The bones they recovered bore holes, strange star-shaped marks and clusters of fine scratches.<sup><a id=\"cite-15-1\" href=\"#note-15\" aria-label=\"Note 15\">15</a></sup> Some had become so discolored that they even looked burned. Luckily, microscopic examination could tell some of these marks apart from those left by stone tools.<sup><a id=\"cite-16-1\" href=\"#note-16\" aria-label=\"Note 16\">16</a></sup></p>"
+    },
+    {
+      "html": "<p>Could teeth offer a more straightforward answer? The chemical composition of tooth enamel preserves information about the foods consumed while the tooth was developing. Some termites, particularly those that feed on grasses, carry signatures resembling those found in the teeth of southern African hominins.<sup><a id=\"cite-17-1\" href=\"#note-17\" aria-label=\"Note 17\">17</a></sup> The problem is that grasses, certain sedges and other foods can produce similar chemical signatures.<sup><a id=\"cite-18-1\" href=\"#note-18\" aria-label=\"Note 18\">18</a></sup> Termites fit into one possible explanation, but they’re not the only things on the menu that do.<sup><a id=\"cite-19-1\" href=\"#note-19\" aria-label=\"Note 19\">19</a></sup> Even so, the possibility is definitely exciting. We have ancient tools whose wear is consistent with the act of breaking into termite mounds, and independent dietary evidence that doesn’t preclude the consumption of those termites. Neither actually tells us how often anyone visited a nest, how many insects they gathered or how many of the bones served that purpose. At this point, it would help to find some of the insects themselves.</p>"
+    },
+    {
+      "movement": true
+    },
+    {
+      "html": "<p>In the Paisley Caves of southern Oregon, a small, black, cylindrical object preserves traces of a meal consumed by someone who lived approximately 10,850 years ago. It measures just a little over six centimeters in length, and its contents include fragments of beetle heads, legs and wing cases. The object itself is what archaeologists elegantly call a coprolite. In less elegant terms, it’s a piece of prehistoric poo.<sup><a id=\"cite-20-1\" href=\"#note-20\" aria-label=\"Note 20\">20</a></sup></p>"
+    },
+    {
+      "html": "<p>Among nine specimens examined by archaeologist John Blong and his colleagues, eight contained insect remains.<sup><a id=\"cite-21-1\" href=\"#note-21\" aria-label=\"Note 21\">21</a></sup> One in particular, designated Coprolite 92, was especially rich in them. There were Jerusalem crickets and the remains of several kinds of beetle, including what appears to have been the ten-lined June beetle, an insect whose name derives from the pale stripes running along its wing cases.<sup><a id=\"cite-22-1\" href=\"#note-22\" aria-label=\"Note 22\">22</a></sup></p>"
+    },
+    {
+      "html": "<p>Admittedly, a piece of poo is a fairly attractive proposition to certain insects, and finding their remains inside of one doesn’t necessarily mean somebody actually ate them. The condition of the darkling beetle fragments in Coprolite 92, however, suggested to the researchers that the insects had been chewed and swallowed.<sup><a id=\"cite-23-1\" href=\"#note-23\" aria-label=\"Note 23\">23</a></sup></p>"
+    },
+    {
+      "html": "<p>One of these beetles stands out. Known unappetizingly as the desert stink beetle, it has a gland that produces a secretion to ward off predators. It has a reputation for not being particularly tasty, although its medicinal use has been documented among some Indigenous groups of North America.<sup><a id=\"cite-24-1\" href=\"#note-24\" aria-label=\"Note 24\">24</a></sup> We can’t say what the exact circumstances of its consumption here are,only that the beetle can still be named.</p>"
+    },
+    {
+      "html": "<p>On the other side of the Pacific, in the southern foothills of the Australian Alps, a piece of sandstone preserves evidence of a very different insect food.</p>"
+    },
+    {
+      "html": "<p>The stone was recovered during archeological work at Cloggs Cave, on GunaiKurnai Country, in a research project initiated by the GunaiKurnai Land and Waters Aboriginal Corporation. Its original position, reconstructed after its recovery from a fallen block of sediment, places it within deposits dating to approximately two thousand years ago. Two of its surfaces had been worn flat through grinding.<sup><a id=\"cite-25-1\" href=\"#note-25\" aria-label=\"Note 25\">25</a></sup></p>"
+    },
+    {
+      "html": "<p>Under a microscope, researchers identified fragments of insect wings on those flat surfaces. When they compared these with wings taken from modern Bogong moths, they showed striking similarities in their dimensions and structure. Some of the ancient fragments were torn and partially carbonized, supporting the interpretation that the moths had been processed and exposed to fire.<sup><a id=\"cite-26-1\" href=\"#note-26\" aria-label=\"Note 26\">26</a></sup></p>"
+    },
+    {
+      "html": "<p>The find matters because of what is already known about Aboriginal food traditions in southeastern Australia. During their annual migration, Bogong moths congregate in huge numbers in the Australian Alps. Historical accounts describe people traveling to the mountains just to gather, cook, and eat them, their seasonal abundance providing an occasion for large social gatherings.<sup><a id=\"cite-27-1\" href=\"#note-27\" aria-label=\"Note 27\">27</a></sup> The little grindstone pushes that practice much further back in time.</p>"
+    },
+    {
+      "html": "<p>We have come quite some distance from our collection of scratched bones at Swartkrans. In Oregon, we have evidence of insects that appear to have been swallowed. In Australia, we have evidence of moths being prepared as food. Insects, it seems, were very much at home on the menus of at least some prehistoric peoples. But knowing that people ate them is quite different from knowing how much they may have relied on them.</p>"
+    },
+    {
+      "movement": true
+    },
+    {
+      "html": "<p>In the northwest Amazon, one way of obtaining a meal of beetle larvae starts with cutting down a palm tree. There’s little point in looking for the larvae immediately afterwards. The tree needs to be left for the weevils to find, and the weevils, in turn, need some time to produce their offspring. Come back in two or three months and there may be something worth eating inside the trunk. Among the Tatuyo of Yapú, Colombia, palms were sometimes felled expressly for this purpose. A tree cut down in this manner could provide a future snack for somebody passing through on a hunting or fishing trip.<sup><a id=\"cite-28-1\" href=\"#note-28\" aria-label=\"Note 28\">28</a></sup></p>"
+    },
+    {
+      "html": "<p>Other insects require less preparation but a good deal of knowledge about when to go looking. The large reproductive females of leaf-cutting ants, their abdomens rich in fat, leave their nests in large numbers to establish new colonies. By carefully observing the weather and the activity around the nests, the people of Yapú could predict the day of their emergence with incredible accuracy. These particular ants were considered a local delicacy.<sup><a id=\"cite-29-1\" href=\"#note-29\" aria-label=\"Note 29\">29</a></sup></p>"
+    },
+    {
+      "html": "<p>But what proportion of somebody’s diet might the harvesting of these little insects actually account for? Anthropologist Darna Dufour approached this question by weighing the foods consumed by men and women in Yapú during two periods of the year.<sup><a id=\"cite-30-1\" href=\"#note-30\" aria-label=\"Note 30\">30</a></sup> Between November and January, insects accounted for just 4 percent of the protein obtained from animal foods in the men’s recorded diets and 2 percent in the women’s. In May and June, those figures jumped to 12 and 26 percent respectively.<sup><a id=\"cite-31-1\" href=\"#note-31\" aria-label=\"Note 31\">31</a></sup> More than a quarter of the animal protein in the women’s recorded diets during the latter period came from insects.</p>"
+    },
+    {
+      "html": "<p>The difference had a lot to do with what else was on offer. November through January was a productive time for hunting and fishing, whereas the second period of observation coincided with both an abundance of winged ants and comparatively poor availability of fish and game. Insects helped compensate for these fluctuations, although the palm grubs and winged ants were desirable to be eaten when other animal foods were available too, so we shouldn’t treat them as some kind of last resort.<sup><a id=\"cite-32-1\" href=\"#note-32\" aria-label=\"Note 32\">32</a></sup></p>"
+    },
+    {
+      "html": "<p>In southwestern Burkina Faso, there’s a time of year known in Dioula as <em>chitoumou wakati</em>, the caterpillar season. The caterpillars in question feed on the leaves of the sea tree and are collected, boiled with salt and potash, and fried or cooked further with seasonings.<sup><a id=\"cite-33-1\" href=\"#note-33\" aria-label=\"Note 33\">33</a></sup> Some are dried for later consumption or sale.<sup><a id=\"cite-34-1\" href=\"#note-34\" aria-label=\"Note 34\">34</a></sup> In a study published in 2020, Charlotte Payne and her colleagues found that the households they surveyed typically reported eating caterpillars three times a week during their season, with a significant decline in consumption during the dry season.<sup><a id=\"cite-35-1\" href=\"#note-35\" aria-label=\"Note 35\">35</a></sup> Unlike at Yapú, the rise in insects wasn’t accompanied by a drop in reported meat or fish consumption, and households were generally more food secure during the caterpillar season, when the insects provided both nourishment and a source of extra income.<sup><a id=\"cite-36-1\" href=\"#note-36\" aria-label=\"Note 36\">36</a></sup></p>"
+    },
+    {
+      "html": "<p>Now imagine that all we knew of the diet of somebody living in Yapú came from a single coprolite. If it happened to be deposited during the fishing season, we might find almost no trace of insect consumption. A specimen deposited several months later might tell the complete opposite story, even if it were hypothetically produced by the same person.</p>"
+    },
+    {
+      "movement": true
+    },
+    {
+      "html": "<p>There’s no real reason to assume that insects were equally popular with all our ancestors. We’ve just seen how much their importance can vary within a single community over the course of a year. Across continents, the differences could be even greater. In June 2026, Manuel Piñero and Pablo Librado published an investigation into the consumption of insects among ancient Europeans, making use of something most of us pay a visit to the dentist to get rid of.<sup><a id=\"cite-37-1\" href=\"#note-37\" aria-label=\"Note 37\">37</a></sup></p>"
+    },
+    {
+      "html": "<p>Dental calculus is what becomes of the plaque on our teeth when it’s left to mineralize. Among the material incorporated into these deposits are traces of the things that have passed through our mouths. And while the researchers at Paisley Caves were lucky enough to find recognizable bits of beetle heads and wings, here little fragments of DNA will do just fine. Piñero and Librado searched for insect DNA in hundreds of ancient dental calculus samples, most of them European.<sup><a id=\"cite-38-1\" href=\"#note-38\" aria-label=\"Note 38\">38</a></sup></p>"
+    },
+    {
+      "html": "<p>They didn’t find much. Traces of insect DNA were relatively scarce, and the few insects they did manage to identify seemed more likely to have been accidentally swallowed, perhaps in drinking water or alongside other foods, than actual meals. Over the past nine thousand years, the researchers concluded, eating insects in Europe was probably occasional and, in some instances, unintentional.<sup><a id=\"cite-39-1\" href=\"#note-39\" aria-label=\"Note 39\">39</a></sup></p>"
+    },
+    {
+      "html": "<p>There may be a record of this history in our DNA as well. The tough exterior of a beetle owes much of its structure to a substance called chitin. Our bodies produce enzymes involved in breaking down chitin and the products of its digestion, and Piñero and Librado found that variations in two of the genes associated with this process followed a geographical pattern.<sup><a id=\"cite-40-1\" href=\"#note-40\" aria-label=\"Note 40\">40</a></sup></p>"
+    },
+    {
+      "html": "<p>The variants were consistent with a greater capacity for chitin digestion among populations closer to the tropics, where edible insects are generally more common. Looking at ancient human genomes, they found evidence that these geographical differences were already established around the emergence of agriculture some 12,000 years ago.<sup><a id=\"cite-41-1\" href=\"#note-41\" aria-label=\"Note 41\">41</a></sup> This isn’t quite the same as discovering what somebody had for dinner, but it raises the fascinating possibility that long-standing differences in our consumption of insects have left a mark upon our own biology.</p>"
+    },
+    {
+      "html": "<p>One insect among the molecular data seemingly didn’t belong. In material from a Neanderthal who lived approximately 42,800 years ago, whose remains were recovered at Goyet in Belgium, the researchers identified DNA belonging to the Asian lady beetle, <em>Harmonia axyridis</em>.<sup><a id=\"cite-42-1\" href=\"#note-42\" aria-label=\"Note 42\">42</a></sup> An impressive discovery no doubt, were it not for the fact that, according to the researchers, this particular ladybug was only introduced into Europe in the 1980s.<sup><a id=\"cite-43-1\" href=\"#note-43\" aria-label=\"Note 43\">43</a></sup></p>"
+    },
+    {
+      "html": "<p>Had the DNA belonged to a beetle native to Belgium, its presence might not have aroused the same suspicion. Its DNA, the researchers concluded, was a product of modern contamination rather than a remnant of the Neanderthal&#x27;s diet.<sup><a id=\"cite-44-1\" href=\"#note-44\" aria-label=\"Note 44\">44</a></sup> Insects, of course, have been interfering with archaeological evidence for a lot longer than archaeologists have been studying it. It’s a possibility we’ve now encountered both in Belgium and the bone fragments at Swartkrans.</p>"
+    },
+    {
+      "movement": true
+    },
+    {
+      "html": "<p>Insects definitely played a role in our ancestral diets, although it’s difficult to assign them a particular place on the menu. To some of our ancestors, they may have been an occasional opportunistic morsel, to others a much-anticipated seasonal delicacy, and to others still a valuable source of nourishment when more familiar animal foods were difficult to come by. The mistake would be to assume that just because they were important somewhere, they must have been important everywhere.</p>"
+    },
+    {
+      "html": "<p>That makes a single ancestral diet hard to sustain. An inhabitant of the Australian Alps awaiting the arrival of the Bogong moths had a very different set of culinary opportunities from somebody living in prehistoric northern Europe, and as the people of Yapú remind us, we don’t even need to travel to find a variable diet. We might just have to return to the same place a few months later. Europe&#x27;s sparse insect record doesn’t cancel Oregon&#x27;s beetles or Australia&#x27;s moths. Given the range of environments in which humans have made a living, it would be more surprising if their menus did not vary.</p>"
+    },
+    {
+      "html": "<p>Back in the Goualougo Triangle, a chimpanzee makes the brush we began with in just under eight seconds.<sup><a id=\"cite-45-1\" href=\"#note-45\" aria-label=\"Note 45\">45</a></sup> That doesn&#x27;t tell us that our ancestors made those same brushes, only what the evidence would look like if they had. Without the cameras, it&#x27;s a frayed stem lying next to a termite mound, and in a few thousand years it isn&#x27;t even that.</p>"
+    },
+    {
+      "html": "<p>The incredible thing about that little brush is how unremarkable it might have appeared had nobody been there to watch it be made.</p>"
+    }
+  ],
+  "recommendations": [
+    {
+      "title": "Edible Insects and Human Evolution",
+      "author": "Julie J. Lesnik",
+      "year": "2018",
+      "type": "Scholarly book — University Press of Florida",
+      "description": "An excellent starting point for readers interested in the evolutionary history of insect consumption. Lesnik brings together primatological, archaeological, nutritional and ethnographic evidence to explore the role insects may have played in the diets of our evolutionary ancestors. Particularly recommended for those interested in reconsidering conventional representations of prehistoric human subsistence.",
+      "url": "https://doi.org/10.5744/florida/9780813056999.001.0001",
+      "title_italic": true
+    },
+    {
+      "title": "Insects as Food: A Case Study from the Northwest Amazon",
+      "author": "Darna L. Dufour",
+      "year": "1987",
+      "type": "Peer-reviewed research article — American Anthropologist",
+      "description": "For readers intrigued by the insect-harvesting practices of the Tatuyo, Dufour&#x27;s study offers a fascinating account of the ecological knowledge, harvesting techniques and dietary preferences of communities in the northwest Amazon. Particularly valuable for understanding how the nutritional importance of insects can change with the seasons and the availability of other foods.",
+      "url": "https://doi.org/10.1525/aa.1987.89.2.02a00070",
+      "title_italic": false
+    },
+    {
+      "title": "2000 Year-old Bogong Moth (Agrotis infusa) Aboriginal Food Remains, Australia",
+      "author": "Birgitta Stephenson, Bruno David, Joanna Fresløv, Lee J. Arnold, GunaiKurnai Land and Waters Aboriginal Corporation, et al.",
+      "year": "2020",
+      "type": "Peer-reviewed research article — Scientific Reports (open access)",
+      "description": "A remarkable example of how microscopic residues can illuminate ancient food traditions that might otherwise remain archaeologically invisible. This study takes readers through the identification of Bogong moth remains on a grinding stone from Cloggs Cave and explores the significance of the discovery for the deep history of Aboriginal food practices in southeastern Australia.",
+      "url": "https://doi.org/10.1038/s41598-020-79307-w",
+      "title_italic": false
+    }
+  ],
+  "references": [
+    {
+      "number": 1,
+      "citation": "Sanz, Call, and Morgan, “Design Complexity”, 294–295. <a href=\"https://doi.org/10.1098/rsbl.2008.0786\">https://doi.org/10.1098/rsbl.2008.0786</a>",
+      "returns": [
+        "cite-1-1"
+      ],
+      "full_citations": [
+        "Sanz, Crickette, Josep Call, and David Morgan. “Design Complexity in Termite-Fishing Tools of Chimpanzees (<em>Pan troglodytes</em>).” <em>Biology Letters</em> 5, no. 3 (2009): 293–296. <a href=\"https://doi.org/10.1098/rsbl.2008.0786\">https://doi.org/10.1098/rsbl.2008.0786</a>."
+      ]
+    },
+    {
+      "number": 2,
+      "citation": "Sanz, Call, and Morgan, “Design Complexity”, 294. <a href=\"https://doi.org/10.1098/rsbl.2008.0786\">https://doi.org/10.1098/rsbl.2008.0786</a>",
+      "returns": [
+        "cite-2-1"
+      ],
+      "full_citations": [
+        "Sanz, Crickette, Josep Call, and David Morgan. “Design Complexity in Termite-Fishing Tools of Chimpanzees (<em>Pan troglodytes</em>).” <em>Biology Letters</em> 5, no. 3 (2009): 293–296. <a href=\"https://doi.org/10.1098/rsbl.2008.0786\">https://doi.org/10.1098/rsbl.2008.0786</a>."
+      ]
+    },
+    {
+      "number": 3,
+      "citation": "Sanz, Call, and Morgan, “Design Complexity”, 294–295. <a href=\"https://doi.org/10.1098/rsbl.2008.0786\">https://doi.org/10.1098/rsbl.2008.0786</a>",
+      "returns": [
+        "cite-3-1"
+      ],
+      "full_citations": [
+        "Sanz, Crickette, Josep Call, and David Morgan. “Design Complexity in Termite-Fishing Tools of Chimpanzees (<em>Pan troglodytes</em>).” <em>Biology Letters</em> 5, no. 3 (2009): 293–296. <a href=\"https://doi.org/10.1098/rsbl.2008.0786\">https://doi.org/10.1098/rsbl.2008.0786</a>."
+      ]
+    },
+    {
+      "number": 4,
+      "citation": "North Carolina State University, “Termites” (unpaginated); Dufour, “Insects as Food”, 389–390, table 2. <a href=\"https://genent.cals.ncsu.edu/bug-bytes/social-insects/termites/\">https://genent.cals.ncsu.edu/bug-bytes/social-insects/termites/</a> <a href=\"https://doi.org/10.1525/aa.1987.89.2.02a00070\">https://doi.org/10.1525/aa.1987.89.2.02a00070</a>",
+      "returns": [
+        "cite-4-1"
+      ],
+      "full_citations": [
+        "North Carolina State University, Department of Entomology and Plant Pathology. “Termites.” <em>ENT 425: General Entomology</em>. <a href=\"https://genent.cals.ncsu.edu/bug-bytes/social-insects/termites/\">https://genent.cals.ncsu.edu/bug-bytes/social-insects/termites/</a>.",
+        "Dufour, Darna L. “Insects as Food: A Case Study from the Northwest Amazon.” <em>American Anthropologist</em> 89, no. 2 (1987): 383–397. <a href=\"https://doi.org/10.1525/aa.1987.89.2.02a00070\">https://doi.org/10.1525/aa.1987.89.2.02a00070</a>."
+      ]
+    },
+    {
+      "number": 5,
+      "citation": "McGrew, “Other Faunivory”, 4–5. <a href=\"https://doi.org/10.1016/j.jhevol.2013.07.016\">https://doi.org/10.1016/j.jhevol.2013.07.016</a>",
+      "returns": [
+        "cite-5-1"
+      ],
+      "full_citations": [
+        "McGrew, William C. “The ‘Other Faunivory’ Revisited: Insectivory in Human and Non-Human Primates and the Evolution of Human Diet.” <em>Journal of Human Evolution</em> 71 (2014): 4–11. <a href=\"https://doi.org/10.1016/j.jhevol.2013.07.016\">https://doi.org/10.1016/j.jhevol.2013.07.016</a>."
+      ]
+    },
+    {
+      "number": 6,
+      "citation": "McGrew, “Other Faunivory”, 4. <a href=\"https://doi.org/10.1016/j.jhevol.2013.07.016\">https://doi.org/10.1016/j.jhevol.2013.07.016</a>",
+      "returns": [
+        "cite-6-1"
+      ],
+      "full_citations": [
+        "McGrew, William C. “The ‘Other Faunivory’ Revisited: Insectivory in Human and Non-Human Primates and the Evolution of Human Diet.” <em>Journal of Human Evolution</em> 71 (2014): 4–11. <a href=\"https://doi.org/10.1016/j.jhevol.2013.07.016\">https://doi.org/10.1016/j.jhevol.2013.07.016</a>."
+      ]
+    },
+    {
+      "number": 7,
+      "citation": "Backwell and d’Errico, “Evidence of Termite Foraging”, 1358–1360. <a href=\"https://doi.org/10.1073/pnas.021551598\">https://doi.org/10.1073/pnas.021551598</a>",
+      "returns": [
+        "cite-7-1"
+      ],
+      "full_citations": [
+        "Backwell, Lucinda R., and Francesco d’Errico. “Evidence of Termite Foraging by Swartkrans Early Hominids.” <em>Proceedings of the National Academy of Sciences</em> 98, no. 4 (2001): 1358–1363. <a href=\"https://doi.org/10.1073/pnas.021551598\">https://doi.org/10.1073/pnas.021551598</a>."
+      ]
+    },
+    {
+      "number": 8,
+      "citation": "Backwell and d’Errico, “Evidence of Termite Foraging”, 1358–1359, 1361–1362; d’Errico and Backwell, “Assessing the Function”, 1764–1766. <a href=\"https://doi.org/10.1073/pnas.021551598\">https://doi.org/10.1073/pnas.021551598</a> <a href=\"https://doi.org/10.1016/j.jas.2009.04.005\">https://doi.org/10.1016/j.jas.2009.04.005</a>",
+      "returns": [
+        "cite-8-1"
+      ],
+      "full_citations": [
+        "Backwell, Lucinda R., and Francesco d’Errico. “Evidence of Termite Foraging by Swartkrans Early Hominids.” <em>Proceedings of the National Academy of Sciences</em> 98, no. 4 (2001): 1358–1363. <a href=\"https://doi.org/10.1073/pnas.021551598\">https://doi.org/10.1073/pnas.021551598</a>.",
+        "d’Errico, Francesco, and Lucinda Backwell. “Assessing the Function of Early Hominin Bone Tools.” <em>Journal of Archaeological Science</em> 36, no. 8 (2009): 1764–1773. <a href=\"https://doi.org/10.1016/j.jas.2009.04.005\">https://doi.org/10.1016/j.jas.2009.04.005</a>."
+      ]
+    },
+    {
+      "number": 9,
+      "citation": "Backwell and d’Errico, “Evidence of Termite Foraging”, 1358. <a href=\"https://doi.org/10.1073/pnas.021551598\">https://doi.org/10.1073/pnas.021551598</a>",
+      "returns": [
+        "cite-9-1"
+      ],
+      "full_citations": [
+        "Backwell, Lucinda R., and Francesco d’Errico. “Evidence of Termite Foraging by Swartkrans Early Hominids.” <em>Proceedings of the National Academy of Sciences</em> 98, no. 4 (2001): 1358–1363. <a href=\"https://doi.org/10.1073/pnas.021551598\">https://doi.org/10.1073/pnas.021551598</a>."
+      ]
+    },
+    {
+      "number": 10,
+      "citation": "Backwell and d’Errico, “Evidence of Termite Foraging”, 1361. <a href=\"https://doi.org/10.1073/pnas.021551598\">https://doi.org/10.1073/pnas.021551598</a>",
+      "returns": [
+        "cite-10-1"
+      ],
+      "full_citations": [
+        "Backwell, Lucinda R., and Francesco d’Errico. “Evidence of Termite Foraging by Swartkrans Early Hominids.” <em>Proceedings of the National Academy of Sciences</em> 98, no. 4 (2001): 1358–1363. <a href=\"https://doi.org/10.1073/pnas.021551598\">https://doi.org/10.1073/pnas.021551598</a>."
+      ]
+    },
+    {
+      "number": 11,
+      "citation": "Backwell and d’Errico, “Evidence of Termite Foraging”, 1358–1359. <a href=\"https://doi.org/10.1073/pnas.021551598\">https://doi.org/10.1073/pnas.021551598</a>",
+      "returns": [
+        "cite-11-1"
+      ],
+      "full_citations": [
+        "Backwell, Lucinda R., and Francesco d’Errico. “Evidence of Termite Foraging by Swartkrans Early Hominids.” <em>Proceedings of the National Academy of Sciences</em> 98, no. 4 (2001): 1358–1363. <a href=\"https://doi.org/10.1073/pnas.021551598\">https://doi.org/10.1073/pnas.021551598</a>."
+      ]
+    },
+    {
+      "number": 12,
+      "citation": "Backwell and d’Errico, “Evidence of Termite Foraging”, 1359–1361, table 1 and figure 2. <a href=\"https://doi.org/10.1073/pnas.021551598\">https://doi.org/10.1073/pnas.021551598</a>",
+      "returns": [
+        "cite-12-1"
+      ],
+      "full_citations": [
+        "Backwell, Lucinda R., and Francesco d’Errico. “Evidence of Termite Foraging by Swartkrans Early Hominids.” <em>Proceedings of the National Academy of Sciences</em> 98, no. 4 (2001): 1358–1363. <a href=\"https://doi.org/10.1073/pnas.021551598\">https://doi.org/10.1073/pnas.021551598</a>."
+      ]
+    },
+    {
+      "number": 13,
+      "citation": "d’Errico and Backwell, “Assessing the Function”, 1767–1770. <a href=\"https://doi.org/10.1016/j.jas.2009.04.005\">https://doi.org/10.1016/j.jas.2009.04.005</a>",
+      "returns": [
+        "cite-13-1"
+      ],
+      "full_citations": [
+        "d’Errico, Francesco, and Lucinda Backwell. “Assessing the Function of Early Hominin Bone Tools.” <em>Journal of Archaeological Science</em> 36, no. 8 (2009): 1764–1773. <a href=\"https://doi.org/10.1016/j.jas.2009.04.005\">https://doi.org/10.1016/j.jas.2009.04.005</a>."
+      ]
+    },
+    {
+      "number": 14,
+      "citation": "Lesnik, “Bone Tool Texture Analysis”, 278–279. <a href=\"https://doi.org/10.4207/PA.2011.ART59\">https://doi.org/10.4207/PA.2011.ART59</a>",
+      "returns": [
+        "cite-14-1"
+      ],
+      "full_citations": [
+        "Lesnik, Julie J. “Bone Tool Texture Analysis and the Role of Termites in the Diet of South African Hominids.” <em>PaleoAnthropology</em> (2011): 268–281. <a href=\"https://doi.org/10.4207/PA.2011.ART59\">https://doi.org/10.4207/PA.2011.ART59</a>."
+      ]
+    },
+    {
+      "number": 15,
+      "citation": "Backwell et al., “Criteria for Identifying Bone Modification”, 78–83, table 2. <a href=\"https://doi.org/10.1016/j.palaeo.2012.03.032\">https://doi.org/10.1016/j.palaeo.2012.03.032</a>",
+      "returns": [
+        "cite-15-1"
+      ],
+      "full_citations": [
+        "Backwell, Lucinda R., Alexander H. Parkinson, Eric M. Roberts, Francesco d’Errico, and Jean-Bernard Huchet. “Criteria for Identifying Bone Modification by Termites in the Fossil Record.” <em>Palaeogeography, Palaeoclimatology, Palaeoecology</em> 337–338 (2012): 72–87. <a href=\"https://doi.org/10.1016/j.palaeo.2012.03.032\">https://doi.org/10.1016/j.palaeo.2012.03.032</a>."
+      ]
+    },
+    {
+      "number": 16,
+      "citation": "Backwell et al., “Criteria for Identifying Bone Modification”, 80–82. <a href=\"https://doi.org/10.1016/j.palaeo.2012.03.032\">https://doi.org/10.1016/j.palaeo.2012.03.032</a>",
+      "returns": [
+        "cite-16-1"
+      ],
+      "full_citations": [
+        "Backwell, Lucinda R., Alexander H. Parkinson, Eric M. Roberts, Francesco d’Errico, and Jean-Bernard Huchet. “Criteria for Identifying Bone Modification by Termites in the Fossil Record.” <em>Palaeogeography, Palaeoclimatology, Palaeoecology</em> 337–338 (2012): 72–87. <a href=\"https://doi.org/10.1016/j.palaeo.2012.03.032\">https://doi.org/10.1016/j.palaeo.2012.03.032</a>."
+      ]
+    },
+    {
+      "number": 17,
+      "citation": "Sponheimer et al., “Hominins, Sedges, and Termites”, 306–307. <a href=\"https://doi.org/10.1016/j.jhevol.2004.11.008\">https://doi.org/10.1016/j.jhevol.2004.11.008</a>",
+      "returns": [
+        "cite-17-1"
+      ],
+      "full_citations": [
+        "Sponheimer, Matt, Julia Lee-Thorp, Darryl de Ruiter, Daryl Codron, Jacqui Codron, Alexander T. Baugh, and Francis Thackeray. “Hominins, Sedges, and Termites: New Carbon Isotope Data from the Sterkfontein Valley and Kruger National Park.” <em>Journal of Human Evolution</em> 48, no. 3 (2005): 301–312. <a href=\"https://doi.org/10.1016/j.jhevol.2004.11.008\">https://doi.org/10.1016/j.jhevol.2004.11.008</a>."
+      ]
+    },
+    {
+      "number": 18,
+      "citation": "Sponheimer et al., “Hominins, Sedges, and Termites”, 306–310. <a href=\"https://doi.org/10.1016/j.jhevol.2004.11.008\">https://doi.org/10.1016/j.jhevol.2004.11.008</a>",
+      "returns": [
+        "cite-18-1"
+      ],
+      "full_citations": [
+        "Sponheimer, Matt, Julia Lee-Thorp, Darryl de Ruiter, Daryl Codron, Jacqui Codron, Alexander T. Baugh, and Francis Thackeray. “Hominins, Sedges, and Termites: New Carbon Isotope Data from the Sterkfontein Valley and Kruger National Park.” <em>Journal of Human Evolution</em> 48, no. 3 (2005): 301–312. <a href=\"https://doi.org/10.1016/j.jhevol.2004.11.008\">https://doi.org/10.1016/j.jhevol.2004.11.008</a>."
+      ]
+    },
+    {
+      "number": 19,
+      "citation": "Sponheimer et al., “Hominins, Sedges, and Termites”, 310–311. <a href=\"https://doi.org/10.1016/j.jhevol.2004.11.008\">https://doi.org/10.1016/j.jhevol.2004.11.008</a>",
+      "returns": [
+        "cite-19-1"
+      ],
+      "full_citations": [
+        "Sponheimer, Matt, Julia Lee-Thorp, Darryl de Ruiter, Daryl Codron, Jacqui Codron, Alexander T. Baugh, and Francis Thackeray. “Hominins, Sedges, and Termites: New Carbon Isotope Data from the Sterkfontein Valley and Kruger National Park.” <em>Journal of Human Evolution</em> 48, no. 3 (2005): 301–312. <a href=\"https://doi.org/10.1016/j.jhevol.2004.11.008\">https://doi.org/10.1016/j.jhevol.2004.11.008</a>."
+      ]
+    },
+    {
+      "number": 20,
+      "citation": "Blong et al., “Younger Dryas and Early Holocene Subsistence”, 7, table 1; Blong et al., “Younger Dryas and Early Holocene Subsistence”, 18, figure 11; Blong et al., “Younger Dryas and Early Holocene Subsistence”, 18–22. <a href=\"https://doi.org/10.1007/s12520-020-01160-9\">https://doi.org/10.1007/s12520-020-01160-9</a>",
+      "returns": [
+        "cite-20-1"
+      ],
+      "full_citations": [
+        "Blong, John C., Martin E. Adams, Gabriel Sanchez, Dennis L. Jenkins, Ian D. Bull, and Lisa-Marie Shillito. “Younger Dryas and Early Holocene Subsistence in the Northern Great Basin: Multiproxy Analysis of Coprolites from the Paisley Caves, Oregon, USA.” <em>Archaeological and Anthropological Sciences</em> 12 (2020): 224. <a href=\"https://doi.org/10.1007/s12520-020-01160-9\">https://doi.org/10.1007/s12520-020-01160-9</a>."
+      ]
+    },
+    {
+      "number": 21,
+      "citation": "Blong et al., “Younger Dryas and Early Holocene Subsistence”, 10, 16, table 6. <a href=\"https://doi.org/10.1007/s12520-020-01160-9\">https://doi.org/10.1007/s12520-020-01160-9</a>",
+      "returns": [
+        "cite-21-1"
+      ],
+      "full_citations": [
+        "Blong, John C., Martin E. Adams, Gabriel Sanchez, Dennis L. Jenkins, Ian D. Bull, and Lisa-Marie Shillito. “Younger Dryas and Early Holocene Subsistence in the Northern Great Basin: Multiproxy Analysis of Coprolites from the Paisley Caves, Oregon, USA.” <em>Archaeological and Anthropological Sciences</em> 12 (2020): 224. <a href=\"https://doi.org/10.1007/s12520-020-01160-9\">https://doi.org/10.1007/s12520-020-01160-9</a>."
+      ]
+    },
+    {
+      "number": 22,
+      "citation": "Blong et al., “Younger Dryas and Early Holocene Subsistence”, 10, 16–18, table 6 and figure 11. <a href=\"https://doi.org/10.1007/s12520-020-01160-9\">https://doi.org/10.1007/s12520-020-01160-9</a>",
+      "returns": [
+        "cite-22-1"
+      ],
+      "full_citations": [
+        "Blong, John C., Martin E. Adams, Gabriel Sanchez, Dennis L. Jenkins, Ian D. Bull, and Lisa-Marie Shillito. “Younger Dryas and Early Holocene Subsistence in the Northern Great Basin: Multiproxy Analysis of Coprolites from the Paisley Caves, Oregon, USA.” <em>Archaeological and Anthropological Sciences</em> 12 (2020): 224. <a href=\"https://doi.org/10.1007/s12520-020-01160-9\">https://doi.org/10.1007/s12520-020-01160-9</a>."
+      ]
+    },
+    {
+      "number": 23,
+      "citation": "Blong et al., “Younger Dryas and Early Holocene Subsistence”, 20–22. <a href=\"https://doi.org/10.1007/s12520-020-01160-9\">https://doi.org/10.1007/s12520-020-01160-9</a>",
+      "returns": [
+        "cite-23-1"
+      ],
+      "full_citations": [
+        "Blong, John C., Martin E. Adams, Gabriel Sanchez, Dennis L. Jenkins, Ian D. Bull, and Lisa-Marie Shillito. “Younger Dryas and Early Holocene Subsistence in the Northern Great Basin: Multiproxy Analysis of Coprolites from the Paisley Caves, Oregon, USA.” <em>Archaeological and Anthropological Sciences</em> 12 (2020): 224. <a href=\"https://doi.org/10.1007/s12520-020-01160-9\">https://doi.org/10.1007/s12520-020-01160-9</a>."
+      ]
+    },
+    {
+      "number": 24,
+      "citation": "Blong et al., “Younger Dryas and Early Holocene Subsistence”, 21–22. <a href=\"https://doi.org/10.1007/s12520-020-01160-9\">https://doi.org/10.1007/s12520-020-01160-9</a>",
+      "returns": [
+        "cite-24-1"
+      ],
+      "full_citations": [
+        "Blong, John C., Martin E. Adams, Gabriel Sanchez, Dennis L. Jenkins, Ian D. Bull, and Lisa-Marie Shillito. “Younger Dryas and Early Holocene Subsistence in the Northern Great Basin: Multiproxy Analysis of Coprolites from the Paisley Caves, Oregon, USA.” <em>Archaeological and Anthropological Sciences</em> 12 (2020): 224. <a href=\"https://doi.org/10.1007/s12520-020-01160-9\">https://doi.org/10.1007/s12520-020-01160-9</a>."
+      ]
+    },
+    {
+      "number": 25,
+      "citation": "Stephenson et al., “2000 Year-old Bogong Moth”, 1–2, 7, 10. <a href=\"https://doi.org/10.1038/s41598-020-79307-w\">https://doi.org/10.1038/s41598-020-79307-w</a>",
+      "returns": [
+        "cite-25-1"
+      ],
+      "full_citations": [
+        "Stephenson, Birgitta, Bruno David, Joanna Fresløv, Lee J. Arnold, GunaiKurnai Land and Waters Aboriginal Corporation, Jean-Jacques Delannoy, Fiona Petchey, et al. “2000 Year-old Bogong Moth (<em>Agrotis infusa</em>) Aboriginal Food Remains, Australia.” <em>Scientific Reports</em> 10 (2020): 22151. <a href=\"https://doi.org/10.1038/s41598-020-79307-w\">https://doi.org/10.1038/s41598-020-79307-w</a>."
+      ]
+    },
+    {
+      "number": 26,
+      "citation": "Stephenson et al., “2000 Year-old Bogong Moth”, 5–6, 8. <a href=\"https://doi.org/10.1038/s41598-020-79307-w\">https://doi.org/10.1038/s41598-020-79307-w</a>",
+      "returns": [
+        "cite-26-1"
+      ],
+      "full_citations": [
+        "Stephenson, Birgitta, Bruno David, Joanna Fresløv, Lee J. Arnold, GunaiKurnai Land and Waters Aboriginal Corporation, Jean-Jacques Delannoy, Fiona Petchey, et al. “2000 Year-old Bogong Moth (<em>Agrotis infusa</em>) Aboriginal Food Remains, Australia.” <em>Scientific Reports</em> 10 (2020): 22151. <a href=\"https://doi.org/10.1038/s41598-020-79307-w\">https://doi.org/10.1038/s41598-020-79307-w</a>."
+      ]
+    },
+    {
+      "number": 27,
+      "citation": "Stephenson et al., “2000 Year-old Bogong Moth”, 1, 5–6. <a href=\"https://doi.org/10.1038/s41598-020-79307-w\">https://doi.org/10.1038/s41598-020-79307-w</a>",
+      "returns": [
+        "cite-27-1"
+      ],
+      "full_citations": [
+        "Stephenson, Birgitta, Bruno David, Joanna Fresløv, Lee J. Arnold, GunaiKurnai Land and Waters Aboriginal Corporation, Jean-Jacques Delannoy, Fiona Petchey, et al. “2000 Year-old Bogong Moth (<em>Agrotis infusa</em>) Aboriginal Food Remains, Australia.” <em>Scientific Reports</em> 10 (2020): 22151. <a href=\"https://doi.org/10.1038/s41598-020-79307-w\">https://doi.org/10.1038/s41598-020-79307-w</a>."
+      ]
+    },
+    {
+      "number": 28,
+      "citation": "Dufour, “Insects as Food”, 385. <a href=\"https://doi.org/10.1525/aa.1987.89.2.02a00070\">https://doi.org/10.1525/aa.1987.89.2.02a00070</a>",
+      "returns": [
+        "cite-28-1"
+      ],
+      "full_citations": [
+        "Dufour, Darna L. “Insects as Food: A Case Study from the Northwest Amazon.” <em>American Anthropologist</em> 89, no. 2 (1987): 383–397. <a href=\"https://doi.org/10.1525/aa.1987.89.2.02a00070\">https://doi.org/10.1525/aa.1987.89.2.02a00070</a>."
+      ]
+    },
+    {
+      "number": 29,
+      "citation": "Dufour, “Insects as Food”, 385–386. <a href=\"https://doi.org/10.1525/aa.1987.89.2.02a00070\">https://doi.org/10.1525/aa.1987.89.2.02a00070</a>",
+      "returns": [
+        "cite-29-1"
+      ],
+      "full_citations": [
+        "Dufour, Darna L. “Insects as Food: A Case Study from the Northwest Amazon.” <em>American Anthropologist</em> 89, no. 2 (1987): 383–397. <a href=\"https://doi.org/10.1525/aa.1987.89.2.02a00070\">https://doi.org/10.1525/aa.1987.89.2.02a00070</a>."
+      ]
+    },
+    {
+      "number": 30,
+      "citation": "Dufour, “Insects as Food”, 384–385. <a href=\"https://doi.org/10.1525/aa.1987.89.2.02a00070\">https://doi.org/10.1525/aa.1987.89.2.02a00070</a>",
+      "returns": [
+        "cite-30-1"
+      ],
+      "full_citations": [
+        "Dufour, Darna L. “Insects as Food: A Case Study from the Northwest Amazon.” <em>American Anthropologist</em> 89, no. 2 (1987): 383–397. <a href=\"https://doi.org/10.1525/aa.1987.89.2.02a00070\">https://doi.org/10.1525/aa.1987.89.2.02a00070</a>."
+      ]
+    },
+    {
+      "number": 31,
+      "citation": "Dufour, “Insects as Food”, 390–391, table 4. <a href=\"https://doi.org/10.1525/aa.1987.89.2.02a00070\">https://doi.org/10.1525/aa.1987.89.2.02a00070</a>",
+      "returns": [
+        "cite-31-1"
+      ],
+      "full_citations": [
+        "Dufour, Darna L. “Insects as Food: A Case Study from the Northwest Amazon.” <em>American Anthropologist</em> 89, no. 2 (1987): 383–397. <a href=\"https://doi.org/10.1525/aa.1987.89.2.02a00070\">https://doi.org/10.1525/aa.1987.89.2.02a00070</a>."
+      ]
+    },
+    {
+      "number": 32,
+      "citation": "Dufour, “Insects as Food”, 393–394. <a href=\"https://doi.org/10.1525/aa.1987.89.2.02a00070\">https://doi.org/10.1525/aa.1987.89.2.02a00070</a>",
+      "returns": [
+        "cite-32-1"
+      ],
+      "full_citations": [
+        "Dufour, Darna L. “Insects as Food: A Case Study from the Northwest Amazon.” <em>American Anthropologist</em> 89, no. 2 (1987): 383–397. <a href=\"https://doi.org/10.1525/aa.1987.89.2.02a00070\">https://doi.org/10.1525/aa.1987.89.2.02a00070</a>."
+      ]
+    },
+    {
+      "number": 33,
+      "citation": "Payne et al., “Contribution of ‘Chitoumou’”, 223–224. <a href=\"https://doi.org/10.1007/s12571-019-00994-z\">https://doi.org/10.1007/s12571-019-00994-z</a>",
+      "returns": [
+        "cite-33-1"
+      ],
+      "full_citations": [
+        "Payne, Charlotte L. R., Athanase Badolo, Sioned Cox, Bakary Sagnon, Darja Dobermann, Charlotte Milbank, Pete Scarborough, Antoine Sanon, Fernand Bationo, and Andrew Balmford. “The Contribution of ‘Chitoumou’, the Edible Caterpillar <em>Cirina butyrospermi</em>, to the Food Security of Smallholder Farmers in Southwestern Burkina Faso.” <em>Food Security</em> 12 (2020): 221–234. <a href=\"https://doi.org/10.1007/s12571-019-00994-z\">https://doi.org/10.1007/s12571-019-00994-z</a>."
+      ]
+    },
+    {
+      "number": 34,
+      "citation": "Payne et al., “Contribution of ‘Chitoumou’”, 224. <a href=\"https://doi.org/10.1007/s12571-019-00994-z\">https://doi.org/10.1007/s12571-019-00994-z</a>",
+      "returns": [
+        "cite-34-1"
+      ],
+      "full_citations": [
+        "Payne, Charlotte L. R., Athanase Badolo, Sioned Cox, Bakary Sagnon, Darja Dobermann, Charlotte Milbank, Pete Scarborough, Antoine Sanon, Fernand Bationo, and Andrew Balmford. “The Contribution of ‘Chitoumou’, the Edible Caterpillar <em>Cirina butyrospermi</em>, to the Food Security of Smallholder Farmers in Southwestern Burkina Faso.” <em>Food Security</em> 12 (2020): 221–234. <a href=\"https://doi.org/10.1007/s12571-019-00994-z\">https://doi.org/10.1007/s12571-019-00994-z</a>."
+      ]
+    },
+    {
+      "number": 35,
+      "citation": "Payne et al., “Contribution of ‘Chitoumou’”, 224, 226. <a href=\"https://doi.org/10.1007/s12571-019-00994-z\">https://doi.org/10.1007/s12571-019-00994-z</a>",
+      "returns": [
+        "cite-35-1"
+      ],
+      "full_citations": [
+        "Payne, Charlotte L. R., Athanase Badolo, Sioned Cox, Bakary Sagnon, Darja Dobermann, Charlotte Milbank, Pete Scarborough, Antoine Sanon, Fernand Bationo, and Andrew Balmford. “The Contribution of ‘Chitoumou’, the Edible Caterpillar <em>Cirina butyrospermi</em>, to the Food Security of Smallholder Farmers in Southwestern Burkina Faso.” <em>Food Security</em> 12 (2020): 221–234. <a href=\"https://doi.org/10.1007/s12571-019-00994-z\">https://doi.org/10.1007/s12571-019-00994-z</a>."
+      ]
+    },
+    {
+      "number": 36,
+      "citation": "Payne et al., “Contribution of ‘Chitoumou’”, 226–230. <a href=\"https://doi.org/10.1007/s12571-019-00994-z\">https://doi.org/10.1007/s12571-019-00994-z</a>",
+      "returns": [
+        "cite-36-1"
+      ],
+      "full_citations": [
+        "Payne, Charlotte L. R., Athanase Badolo, Sioned Cox, Bakary Sagnon, Darja Dobermann, Charlotte Milbank, Pete Scarborough, Antoine Sanon, Fernand Bationo, and Andrew Balmford. “The Contribution of ‘Chitoumou’, the Edible Caterpillar <em>Cirina butyrospermi</em>, to the Food Security of Smallholder Farmers in Southwestern Burkina Faso.” <em>Food Security</em> 12 (2020): 221–234. <a href=\"https://doi.org/10.1007/s12571-019-00994-z\">https://doi.org/10.1007/s12571-019-00994-z</a>."
+      ]
+    },
+    {
+      "number": 37,
+      "citation": "Piñero and Librado, “Genomic Evidence”, 1. <a href=\"https://doi.org/10.1126/sciadv.aec6939\">https://doi.org/10.1126/sciadv.aec6939</a>",
+      "returns": [
+        "cite-37-1"
+      ],
+      "full_citations": [
+        "Piñero, Manuel, and Pablo Librado. “Genomic Evidence for Limited Entomophagy in Ancient Europeans.” <em>Science Advances</em> 12 (2026): eaec6939. <a href=\"https://doi.org/10.1126/sciadv.aec6939\">https://doi.org/10.1126/sciadv.aec6939</a>."
+      ]
+    },
+    {
+      "number": 38,
+      "citation": "Piñero and Librado, “Genomic Evidence”, 1, 8–9. <a href=\"https://doi.org/10.1126/sciadv.aec6939\">https://doi.org/10.1126/sciadv.aec6939</a>",
+      "returns": [
+        "cite-38-1"
+      ],
+      "full_citations": [
+        "Piñero, Manuel, and Pablo Librado. “Genomic Evidence for Limited Entomophagy in Ancient Europeans.” <em>Science Advances</em> 12 (2026): eaec6939. <a href=\"https://doi.org/10.1126/sciadv.aec6939\">https://doi.org/10.1126/sciadv.aec6939</a>."
+      ]
+    },
+    {
+      "number": 39,
+      "citation": "Piñero and Librado, “Genomic Evidence”, 1–4, 8. <a href=\"https://doi.org/10.1126/sciadv.aec6939\">https://doi.org/10.1126/sciadv.aec6939</a>",
+      "returns": [
+        "cite-39-1"
+      ],
+      "full_citations": [
+        "Piñero, Manuel, and Pablo Librado. “Genomic Evidence for Limited Entomophagy in Ancient Europeans.” <em>Science Advances</em> 12 (2026): eaec6939. <a href=\"https://doi.org/10.1126/sciadv.aec6939\">https://doi.org/10.1126/sciadv.aec6939</a>."
+      ]
+    },
+    {
+      "number": 40,
+      "citation": "Piñero and Librado, “Genomic Evidence”, 3, 6. <a href=\"https://doi.org/10.1126/sciadv.aec6939\">https://doi.org/10.1126/sciadv.aec6939</a>",
+      "returns": [
+        "cite-40-1"
+      ],
+      "full_citations": [
+        "Piñero, Manuel, and Pablo Librado. “Genomic Evidence for Limited Entomophagy in Ancient Europeans.” <em>Science Advances</em> 12 (2026): eaec6939. <a href=\"https://doi.org/10.1126/sciadv.aec6939\">https://doi.org/10.1126/sciadv.aec6939</a>."
+      ]
+    },
+    {
+      "number": 41,
+      "citation": "Piñero and Librado, “Genomic Evidence”, 3, 6–8. <a href=\"https://doi.org/10.1126/sciadv.aec6939\">https://doi.org/10.1126/sciadv.aec6939</a>",
+      "returns": [
+        "cite-41-1"
+      ],
+      "full_citations": [
+        "Piñero, Manuel, and Pablo Librado. “Genomic Evidence for Limited Entomophagy in Ancient Europeans.” <em>Science Advances</em> 12 (2026): eaec6939. <a href=\"https://doi.org/10.1126/sciadv.aec6939\">https://doi.org/10.1126/sciadv.aec6939</a>."
+      ]
+    },
+    {
+      "number": 42,
+      "citation": "Piñero and Librado, “Genomic Evidence”, 3, 8. <a href=\"https://doi.org/10.1126/sciadv.aec6939\">https://doi.org/10.1126/sciadv.aec6939</a>",
+      "returns": [
+        "cite-42-1"
+      ],
+      "full_citations": [
+        "Piñero, Manuel, and Pablo Librado. “Genomic Evidence for Limited Entomophagy in Ancient Europeans.” <em>Science Advances</em> 12 (2026): eaec6939. <a href=\"https://doi.org/10.1126/sciadv.aec6939\">https://doi.org/10.1126/sciadv.aec6939</a>."
+      ]
+    },
+    {
+      "number": 43,
+      "citation": "Piñero and Librado, “Genomic Evidence”, 3. <a href=\"https://doi.org/10.1126/sciadv.aec6939\">https://doi.org/10.1126/sciadv.aec6939</a>",
+      "returns": [
+        "cite-43-1"
+      ],
+      "full_citations": [
+        "Piñero, Manuel, and Pablo Librado. “Genomic Evidence for Limited Entomophagy in Ancient Europeans.” <em>Science Advances</em> 12 (2026): eaec6939. <a href=\"https://doi.org/10.1126/sciadv.aec6939\">https://doi.org/10.1126/sciadv.aec6939</a>."
+      ]
+    },
+    {
+      "number": 44,
+      "citation": "Piñero and Librado, “Genomic Evidence”, 3, 8. <a href=\"https://doi.org/10.1126/sciadv.aec6939\">https://doi.org/10.1126/sciadv.aec6939</a>",
+      "returns": [
+        "cite-44-1"
+      ],
+      "full_citations": [
+        "Piñero, Manuel, and Pablo Librado. “Genomic Evidence for Limited Entomophagy in Ancient Europeans.” <em>Science Advances</em> 12 (2026): eaec6939. <a href=\"https://doi.org/10.1126/sciadv.aec6939\">https://doi.org/10.1126/sciadv.aec6939</a>."
+      ]
+    },
+    {
+      "number": 45,
+      "citation": "Sanz, Call, and Morgan, “Design Complexity”, 294. <a href=\"https://doi.org/10.1098/rsbl.2008.0786\">https://doi.org/10.1098/rsbl.2008.0786</a>",
+      "returns": [
+        "cite-45-1"
+      ],
+      "full_citations": [
+        "Sanz, Crickette, Josep Call, and David Morgan. “Design Complexity in Termite-Fishing Tools of Chimpanzees (<em>Pan troglodytes</em>).” <em>Biology Letters</em> 5, no. 3 (2009): 293–296. <a href=\"https://doi.org/10.1098/rsbl.2008.0786\">https://doi.org/10.1098/rsbl.2008.0786</a>."
+      ]
+    }
+  ],
+  "published_at": "2026-12-14T08:27:06+00:00"
+}

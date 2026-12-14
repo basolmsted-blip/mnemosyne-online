@@ -70,7 +70,7 @@ def build(manifests, homepage, destinations):
 </div>"""
     if quick:content+='<section class="quick"><header><h2>A LITTLE TIME TRAVEL</h2><p>Don’t have much time? There’s always room for a little curiosity.</p></header><div class="quick-list journal">'+''.join(discovery_card(m) for m in quick)+'<a href="../articles/index.html?type=quick-read#all-articles">Explore our Quick Reads <span class="inline-arrow" aria-hidden="true">→</span></a></div></section>'
     page=shell('Begin Exploring',content,'../',homepage,destinations,article={'accent':'#4d6393','description':'Discover the human past with Mnemosyne.'}, home_back=True)
-    page=page.replace('class="article-page"','class="article-page discovery"').replace('</head>','<link rel="stylesheet" href="../assets/publishing/catalogue.css?v=12"><link rel="stylesheet" href="../assets/publishing/articles.css?v=latest18"><link rel="stylesheet" href="discovery.css?v=9"><script defer src="../assets/publishing/publication-search.js?v=2"></script><script defer src="discovery.js"></script></head>')
+    page=page.replace('class="article-page"','class="article-page discovery"').replace('</head>','<link rel="stylesheet" href="../assets/publishing/catalogue.css?v=13"><link rel="stylesheet" href="../assets/publishing/articles.css?v=latest20"><link rel="stylesheet" href="discovery.css?v=9"><script defer src="../assets/publishing/publication-search.js?v=2"></script><script defer src="discovery.js"></script></head>')
     (ROOT/'explore/index.html').write_text(page)
     add_footer(config['copyright'])
 
@@ -82,7 +82,7 @@ def add_footer(copyright):
         links=''.join(f'<a href="{prefix}about/index.html#{anchor}">{label}</a>' for anchor,label in [('mission','Our goals'),('ethics','Ethical standards'),('author','About the author'),('collaboration','Contact')])
         footer=f'<footer class="site-footer"><a href="{prefix}index.html"><img src="{prefix}assets/publishing/wordmark.png" alt="Mnemosyne home"></a><nav aria-label="Footer">{links}</nav><small>{h(copyright)}</small></footer>'
         data=re.sub(r'<footer class="site-footer">.*?</footer>','',page.read_text(),flags=re.S)
-        if 'site-footer.css' not in data:data=data.replace('</head>',f'<link rel="stylesheet" href="{prefix}assets/publishing/site-footer.css"></head>')
+        if 'site-footer.css' not in data:data=data.replace('</head>',f'<link rel="stylesheet" href="{prefix}assets/publishing/site-footer.css?v=3"></head>')
         if 'assets/css/interface.css' not in data:
             data=data.replace('</head>',f'<link rel="stylesheet" href="{prefix}assets/css/interface.css?v=6"></head>')
         if 'assets/css/site-navigation.js' not in data:
