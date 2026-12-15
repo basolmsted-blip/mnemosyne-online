@@ -108,17 +108,13 @@ html:has(.photo-caption[open]) {overflow:hidden}
   }
 }
 @media (width < 700px) {
-  .questions {
-    box-sizing: border-box;
-    width: 100%;
-    padding-inline: 7%;
-    border-top: 0;
-    overflow-x: clip;
-  }
-  .question:first-child { border-top: 1px solid #c4bdb0; }
+  .question { display: grid; overflow: hidden; }
+  .question > div { z-index: 1; }
   .question img {
-    right: -13%;
-    opacity: .15;
+    right: -8%;
+    z-index: 0;
+    opacity: .22;
+    pointer-events: none;
   }
 }
 .question h2{font:700 clamp(2rem,3.2vw,2.625rem)/1.08 var(--literary);margin:0}
@@ -332,52 +328,33 @@ html:has(.photo-caption[open]) {overflow:hidden}
   margin: .85em 0 0;
   font: clamp(1.125rem, 1.36vw, 1.55rem)/1.4 var(--literary);
 }
-.explore-latest-controls {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  gap: .2rem;
-  margin-top: .55rem;
-}
-.explore-latest-controls button {
-  display: grid;
-  place-items: center;
-  width: 44px;
-  height: 44px;
-  padding: 0;
-  color: inherit;
-  border: 0;
-  background: transparent;
-  font-size: 1.8rem;
-  line-height: 1;
-}
-.explore-latest-controls button:disabled { opacity: .35; cursor: default; }
-.explore-latest-controls [data-latest-slide]::after {
-  content: "";
-  width: .55rem;
-  height: .55rem;
-  border: 1px solid currentColor;
-  border-radius: 50%;
-}
-.explore-latest-controls [aria-current="true"]::after { background: currentColor; }
 .explore-latest-all {
   display: block;
   width: fit-content;
+  max-width: 100%;
   margin: .7rem auto 0;
+  border: 1px solid var(--muted);
+  padding: .55em 1em;
   color: inherit;
-  font: 700 clamp(1.15rem, 1.5vw, 1.45rem)/1.25 var(--literary);
+  font: bold 1.18rem var(--literary);
   text-align: center;
   text-decoration: none;
 }
+.explore-latest-label-mobile { display: none; }
 @media (max-width: 699px) {
   .explore-latest-track > li { flex-basis: 90%; }
-  .explore-latest-card { padding: 1.1rem clamp(1rem, 4vw, 1.75rem) 1.5rem; }
+  .explore-latest-card { padding: .95rem clamp(1rem, 4vw, 1.75rem) 1.15rem; }
+  .explore-latest-copy h3 { font-size: clamp(1.65rem, 6.7vw, 2.1rem); }
+  .explore-latest-byline { margin-block: .5em; }
+  .explore-latest-description { font-size: 1.075rem; line-height: 1.32; }
+  .explore-latest-label-wide { display: none; }
+  .explore-latest-label-mobile { display: inline; }
   .explore-latest-art {
     position: static;
     display: block;
     width: 100%;
     height: clamp(10rem, 48vw, 17rem);
-    margin: 0 auto 1rem;
+    margin: 0 auto .75rem;
     opacity: 1;
   }
   .explore-latest-description { max-width: none; }

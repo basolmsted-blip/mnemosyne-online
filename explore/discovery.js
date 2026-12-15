@@ -85,7 +85,7 @@
     if(outgoing!==slides[current]){outgoing.hidden=false;outgoing.classList.add('outgoing');slides[current].classList.add('enter');slides[current].style.zIndex='1';setTimeout(()=>{if(outgoing.classList.contains('outgoing'))outgoing.hidden=true},900)}
   }
   bars.forEach((b,i)=>b.onclick=()=>select(i));
-  all('[data-step]').forEach(b=>b.onclick=()=>select(current+Number(b.dataset.step)));
+  showcase.querySelectorAll('[data-step]').forEach(b=>b.onclick=()=>select(current+Number(b.dataset.step)));
   const pause=one('[data-pause]');function label(){pause.textContent=paused?'Play':'Pause';pause.setAttribute('aria-pressed',paused)}label();
   pause.onclick=()=>{paused=!paused;label()};
   new IntersectionObserver(([e])=>visible=e.intersectionRatio>=.35,{threshold:.35}).observe(showcase);
@@ -104,8 +104,8 @@
   const track = section.querySelector('.explore-latest-track');
   const cards = Array.from(track.children);
   const dots = Array.from(controls.querySelectorAll('[data-latest-slide]'));
-  const previous = controls.querySelector('[data-latest-step="-1"]');
-  const next = controls.querySelector('[data-latest-step="1"]');
+  const previous = controls.querySelector('[data-step="-1"]');
+  const next = controls.querySelector('[data-step="1"]');
   let selected = 0;
 
   function position(index) {
@@ -119,7 +119,10 @@
         ? index : closest, 0);
     previous.disabled = selected === 0;
     next.disabled = selected === cards.length - 1;
-    dots.forEach((dot, index) => dot.setAttribute('aria-current', String(index === selected)));
+    dots.forEach((dot, index) => {
+      if (index === selected) dot.setAttribute('aria-current', 'true');
+      else dot.removeAttribute('aria-current');
+    });
   }
 
   function goTo(index) {

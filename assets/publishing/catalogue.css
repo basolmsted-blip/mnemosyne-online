@@ -222,53 +222,51 @@
   .publication-banner--A .publication-chevron { display: none; }
 }
 
-@media (width < 1200px) {
-  .latest-controls {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: .25rem;
-    margin-top: .7rem;
-  }
-  .latest-step {
-    display: grid;
-    place-items: center;
-    width: 2.75rem;
-    height: 2.75rem;
-    padding: 0;
-  }
-  .latest-step svg {
-    width: .85rem;
-    height: .85rem;
-    fill: none;
-    stroke: currentColor;
-    stroke-width: 1.5;
-  }
-  .latest-step:disabled { opacity: .38; cursor: default; }
-  .latest-pagination {
-    display: flex;
-    justify-content: center;
-    gap: .1rem;
-    margin: 0;
-    padding: 0;
-    list-style: none;
-  }
-  .latest-pagination button {
-    display: grid;
-    place-items: center;
-    width: 2.25rem;
-    height: 2.75rem;
-    padding: 0;
-  }
-  .latest-pagination button::before {
-    content: '';
-    width: .38rem;
-    height: .38rem;
-    border: 1px solid var(--muted);
-    border-radius: 50%;
-  }
-  .latest-pagination button[aria-current]::before { background: var(--ink); border-color: var(--ink); }
+.latest-controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: .25rem;
+  margin-top: .7rem;
 }
+.latest-step {
+  display: grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  padding: 0;
+}
+.latest-step svg {
+  width: .85rem;
+  height: .85rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.5;
+}
+.latest-step:disabled { opacity: .38; cursor: default; }
+.latest-pagination {
+  display: flex;
+  justify-content: center;
+  gap: .1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.latest-pagination button {
+  display: grid;
+  place-items: center;
+  width: 2.25rem;
+  height: 2.75rem;
+  padding: 0;
+}
+.latest-pagination button::before {
+  content: '';
+  width: .38rem;
+  height: .38rem;
+  border: 1px solid var(--muted);
+  border-radius: 50%;
+}
+.latest-pagination button[aria-current]::before { background: var(--ink); border-color: var(--ink); }
 
 .publication-link, .question img {
   -webkit-user-drag: none;

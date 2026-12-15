@@ -75,19 +75,19 @@ def latest_publications(manifests):
     controls = ''
     if len(cards) > 1:
         dots = ''.join(
-            f'<button type="button" data-latest-slide="{i}" aria-label="Show {h(meta["title"])}"></button>'
+            f'<li><button type="button" data-latest-slide="{i}" aria-label="{h(meta["title"])}"></button></li>'
             for i, meta in enumerate(latest)
         )
-        controls = f"""<div class="explore-latest-controls" role="group" aria-label="Browse latest publications" hidden>
-  <button type="button" data-latest-step="-1" aria-label="Previous publication">‹</button>
-  {dots}
-  <button type="button" data-latest-step="1" aria-label="Next publication">›</button>
+        controls = f"""<div class="latest-controls explore-latest-controls" role="group" aria-label="Browse latest publications" hidden>
+  <button type="button" class="latest-step" data-step="-1" aria-label="Previous publication" disabled><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m10 3-5 5 5 5"/></svg></button>
+  <ol class="latest-pagination" aria-label="Choose a publication">{dots}</ol>
+  <button type="button" class="latest-step" data-step="1" aria-label="Next publication"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m6 3 5 5-5 5"/></svg></button>
 </div>"""
     return f"""<section class="explore-latest" aria-labelledby="explore-latest-heading">
   <h2 id="explore-latest-heading">Latest</h2>
   <ul class="explore-latest-track" aria-label="Latest publications">{''.join(cards)}</ul>
   {controls}
-  <a class="explore-latest-all" href="../articles/index.html">Check out all recent publications and more <span class="inline-arrow" aria-hidden="true">→</span></a>
+  <a class="explore-latest-all" href="../articles/index.html"><span class="explore-latest-label-wide">Check out all recent publications and more</span><span class="explore-latest-label-mobile">See all latest publications</span> <span class="inline-arrow" aria-hidden="true">→</span></a>
 </section>"""
 
 
@@ -105,6 +105,7 @@ def refresh_home_explore(latest, questions, stylesheet, script):
         filename = asset.split('?')[0]
         pattern = rf'"explore/{re.escape(filename)}(?:\?[^"]*)?"'
         page = re.sub(pattern, f'"explore/{asset}"', page)
+    page = re.sub(r'"assets/publishing/catalogue\.css\?[^"]+"', '"assets/publishing/catalogue.css?v=14"', page)
     path.write_text(page, encoding='utf-8')
 
 
@@ -149,9 +150,9 @@ def build(manifests, homepage, destinations):
 </div>"""
     if quick:content+='<section class="quick"><header><h2>A LITTLE TIME TRAVEL</h2><p>Don’t have much time? There’s always room for a little curiosity.</p></header><div class="quick-list journal">'+''.join(discovery_card(m) for m in quick)+'<a href="../articles/index.html?type=quick-read#all-articles">Explore our Quick Reads <span class="inline-arrow" aria-hidden="true">→</span></a></div></section>'
     page=shell('Begin Exploring',content,'../',homepage,destinations,article={'accent':'#4d6393','description':'Discover the human past with Mnemosyne.'}, home_back=True)
-    discovery_stylesheet = 'discovery.css?v=12'
-    discovery_script = 'discovery.js?v=2'
-    page=page.replace('class="article-page"','class="article-page discovery"').replace('</head>',f'<link rel="stylesheet" href="../assets/publishing/catalogue.css?v=13"><link rel="stylesheet" href="../assets/publishing/articles.css?v=latest20"><link rel="stylesheet" href="{discovery_stylesheet}"><script defer src="../assets/publishing/publication-search.js?v=2"></script><script defer src="{discovery_script}"></script></head>')
+    discovery_stylesheet = 'discovery.css?v=13'
+    discovery_script = 'discovery.js?v=3'
+    page=page.replace('class="article-page"','class="article-page discovery"').replace('</head>',f'<link rel="stylesheet" href="../assets/publishing/catalogue.css?v=14"><link rel="stylesheet" href="../assets/publishing/articles.css?v=latest20"><link rel="stylesheet" href="{discovery_stylesheet}"><script defer src="../assets/publishing/publication-search.js?v=2"></script><script defer src="{discovery_script}"></script></head>')
     (ROOT/'explore/index.html').write_text(page)
     refresh_home_explore(latest_markup, questions_markup, discovery_stylesheet, discovery_script)
     add_footer(config['copyright'])
