@@ -3,9 +3,11 @@
     "INV002NOV2026"
   ],
   "questionBanners": [
+    "ESS002NOV2026",
+    "ART004NOV2026",
     "INV002NOV2026",
-    "ART001DEC2026",
-    "ART003DEC2026"
+    "ART003DEC2026",
+    "ART001DEC2026"
   ],
   "quickReads": [
     "QR02DEC2026",

@@ -2,6 +2,7 @@
 import json
 from html import escape as h
 from pathlib import Path
+from random import Random
 from components import banner, publication_index_attributes, shell
 ROOT = Path(__file__).resolve().parent.parent
 
@@ -21,6 +22,19 @@ def featured(m, index):
 def question(m):
     q=m['question'];base='../'+m['path']
     return f'''<article class="question" style="--accent:{h(m['accent'])}"><img draggable="false" loading="lazy" src="{h(base+m['thumbnail'])}" alt=""><div><h2>{h(q['title'])}</h2><p>{h(q['subtitle'])}</p><a href="{h(base)}index.html" draggable="false">Read <em>{h(m['title'])}</em> <svg class="question-arrow" viewBox="0 0 22 12" aria-hidden="true"><path d="M1 6h18m-5-4 5 4-5 4"/></svg></a></div></article>'''
+
+def question_selection(history):
+    """Choose the newest, a returning banner, and the previous newest."""
+    if len(history) < 3:
+        return history[::-1]
+    middle = None
+    for index in range(2, len(history)):
+        candidates = [banner for banner in history[:index - 1] if banner['id'] != middle]
+        # Seed each draw from the addition so rebuilds and visits keep the same selection.
+        chosen = Random(history[index]['id']).choice(candidates)
+        middle = chosen['id']
+    return [history[-1], chosen, history[-2]]
+
 
 def discovery_card(meta, *, result=False):
     attributes = publication_index_attributes(meta) if result else ''
@@ -72,7 +86,7 @@ def latest_publications(manifests):
   <h2 id="explore-latest-heading">Latest</h2>
   <ul class="explore-latest-track" aria-label="Latest publications">{''.join(cards)}</ul>
   {controls}
-  <a class="explore-latest-all" href="../articles/index.html">Check out all recent publications and more <span aria-hidden="true">→</span></a>
+  <a class="explore-latest-all" href="../articles/index.html">Check out all recent publications and more <span class="inline-arrow" aria-hidden="true">→</span></a>
 </section>"""
 
 
@@ -85,7 +99,7 @@ def build(manifests, homepage, destinations):
         return [by_id[id] for id in ids]
     features=select('featuredInvestigations','Investigation',3)
     features=[dict(meta,showcase=dict(meta['showcase'],mobile_high_density=config.get('featuredMedia',{}).get(meta['id']))) for meta in features]
-    questions=select('questionBanners')
+    questions=question_selection(select('questionBanners'))
     quick=select('quickReads','Quick Read')
     content=''
     if features:
@@ -115,7 +129,7 @@ def build(manifests, homepage, destinations):
 </div>"""
     if quick:content+='<section class="quick"><header><h2>A LITTLE TIME TRAVEL</h2><p>Don’t have much time? There’s always room for a little curiosity.</p></header><div class="quick-list journal">'+''.join(discovery_card(m) for m in quick)+'<a href="../articles/index.html?type=quick-read#all-articles">Explore our Quick Reads <span class="inline-arrow" aria-hidden="true">→</span></a></div></section>'
     page=shell('Begin Exploring',content,'../',homepage,destinations,article={'accent':'#4d6393','description':'Discover the human past with Mnemosyne.'}, home_back=True)
-    page=page.replace('class="article-page"','class="article-page discovery"').replace('</head>','<link rel="stylesheet" href="../assets/publishing/catalogue.css?v=13"><link rel="stylesheet" href="../assets/publishing/articles.css?v=latest20"><link rel="stylesheet" href="discovery.css?v=10"><script defer src="../assets/publishing/publication-search.js?v=2"></script><script defer src="discovery.js?v=2"></script></head>')
+    page=page.replace('class="article-page"','class="article-page discovery"').replace('</head>','<link rel="stylesheet" href="../assets/publishing/catalogue.css?v=13"><link rel="stylesheet" href="../assets/publishing/articles.css?v=latest20"><link rel="stylesheet" href="discovery.css?v=11"><script defer src="../assets/publishing/publication-search.js?v=2"></script><script defer src="discovery.js?v=2"></script></head>')
     (ROOT/'explore/index.html').write_text(page)
     add_footer(config['copyright'])
 
