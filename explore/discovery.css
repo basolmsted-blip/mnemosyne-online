@@ -134,7 +134,7 @@ html:has(.photo-caption[open]) {overflow:hidden}
 
   .question img {
     display: block;
-    inset: 4% -12% auto auto;
+    inset: 4% -17% auto auto;
     width: 88%;
     max-width: none;
     height: 120%;
@@ -372,7 +372,7 @@ html:has(.photo-caption[open]) {overflow:hidden}
 @media (max-width: 699px) {
   .explore-latest-track > li { flex-basis: 90%; }
   .explore-latest-card { padding: .95rem clamp(1rem, 4vw, 1.75rem) 1.15rem; }
-  .explore-latest-copy h3 { font-size: clamp(1.65rem, 6.7vw, 2.1rem); }
+  .explore-latest-copy h3 { font-size: clamp(1.875rem, 7.7vw, 2.35rem); }
   .explore-latest-byline { margin-block: .5em; }
   .explore-latest-description { font-size: 1.075rem; line-height: 1.32; }
   .explore-latest-label-wide { display: none; }
