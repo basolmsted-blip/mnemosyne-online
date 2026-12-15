@@ -1,5 +1,6 @@
 """Render the curated discovery page from published manifests in release order."""
 import json
+import re
 from html import escape as h
 from pathlib import Path
 from random import Random
@@ -90,6 +91,23 @@ def latest_publications(manifests):
 </section>"""
 
 
+def refresh_home_explore(latest, questions, stylesheet, script):
+    """Refresh the shared Explore sections without rebuilding the landing page."""
+    path = ROOT / 'index.html'
+    page = path.read_text(encoding='utf-8')
+    heading = '<h1 class="explore-title">EXPLORE</h1>'
+    start = page.index(heading) + len(heading)
+    question_start = page.index('<div class="questions">', start)
+    question_end = page.index('<section class="discovery-search">', question_start)
+    shared = (latest + questions).replace('"../articles/', '"articles/')
+    page = page[:start] + shared + page[question_end:]
+    for asset in (stylesheet, script):
+        filename = asset.split('?')[0]
+        pattern = rf'"explore/{re.escape(filename)}(?:\?[^"]*)?"'
+        page = re.sub(pattern, f'"explore/{asset}"', page)
+    path.write_text(page, encoding='utf-8')
+
+
 def build(manifests, homepage, destinations):
     config=json.loads((ROOT/'publishing/discovery.json').read_text())
     def select(key,kind=None,limit=None):
@@ -109,7 +127,9 @@ def build(manifests, homepage, destinations):
             controls=f'<div class="slide-controls"><button data-step="-1" aria-label="Previous investigation"><span class="inline-arrow" aria-hidden="true">‹</span></button>{bars}<button data-step="1" aria-label="Next investigation"><span class="inline-arrow" aria-hidden="true">›</span></button><button data-pause>Pause</button></div>'
         credits=''.join(f'<span {("hidden" if i else "")}>{h(m["showcase"]["credit"])}</span>' for i,m in enumerate(features))
         content='<div class="showcase">'+''.join(featured(m,i) for i,m in enumerate(features))+controls+'</div><aside class="attribution">'+credits+'</aside>'
-    content+='<h1 class="explore-title">EXPLORE</h1>'+latest_publications(manifests)+'<div class="questions">'+''.join(map(question,questions))+'</div>'
+    latest_markup = latest_publications(manifests)
+    questions_markup = '<div class="questions">' + ''.join(map(question, questions)) + '</div>'
+    content += '<h1 class="explore-title">EXPLORE</h1>' + latest_markup + questions_markup
     rows = [discovery_card(meta, result=True) for meta in manifests]
     available={t.casefold() for m in manifests for t in m.get('discovery_topics', m.get('tags', []))}
     topic_buttons=''.join(f'<button type="button" data-topic="{h(t)}" aria-pressed="false">{h(t)}</button>' for t in sorted(config['suggestedTopics'], key=str.casefold) if t.casefold() in available)
@@ -129,8 +149,11 @@ def build(manifests, homepage, destinations):
 </div>"""
     if quick:content+='<section class="quick"><header><h2>A LITTLE TIME TRAVEL</h2><p>Don’t have much time? There’s always room for a little curiosity.</p></header><div class="quick-list journal">'+''.join(discovery_card(m) for m in quick)+'<a href="../articles/index.html?type=quick-read#all-articles">Explore our Quick Reads <span class="inline-arrow" aria-hidden="true">→</span></a></div></section>'
     page=shell('Begin Exploring',content,'../',homepage,destinations,article={'accent':'#4d6393','description':'Discover the human past with Mnemosyne.'}, home_back=True)
-    page=page.replace('class="article-page"','class="article-page discovery"').replace('</head>','<link rel="stylesheet" href="../assets/publishing/catalogue.css?v=13"><link rel="stylesheet" href="../assets/publishing/articles.css?v=latest20"><link rel="stylesheet" href="discovery.css?v=11"><script defer src="../assets/publishing/publication-search.js?v=2"></script><script defer src="discovery.js?v=2"></script></head>')
+    discovery_stylesheet = 'discovery.css?v=11'
+    discovery_script = 'discovery.js?v=2'
+    page=page.replace('class="article-page"','class="article-page discovery"').replace('</head>',f'<link rel="stylesheet" href="../assets/publishing/catalogue.css?v=13"><link rel="stylesheet" href="../assets/publishing/articles.css?v=latest20"><link rel="stylesheet" href="{discovery_stylesheet}"><script defer src="../assets/publishing/publication-search.js?v=2"></script><script defer src="{discovery_script}"></script></head>')
     (ROOT/'explore/index.html').write_text(page)
+    refresh_home_explore(latest_markup, questions_markup, discovery_stylesheet, discovery_script)
     add_footer(config['copyright'])
 
 def add_footer(copyright):
