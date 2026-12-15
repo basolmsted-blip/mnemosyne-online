@@ -108,10 +108,22 @@ html:has(.photo-caption[open]) {overflow:hidden}
   }
 }
 @media (width < 700px) {
-  .question { display: grid; overflow: hidden; }
+  .questions {
+    width: 100%;
+    padding-inline: 7%;
+    border-top: 0;
+    overflow: hidden;
+    overflow: clip;
+  }
+  .question:first-child { border-top: 1px solid #c4bdb0; }
+  .question {
+    display: grid;
+    overflow: visible;
+    clip-path: inset(0 -50%);
+  }
   .question > div { z-index: 1; }
   .question img {
-    right: -8%;
+    right: -22%;
     z-index: 0;
     opacity: .22;
     pointer-events: none;
@@ -334,6 +346,7 @@ html:has(.photo-caption[open]) {overflow:hidden}
   max-width: 100%;
   margin: .7rem auto 0;
   border: 1px solid var(--muted);
+  border-radius: var(--ui-radius, .55rem);
   padding: .55em 1em;
   color: inherit;
   font: bold 1.18rem var(--literary);
