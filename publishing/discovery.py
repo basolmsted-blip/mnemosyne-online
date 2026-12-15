@@ -22,7 +22,7 @@ def featured(m, index):
 
 def question(m):
     q=m['question'];base='../'+m['path']
-    return f'''<article class="question" style="--accent:{h(m['accent'])}"><img draggable="false" loading="lazy" src="{h(base+m['thumbnail'])}" alt=""><div><h2>{h(q['title'])}</h2><p>{h(q['subtitle'])}</p><a href="{h(base)}index.html" draggable="false">Read <em>{h(m['title'])}</em> <svg class="question-arrow" viewBox="0 0 22 12" aria-hidden="true"><path d="M1 6h18m-5-4 5 4-5 4"/></svg></a></div></article>'''
+    return f'''<article class="question" style="--accent:{h(m['accent'])}"><img draggable="false" loading="eager" src="{h(base+m['thumbnail'])}" alt=""><div><h2>{h(q['title'])}</h2><p>{h(q['subtitle'])}</p><a href="{h(base)}index.html" draggable="false">Read <em>{h(m['title'])}</em> <svg class="question-arrow" viewBox="0 0 22 12" aria-hidden="true"><path d="M1 6h18m-5-4 5 4-5 4"/></svg></a></div></article>'''
 
 def question_selection(history):
     """Choose the newest, a returning banner, and the previous newest."""
@@ -150,7 +150,7 @@ def build(manifests, homepage, destinations):
 </div>"""
     if quick:content+='<section class="quick"><header><h2>A LITTLE TIME TRAVEL</h2><p>Don’t have much time? There’s always room for a little curiosity.</p></header><div class="quick-list journal">'+''.join(discovery_card(m) for m in quick)+'<a href="../articles/index.html?type=quick-read#all-articles">Explore our Quick Reads <span class="inline-arrow" aria-hidden="true">→</span></a></div></section>'
     page=shell('Begin Exploring',content,'../',homepage,destinations,article={'accent':'#4d6393','description':'Discover the human past with Mnemosyne.'}, home_back=True)
-    discovery_stylesheet = 'discovery.css?v=14'
+    discovery_stylesheet = 'discovery.css?v=15'
     discovery_script = 'discovery.js?v=3'
     page=page.replace('class="article-page"','class="article-page discovery"').replace('</head>',f'<link rel="stylesheet" href="../assets/publishing/catalogue.css?v=14"><link rel="stylesheet" href="../assets/publishing/articles.css?v=latest20"><link rel="stylesheet" href="{discovery_stylesheet}"><script defer src="../assets/publishing/publication-search.js?v=2"></script><script defer src="{discovery_script}"></script></head>')
     (ROOT/'explore/index.html').write_text(page)

@@ -107,25 +107,40 @@ html:has(.photo-caption[open]) {overflow:hidden}
     object-position: left bottom;
   }
 }
-@media (width < 700px) {
+@media (max-width: 699px) {
   .questions {
     width: 100%;
-    padding-inline: 7%;
-    border-top: 0;
-    overflow: hidden;
-    overflow: clip;
+    border: 0;
   }
-  .question:first-child { border-top: 1px solid #c4bdb0; }
   .question {
     display: grid;
-    overflow: visible;
-    clip-path: inset(0 -50%);
+    overflow: hidden;
+    border: 0;
+    padding-inline: 8.72%;
   }
-  .question > div { z-index: 1; }
+  .question::before,
+  .question:last-child::after {
+    content: "";
+    position: absolute;
+    inset: 0 7% auto;
+    height: 1px;
+    background: #c4bdb0;
+  }
+  .question:last-child::after { top: auto; bottom: 0; }
+  .question > div {
+    width: 100%;
+    z-index: 1;
+  }
+
   .question img {
-    right: -22%;
+    display: block;
+    inset: 4% -12% auto auto;
+    width: 88%;
+    max-width: none;
+    height: 120%;
+    object-position: right top;
     z-index: 0;
-    opacity: .22;
+    opacity: .24;
     pointer-events: none;
   }
 }
