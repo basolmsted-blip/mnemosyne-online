@@ -95,3 +95,43 @@
     bars.forEach((b,i)=>b.firstElementChild.style.transform='scaleX('+(i===current?elapsed/20000:0)+')');requestAnimationFrame(tick)}
   select(0);requestAnimationFrame(tick);
 })();
+
+(() => {
+  const section = document.querySelector('.explore-latest');
+  const controls = section?.querySelector('.explore-latest-controls');
+  if (!controls) return;
+
+  const track = section.querySelector('.explore-latest-track');
+  const cards = Array.from(track.children);
+  const dots = Array.from(controls.querySelectorAll('[data-latest-slide]'));
+  const previous = controls.querySelector('[data-latest-step="-1"]');
+  const next = controls.querySelector('[data-latest-step="1"]');
+  let selected = 0;
+
+  function position(index) {
+    if (index === cards.length - 1) return track.scrollWidth - track.clientWidth;
+    return cards[index].offsetLeft;
+  }
+
+  function sync() {
+    selected = cards.reduce((closest, _, index) =>
+      Math.abs(track.scrollLeft - position(index)) < Math.abs(track.scrollLeft - position(closest))
+        ? index : closest, 0);
+    previous.disabled = selected === 0;
+    next.disabled = selected === cards.length - 1;
+    dots.forEach((dot, index) => dot.setAttribute('aria-current', String(index === selected)));
+  }
+
+  function goTo(index) {
+    const behavior = matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth';
+    track.scrollTo({ left: position(index), behavior });
+  }
+
+  track.addEventListener('scroll', sync, { passive: true });
+  new ResizeObserver(sync).observe(track);
+  previous.addEventListener('click', () => goTo(Math.max(0, selected - 1)));
+  next.addEventListener('click', () => goTo(Math.min(cards.length - 1, selected + 1)));
+  dots.forEach((dot, index) => dot.addEventListener('click', () => goTo(index)));
+  controls.hidden = false;
+  sync();
+})();

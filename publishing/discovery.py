@@ -31,6 +31,51 @@ def discovery_card(meta, *, result=False):
             f'<div class="mobile-card">{mobile}</div></div>')
 
 
+
+def latest_publications(manifests):
+    latest = [meta for meta in manifests if meta.get('thumbnail')][:3]
+    if not latest:
+        return ''
+    cards = []
+    for meta in latest:
+        url = '../' + meta['path'] + 'index.html'
+        image = '../' + meta['path'] + meta['thumbnail']
+        dimensions = ''
+        if meta.get('thumbnail_width') and meta.get('thumbnail_height'):
+            dimensions = f' width="{int(meta["thumbnail_width"])}" height="{int(meta["thumbnail_height"])}"'
+        subtitle = (
+            f'<p class="explore-latest-subtitle">{h(meta["subtitle"])}</p>'
+            if meta.get('subtitle') else ''
+        )
+        cards.append(f"""<li><a class="explore-latest-card" href="{h(url)}" style="--accent:{h(meta['accent'])}">
+  <img class="explore-latest-art" src="{h(image)}" alt=""{dimensions} loading="lazy" decoding="async" draggable="false">
+  <div class="explore-latest-copy">
+    <span class="explore-latest-type">{h(meta['type'])}</span>
+    <h3>{h(meta['title'])}</h3>
+    {subtitle}
+    <p class="explore-latest-byline"><strong>{h(meta['author'])}</strong><span aria-hidden="true"> · </span>{h(meta['date'])}</p>
+    <p class="explore-latest-description">{h(meta['description'])}</p>
+  </div>
+</a></li>""")
+    controls = ''
+    if len(cards) > 1:
+        dots = ''.join(
+            f'<button type="button" data-latest-slide="{i}" aria-label="Show {h(meta["title"])}"></button>'
+            for i, meta in enumerate(latest)
+        )
+        controls = f"""<div class="explore-latest-controls" role="group" aria-label="Browse latest publications" hidden>
+  <button type="button" data-latest-step="-1" aria-label="Previous publication">‹</button>
+  {dots}
+  <button type="button" data-latest-step="1" aria-label="Next publication">›</button>
+</div>"""
+    return f"""<section class="explore-latest" aria-labelledby="explore-latest-heading">
+  <h2 id="explore-latest-heading">Latest</h2>
+  <ul class="explore-latest-track" aria-label="Latest publications">{''.join(cards)}</ul>
+  {controls}
+  <a class="explore-latest-all" href="../articles/index.html">Check out all recent publications and more <span aria-hidden="true">→</span></a>
+</section>"""
+
+
 def build(manifests, homepage, destinations):
     config=json.loads((ROOT/'publishing/discovery.json').read_text())
     def select(key,kind=None,limit=None):
@@ -50,7 +95,7 @@ def build(manifests, homepage, destinations):
             controls=f'<div class="slide-controls"><button data-step="-1" aria-label="Previous investigation"><span class="inline-arrow" aria-hidden="true">‹</span></button>{bars}<button data-step="1" aria-label="Next investigation"><span class="inline-arrow" aria-hidden="true">›</span></button><button data-pause>Pause</button></div>'
         credits=''.join(f'<span {("hidden" if i else "")}>{h(m["showcase"]["credit"])}</span>' for i,m in enumerate(features))
         content='<div class="showcase">'+''.join(featured(m,i) for i,m in enumerate(features))+controls+'</div><aside class="attribution">'+credits+'</aside>'
-    content+='<h1 class="explore-title">EXPLORE</h1><div class="questions">'+''.join(map(question,questions))+'</div>'
+    content+='<h1 class="explore-title">EXPLORE</h1>'+latest_publications(manifests)+'<div class="questions">'+''.join(map(question,questions))+'</div>'
     rows = [discovery_card(meta, result=True) for meta in manifests]
     available={t.casefold() for m in manifests for t in m.get('discovery_topics', m.get('tags', []))}
     topic_buttons=''.join(f'<button type="button" data-topic="{h(t)}" aria-pressed="false">{h(t)}</button>' for t in sorted(config['suggestedTopics'], key=str.casefold) if t.casefold() in available)
@@ -70,7 +115,7 @@ def build(manifests, homepage, destinations):
 </div>"""
     if quick:content+='<section class="quick"><header><h2>A LITTLE TIME TRAVEL</h2><p>Don’t have much time? There’s always room for a little curiosity.</p></header><div class="quick-list journal">'+''.join(discovery_card(m) for m in quick)+'<a href="../articles/index.html?type=quick-read#all-articles">Explore our Quick Reads <span class="inline-arrow" aria-hidden="true">→</span></a></div></section>'
     page=shell('Begin Exploring',content,'../',homepage,destinations,article={'accent':'#4d6393','description':'Discover the human past with Mnemosyne.'}, home_back=True)
-    page=page.replace('class="article-page"','class="article-page discovery"').replace('</head>','<link rel="stylesheet" href="../assets/publishing/catalogue.css?v=13"><link rel="stylesheet" href="../assets/publishing/articles.css?v=latest20"><link rel="stylesheet" href="discovery.css?v=9"><script defer src="../assets/publishing/publication-search.js?v=2"></script><script defer src="discovery.js"></script></head>')
+    page=page.replace('class="article-page"','class="article-page discovery"').replace('</head>','<link rel="stylesheet" href="../assets/publishing/catalogue.css?v=13"><link rel="stylesheet" href="../assets/publishing/articles.css?v=latest20"><link rel="stylesheet" href="discovery.css?v=10"><script defer src="../assets/publishing/publication-search.js?v=2"></script><script defer src="discovery.js?v=2"></script></head>')
     (ROOT/'explore/index.html').write_text(page)
     add_footer(config['copyright'])
 
